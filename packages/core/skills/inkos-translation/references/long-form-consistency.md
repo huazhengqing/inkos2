@@ -1,13 +1,13 @@
-# Long-form translation consistency
+# 长篇翻译一致性
 
-## Preserve meaning and function
+## 保留意义与功能
 
-Translate what a passage does as well as what it says: voice, implication, pacing, humor, status, and genre convention. Do not improve, censor, summarize, or continue the source unless the user explicitly requests adaptation.
+既翻译一段文字说了什么，也翻译它做了什么：语声、弦外之音、节奏、幽默、身份地位与题材惯例。除非用户显式要求改编，否则不要改进、审查删改、概括或续写原文。
 
-## Maintain a living glossary
+## 维护一份活的术语表
 
-Reuse established names, titles, pronouns, invented terms, and recurring phrases. When context changes the correct rendering, update the glossary with a note rather than allowing silent variation.
+复用已确立的人名、称谓、代词、自造术语与反复出现的表达。当语境改变了正确译法时，附一条说明更新术语表，而不是任其静默变化。
 
-## Segment without breaking thought
+## 分段但不切断思路
 
-Keep sentences and tightly connected dialogue turns together when possible. Review at chapter scope so local fluency does not break character voice, references, or terminology across segments.
+尽可能把句子与紧密相连的对白往来保持在一起。在章节范围内审校，使局部流畅不至于破坏跨分段的角色语声、指代或术语。

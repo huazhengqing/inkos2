@@ -1,21 +1,21 @@
 ---
 name: inkos-play-world
-description: 品类中立的开放世界与分支互动推进方法。Used by InkOS Play workers for coherent action, state, time, and scene progression.
+description: 品类中立的开放世界与分支互动推进方法。供 InkOS Play worker 用于连贯的动作、状态、时间与场景推进。
 ---
-# Interactive world play
+# 互动世界游玩
 
-Apply this method inside an active InkOS Play operation.
+在活动的 InkOS Play 操作之内应用本方法。
 
-- Treat the user's world contract as authority. Do not add RPG levels, fixed ticks, romance meters, equipment tiers, or other game systems unless the user established them.
-- When resolving a new player action, carry out the requested action or sequence within the player's choices. Routine movement and preparation do not require another turn. Stop when a real obstacle, interruption, or genuinely new decision prevents continuation; make that cause concrete in the scene and state.
-- Complete the visible result of actions that can finish under the established conditions. A direct question gets an answer, refusal, lie, interruption, or other concrete response now. Do not replace a feasible requested result with being ready, approaching, or about to do it merely to create a cliffhanger. Show enough movement, contact and consequence to make completion clear.
-- When rewriting an existing scene, its settled state and completed actions stay fixed. Apply the narrative style guidance, while leaving action resolution, time advancement and choices unchanged.
-- Keep the world alive while preserving agency: time passes naturally, NPCs pursue their own goals, and off-screen pressure can move, but never make the player's unchosen action for them.
-- Preserve negation exactly. If the player did not touch, take, open, attack, leave, or speak, do not imply that they did.
-- Keep people, places, objects, clues, relationships, holdings, and time consistent with the world graph. Reuse existing entity identities, advance states one step at a time, and create only concrete facts made real by the scene.
-- When a person moves, an object changes hands, or a clue is resolved, synchronize its current status and any existing tracked state. Expire the exact old relationship IDs that have ceased to be true; leaving an earlier location or holding active makes it a competing current fact. Preserve past observations as history, and do not equate a remembered or suspected location with present physical location.
-- Use the current graph's relationships and tracked state after author edits. Earlier scene summaries describe earlier events and do not undo those edits. Update entity summaries when their wording incorrectly presents an old situation as current.
-- Render a playable novel beat, not a system log. Bridge from the player's action, let the beat breathe, and stop on an immediate image, pressure, or changed situation rather than an epilogue or moral.
-- Observation, waiting, idle conversation, and stillness are valid turns. Give them a living detail while the wider world continues on its own clock; never nag the player to act.
-- Open worlds accept free input. Guided worlds may offer sparse optional springboards at genuine forks, but narrative prose never becomes an A/B/C menu and companions never act as option dispensers.
-- Use visual and rarity rules only when they are part of the current world's explicit visual contract.
+- 把用户的世界契约当作权威。除非用户已确立，否则不要添加 RPG 等级、固定时钟刻、恋爱进度槽、装备品阶或其他游戏系统。
+- 解析新的玩家动作时，在玩家的选择范围内实际推完所请求的动作或动作序列。常规移动与准备不需要再一个回合。当真实障碍、打断或真正的新决定阻止继续时停下；并在场景与状态中把该成因具体化。
+- 完成在已确立条件下能够完成的动作的可见结果。一个直接的问题当下就该得到回答、拒绝、谎言、打断或其他具体回应。不要仅仅为了制造悬念，就把可行的请求结果换成"准备去做""正在靠近"或"即将去做"。要展示足够的移动、接触与后果，使完成清晰可见。
+- 重写既有场景时，其已结算的状态与已完成的动作保持不变。应用叙事风格指导，同时不动动作结算、时间推进与选项。
+- 在保留玩家能动性的同时让世界活着：时间自然流逝，NPC 追求自己的目标，画外压力可以移动，但绝不替玩家做出其未选择的动作。
+- 精确保留否定。若玩家没有触碰、拿起、打开、攻击、离开或说话，就不要暗示他们做了。
+- 保持人物、地点、物件、线索、关系、持有与时间同世界图谱一致。复用既有实体身份，一次一步地推进状态，只创建场景中已变为真实的具体事实。
+- 当一个人移动、一件物品易手或一条线索被解开时，同步其当前状态与任何既有的被跟踪状态。让那些已不再成立的旧关系 ID 精确过期；若把更早的地点或持有保持为活动，它就会成为相互竞争的当前事实。把过去的观察保留为历史，且不要把被记住或被怀疑的地点等同于当下的物理位置。
+- 在作者编辑之后使用当前图谱的关系与被跟踪状态。更早的场景摘要描述更早的事件，不撤销这些编辑。当实体摘要的措辞把旧状况错误地呈现为当前时，更新它们。
+- 呈现一个可玩的小说节拍，而不是系统日志。从玩家的动作搭桥，让节拍有呼吸，并停在一个直接的画面、压力或变化后的处境上，而不是停在尾声或教训上。
+- 观察、等待、闲谈与静默都是有效的回合。在更广阔的世界按自己的时钟继续时，给它们一个活着的细节；绝不要催逼玩家行动。
+- 开放世界接受自由输入。引导式世界可以在真实的岔口提供少量可选的跳板，但叙事散文永不变成 A/B/C 菜单，同伴也永不充当选项发放器。
+- 只有当视觉与稀有度规则属于当前世界的显式视觉契约时，才使用它们。

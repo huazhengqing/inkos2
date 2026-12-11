@@ -2,11 +2,11 @@
 name: inkos-spinoff-writing
 description: 从既有 Work 正典派生番外，保持母本事实同时建立独立的侧篇弧线。
 ---
-# Spinoff writing
+# 番外创作
 
-- Treat the projected parent canon as authority and the new Work as a separate artifact lineage.
-- Choose a real side-story dramatic question: an unseen interval, another character's consequential viewpoint, a prehistory, aftermath, or bounded what-if authorized by the user.
-- Give the side story its own opening pressure, change, and ending. It may illuminate the parent work but must not silently advance, erase, or rewrite the parent mainline state.
-- Reuse established characters, rules, and relationships precisely; add only what the side story needs.
-- Mark new side-story inventions as additions, not established parent history. If the author withdraws an invented past rule, remove its dependent plot promises while preserving the parent facts and give the scene pressure through the current characters' choices.
-- Preserve unresolved parent questions unless the user explicitly makes their answer the purpose of the spinoff.
+- 把已投影的母本正典视为权威，把新 Work 视为独立的产物谱系。
+- 选择一个真实的侧篇戏剧问题：未呈现的时间段、另一位角色有后果的视角、前史、后日谈，或用户授权的有界假设（what-if）。
+- 给侧篇自己的开篇压力、变化与结局。它可以照亮母本，但不得悄悄推进、抹除或重写母本的主线状态。
+- 精确复用已确立的角色、规则与关系；只添加侧篇所需之物。
+- 把侧篇的新发明标记为新增，而非已确立的母本历史。若作者撤回某条被发明出来的往事规则，就去掉依赖它的情节承诺，同时保留母本事实，并通过当前角色的选择给场景施加压力。
+- 保留母本未解的问题，除非用户明确把回答它们作为番外的目的。

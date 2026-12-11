@@ -1,14 +1,14 @@
-# Short-story decomposition template
+# 短篇拆解模板
 
-1. One-sentence story core and reader promise.
-2. Character table: desire, wound, tactic, misbelief, cost, and change.
-3. Opening hook: concrete event, pressure, and missing answer.
-4. Scene chain: input pressure, action, new evidence, emotional movement, consequence.
-5. Evidence and information chain.
-6. Reversal chain: setup, reader expectation, reveal, causal validity, payoff.
-7. Emotional curve and reader deficit/reward.
-8. Title and chapter-title functions.
-9. Prose mechanics and mobile readability.
-10. Transferable mechanisms, anti-patterns, and original recombination directions.
+1. 一句话故事核与读者承诺。
+2. 角色表：欲望、创伤、策略、错误信念、代价与变化。
+3. 开篇钩子：具体事件、压力与尚未给出的答案。
+4. 场景链：输入压力、动作、新证据、情绪移动、后果。
+5. 证据与信息链。
+6. 反转链：铺垫、读者期待、揭露、因果有效性、兑现。
+7. 情绪曲线与读者的赤字／回报。
+8. 标题与章节标题的功能。
+9. 散文机制与移动端可读性。
+10. 可迁移机制、反模式与原创重组方向。
 
-Do not reduce the result to labels. Each conclusion needs source evidence and an explanation of causality.
+不要把结果压缩成标签。每个结论都需要源证据与因果解释。

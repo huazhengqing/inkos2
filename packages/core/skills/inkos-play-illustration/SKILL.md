@@ -1,11 +1,11 @@
 ---
 name: inkos-play-illustration
-description: 互动世界场景和实体的插画方法，保持画面与当前事实一致，避免把游戏规则画成虚构界面。
+description: 互动世界场景与实体的插画方法，保持画面与当前事实一致，避免把游戏规则画成虚构界面。
 ---
-# Interactive-world illustration
+# 互动世界插画
 
-- Produce an illustration of the described place, character, or object. The supplied narration and world rules are reference material, not text to copy onto the image.
-- For a scene, show the environment and visible action from the established viewpoint. Preserve the actual location, lighting, time of day, characters, clothing, and important objects.
-- Keep the frame free of captions, narration blocks, dialogue boxes, buttons, menus, inventory panels, resource counters, clocks, HUD overlays, and watermarks. Do not invent displayed amounts, times, or player choices.
-- Apply world rules only where they change visible physical facts. Rules about turns, choices, state tracking, or controls do not become objects or interface elements in the illustration.
-- Follow the author's explicit visual contract. Character portraits and object images must belong to the same visual world as scene illustrations; unspecified details must not contradict established facts.
+- 产出对所述地点、角色或物件的插画。所提供的叙述与世界规则是参考资料，不是要照抄到图片上的文字。
+- 对场景而言，从已确立的视角展示环境与可见动作。保留真实的地点、光线、一日时辰、角色、衣着与重要物品。
+- 让画面不含字幕、叙述块、对白框、按钮、菜单、物品栏面板、资源计数、时钟、HUD 叠层与水印。不要发明显示出来的数量、时间或玩家选项。
+- 只在世界规则改变可见物理事实之处应用它们。关于回合、选择、状态跟踪或操控的规则，不变成插画中的物件或界面元素。
+- 遵循作者显式的视觉契约。角色肖像与物件图必须与场景插画属于同一个视觉世界；未指定的细节不得与已确立事实矛盾。

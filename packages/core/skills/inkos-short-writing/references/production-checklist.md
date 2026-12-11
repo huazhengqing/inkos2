@@ -1,55 +1,51 @@
-# Short-fiction production checklist
+# 短篇生产检查清单
 
-## Plan and write
+## 规划与写作
 
-- Preserve the author's premise, viewpoint, ending preference and explicit limits. Build one main conflict around what the protagonist wants, what prevents it, and what each choice costs.
-- Give supporting characters their own interests and credible reasons to resist, help or change. Let personality and values emerge through what people do.
-- Establish the causes needed for each important discovery, reversal and payoff. Use recurring objects and evidence consistently; keep track of who knows or possesses what. When the opening establishes a count, follow the same objects through their use and the closing scene. At a handoff, follow the object into the next promised action. Check how the person who will use it can reach it at that time and place, including when the other person is away.
-- When a turning point depends on a character’s status, establish what their everyday actions already imply. Before giving them a new job, role or responsibility, carry the earlier duties, pay or absences into that change. A new opportunity can solve a different problem for someone who already works.
-- Place each discovery, decision and public confrontation in order. When characters act on a warning, deadline or piece of evidence, let them receive it before they use it. Across an overnight shift, resolve “last night” from the day of the later speech.
-- Choose details for their effect on conflict, character, evidence or emotion. Use precise dates, amounts and procedures when the story needs them, not as a substitute for believable scenes.
-- Make the opening a concrete disturbance with a reason to keep reading. Later chapters should connect to what just happened and leave an unresolved choice or consequence.
-- Write complete encounters: an intention meets resistance, someone acts, and the situation changes. Cut repeated explanations rather than the action that makes a turning point credible.
-- Keep paragraphs readable on a phone. Allow variation and breathing room; a short story is not a sequence of slogans or plot summaries.
+- 保留作者的前提、视角、结局偏好与显式限制。围绕主角想要什么、什么阻碍了它、每个选择付出什么代价，构建一个主冲突。
+- 给配角自己的利益，以及可信的理由去抵抗、帮助或改变。让个性与价值观通过人的所作所为显现。
+- 为每一处重要发现、反转与兑现确立所需的成因。一致地使用反复出现的物件与证据；跟踪谁知道什么、持有什么。当开篇确立了一个数量，就沿着这些物件追到它们的使用与收尾场景。在一次交递处，跟着物件进入下一个被承诺的动作。检查将要使用它的人在那个时间与地点如何能够拿到它，包括另一个人不在场时的情况。
+- 当一个转折点依赖某个角色的身份处境（status），先确立他们的日常行为已经暗含了什么。在给他们新的工作、角色或职责之前，把先前的职责、薪酬或缺席状态带入该变化。新的机会可以为已经在工作的人解决另一个不同的问题。
+- 把每一处发现、决定与公开对峙按顺序放置。当角色依据某个警告、截止时间或某份证据行动时，先让他们收到它，再使用它。跨一次夜班时，从后一次发言所在的那一天来裁定"昨晚"。
+- 按对冲突、角色、证据或情绪的作用来挑选细节。故事需要时使用精确的日期、金额与流程，而不是用它们替代可信的场景。
+- 让开篇成为一个具体的扰动，并给出继续读下去的理由。后续章节应连接刚刚发生之事，并留下一个未了结的选择或后果。
+- 写完整的遭遇：一个意图遭遇抵抗，有人行动，处境发生变化。删掉重复的解释，而不是删掉让转折点变得可信的动作。
+- 让段落能在手机上读。允许变化与呼吸空间；短篇不是一串标语或情节摘要。
 
-## Review the finished manuscript
+## 审阅成稿
 
-- Read what the current manuscript actually says. A plan proposes a story; it does not prove that an event, detail or emotional effect appears in the finished text. Reference stories inform craft and do not establish facts in the new story.
-- For an unchanged opening, locate the scene or facts it previews. They may occur anywhere in the book. When a revision supplies a retained source and changed sources, compare their actual passages and cite the relevant ones together. Record what changed, what still agrees, or why the change concerns a different event. Use a material finding only for a change in what the reader is being promised.
-- For a claimed contradiction, identify the incompatible current passages and explain why they cannot coexist. Check the surrounding scene and a reasonable compatible reading before calling it a defect. Treat unsupported assumptions and matters requiring external verification as uncertainty.
-- Check continuity of identity, knowledge, possession, event order and consequences. For a life history, connect ages and dated events to the same present. Read prerequisite events in sequence, including later testimony about earlier scenes. Check a proposed repair against all mentions, including the opening and ending. Ordinary off-scene movement need not be dramatized; a missing cause matters when a decisive choice or payoff depends on it.
-- When a deadline drives the conflict, identify the promised act and follow its prerequisites through the scene that fulfills it. Distinguish a latest permissible time from a scheduled instant. Use the time of arrival or handoff to decide whether an early departure met the deadline. An extension changes the clock only for the obligation the characters renegotiate. Carry each overnight transition through the payoff and check later references to the same event.
-- Trace a consequential retelling from the original action to the later speaker. Anchor each scene to its own date and clock time. Compare the time a character first obtains a fact with the first time they rely on it. Use the interval tool for stated dates within one month or a shared week clock; preserve uncertainty where the date is unstated.
-- When the author limits an edit but asks for a whole-story review, verify the protected text and then read the whole current story for continuity and payoff. Report a defect in an untouched chapter with its sources; the edit permission still applies.
-- At a reunion, confrontation or closing meal, check who speaks, whom they address and how they are related from that speaker’s viewpoint. Re-read the earlier scene that establishes the relationship before writing or reviewing the callback.
-- In a decisive line of dialogue, test each absolute or precise claim against the scene it describes. For a claim about a person’s past, look for earlier ordinary actions that require that status. For a retelling, locate the witnessed event and carry over only the time, place and participants the witness actually knows. Read a possible lie or mistake in the context of how the other characters respond.
-- When evidence appears in several forms, identify the act each time phrase refers to. Writing a private note, sending a message about it and receiving a reply are separate events. Compare later testimony with the original scenes. If only their order is established, preserve that order without inventing an interval.
-- When a quantity matters, verify what it measures, who it concerns and the relevant period. Use the available calculation tools when needed, then check that the interpretation agrees with the actual actions. Preserve the difference between an estimate, a bound and an exact statement.
-- Assess whether the title and opening promises are earned, conflict develops through motivated choices, major scenes are complete, and the ending delivers the intended emotional change and cost. Compare relevant craft with supplied original samples when available.
-- Report material defects and consequential uncertainty with source evidence. Keep stylistic alternatives distinct from failures. A concise report is sufficient; do not fill it with generic praise or blanket claims that every fact has been verified.
+- 读当前手稿实际说了什么。规划提出一个故事；它不证明某个事件、细节或情绪效果出现在成文里。参考故事提供工艺，不确立新故事中的事实。
+- 对一个未改动的开篇，定位它所预演的场景或事实。它们可能出现在书中的任何位置。当一次修订同时给出被保留的源与被改动的源时，比较它们实际的段落，并把相关段落一并引用。记录改了什么、什么仍然一致，或为什么该改动涉及的是另一事件。只有当变化改变了向读者承诺的内容时，才使用实质性发现。
+- 对一处被判定的矛盾，指明互不相容的当前段落，并解释它们为何不能共存。在称之为缺陷之前，读懂周围场景与一种合理的相容读法。把无支撑的假设与需要外部核实的事项当作不确定性。
+- 检查身份、所知、持有、事件顺序与后果的连续性。对一段人生经历，把年龄与带日期的事件接到同一个当下。按顺序阅读前置事件，包括关于更早场景的后文证词。对照所有提及来检验一处拟定的修补，包括开篇与结尾。普通的场外移动不必戏剧化；只有当某个决定性选择或兑现依赖某个缺失的成因时，它才算问题。
+- 当截止时间驱动冲突时，指明被承诺的行为，并顺着其前置条件追到履行它的场景。把最晚允许时间与预定的某一时刻区分开。用抵达或交接的时间来判断提前离开是否赶上截止。一次延期只改变人物重新协商的那项义务所对应的时钟。把每一次跨夜过渡带到兑现处，并检查后文对同一事件的引用。
+- 把一次有后果的复述从原始动作追溯到后来说话的人。把每个场景锚定到它自己的日期与钟点。比较角色首次获得某个事实的时间与首次依赖它的时间。对一个月以内的明确日期或共用周钟，使用 interval 工具；日期未说明时保留不确定性。
+- 当作者限制改动的范围却要求整篇审阅时，先核验受保护文本，然后通读当前整篇故事以检查连续性与兑现。对一处未被触碰的章节中的缺陷，连同其来源一并报告；编辑权限依然有效。
+- 在一次重逢、对峙或收尾聚餐中，从该说话者的视角检查谁在说话、对谁说话，以及他们如何相识。在写作或审阅这个呼应之前，重读确立该关系的更早场景。
+- 在一句决定性的对白中，把每一处绝对或精确的论断对着它所描述的场景检验。对关于某人过去的论断，寻找更早的、要求该身份处境的日常行为。对一次复述，定位被目击的事件，只带过目击者实际知道的时间、地点与参与者。把可能的谎言或错误放在其他角色如何反应的语境里读。
 
-## Revise within permission
+## 在权限之内修订
 
-- When reviewing a proposed repair, read the manuscript that would result if the chapter instructions were followed literally. Place the proposed changes beside the passages that remain. A claim in the plan that a problem is solved needs support in that projected text. Cite both the plan and the source for a material contradiction. Accept a different but supported route to the author's requested result.
-- To repair a chain of timed prerequisites against a protected commitment, use schedule_story_events to work back from the fixed anchor. Identify the promised act and its necessary predecessors in the source, use the actual weekday names when the source gives them, put the promised cutoff in deadlines against the action actually due, and link its prerequisites on the same clock. When an entire prerequisite chain runs late, try shifting its linked events together while preserving the source intervals. Check independent commitments and later references separately. Read the returned deadline margins and check any independent event against the source before assigning chapter changes. A feasible sequence covers only the dependencies you supplied. Preserve independent obligations. Before treating a different handoff or an extension as fulfillment, locate the scene that establishes it.
-- When rereading scenes for a failed repair, locate the actions on which the result depends, including earlier prerequisites, independent commitments and later retellings. Use the fewest original passages that establish these facts. Keep a character's prediction separate from an action the reader has seen.
-- On a fresh plan or a rejected repair, read each cited passage in the current manuscript. Identify what causes the promised result and what merely reports it. For each cited part, describe the fact that will be true after applying the proposed instructions. If its existing wording cannot establish that fact, change the authorized passage or choose a correction it can support. Keep a separate obligation or compatible detail in its own place.
-- Before assigning chapter edits, read the proposed sequence from the beginning through the payoff. Compare the last prerequisite in that sequence with the protected promise. Give a chapter an instruction only if you can point to source words that must change under that shared decision. Leave an already compatible chapter unchanged, including one used as evidence for an edit elsewhere.
+- 审阅一处拟定的修补时，读懂若严格照章执行章节指令后会产生的手稿。把拟定的改动放在仍然保留的段落旁边。规划中"问题已解决"的论断，需要在那份投影文本中得到支撑。对实质性矛盾，同时引用规划与源。接受一条不同但得到支撑、能达成作者所需结果的路线。
+- 要修复一条与受保护承诺相冲突的带时序前置链，用 schedule_story_events 从固定锚点往回推。在源中指明被承诺的行为及其必需的前置，源给出真实星期名时就使用它们，把承诺的截止放进 deadlines 并对着实际应做的动作，把它的前置按同一时钟链起来。当整条前置链都偏晚时，试着在保持源区间的前提下把其关联事件整体平移。单独检查独立承诺与后文引用。读取返回的截止余量，并在给章节下达改动之前把任何独立事件对照源核对。可行的序列只覆盖你提供的依赖。保留独立义务。在把另一种交递或一次延期当作履行之前，先定位确立它的那个场景。
+- 在因一次失败的修补而重读场景时，定位结果所依赖的动作，包括更早的前置、独立承诺与后文的复述。用最少的原始段落来确立这些事实。把角色的预测与读者已经看到的动作区分开。
+- 对一份新的规划或被否的修补，在当前手稿中读懂每一处被引段落。辨明是什么造成了被承诺的结果，什么只是报告了它。对每一处被引部分，描述在应用拟定指令后将成立的事实。若其现有措辞无法确立该事实，就改动被授权的段落，或选一个它能支撑的更改。把一项独立的义务或相容的细节留在它自己的位置上。
+- 在给章节下达编辑之前，从头到尾读一遍拟定的序列直到兑现处。把该序列中最后一个前置与受保护的承诺对照。只有当你能指出在该共同决定下必须改动的源文词句时，才给某一章下指令。把已经相容的章节保持不动，包括被用作别处编辑证据的那一章。
 
-- Follow the current author request. Preserve all unselected text, established facts and requested outcomes. Review findings are proposals to check, not additional permission.
-- When two passages date the same action differently, test each date against what must already have happened and what the characters do next. Keep the original scene’s grounded sequence, carry it into later testimony and records, and recheck any dates those edits displace. Making the dates match can still put an authorization after its consequence.
-- Work from the current candidate and its surrounding chapters. Correct the cause of a supported problem while retaining useful scenes and the author's intended effect. When the error is one fact in an existing opening, preserve the surrounding sentences. State only what the scene needs; extra labels, storage positions or movements become new promises that later scenes must honor.
-- Meet the supplied length measurements and replacement budget. Shorten repeated reaction, explanation and transition before cutting necessary dramatic action; expand a missing encounter or consequence rather than padding.
-- When changing a date in dialogue or testimony, use only what the speaker could know at that moment. Read across each replacement into the retained text, including the punctuation that introduces a quotation.
-- Finish the affected utterance, action and chapter transition. Check that the revision still connects to the unchanged story.
+- 遵循当前的作者请求。保留所有未被选中的文本、已确立事实与所请求的结果。审阅发现是待检验的提案，不是额外的权限。
+- 当两处段落对同一动作给出不同日期时，把每个日期都对照必须已经发生的事以及人物接下来做什么来检验。保留原始场景有据的顺序，把它带到后文的证词与记录中，并重新检查那些编辑所位移的日期。让日期相互吻合，仍可能把某次授权置于其后果之后。
+- 从当前候选及其周围章节工作。修正有支撑的问题的成因，同时保留可用的场景与作者想要的效果。当错误只是既有开篇中的一个事实时，保留周围的语句。只陈述场景所需的内容；额外的标签、存放位置或移动，会变成后文场景必须遵守的新承诺。
+- 满足所提供的长度度量与替换预算。先缩短重复的反应、解释与过渡，再削减必要的戏剧动作；补上缺失的相遇或后果，而不是做填充。
+- 在对白或证词中改动日期时，只用说话者此刻可能知道的内容。把每处替换连同保留的文本一起读通，包括引出引语的那个标点。
+- 把受影响的说话、动作与章节过渡写完。检查修订后是否仍与未改动的故事衔接。
 
-## Package the actual story
+## 包装真实的故事
 
-- Ground the title promise, synopsis and selling points in enacted scenes and the actual ending. Distinguish outcomes from intentions, hopes, invitations and unresolved possibilities.
-- In the synopsis, keep the trigger and its later consequence distinct. Trace who created, held and presented each decisive piece of evidence. When a record shows a transfer, distinguish the owner of the record from the person who supplied the money. Keep only the details needed to understand the pressure, the protagonist’s choice and its payoff; a pitch need not reproduce the evidence inventory.
-- When carrying a time span into the pitch, keep the subject and the action measured by that span. Someone can want an object for years before they see this particular one. When a prop changes hands, distinguish offering it, accepting it and using it. Read the recipient’s next action before describing the outcome.
-- If a pitch lists evidence and gives a total, check which items the manuscript includes in that total. Describe separately any debts, losses or other claims accounted for elsewhere.
-- Strengthen the pitch through the real conflict and payoff. Do not invent a more convenient fact, event or certainty to improve the copy.
-- When a prop carries readable evidence, give the illustrator the exact short inscription supported by the manuscript at the depicted moment, or the lettering the author requested. Keep names, values and units attached to the right person or object. Describe unneeded fields as blank rules or indistinct marks so the artist can show the object without inventing readable entries.
-- When retaining a finished cover, describe the pictured composition from its supplied visual evidence. Preserve which hand or surface holds the key prop, where the title sits relative to the face and whether smaller lettering is visible.
-- Produce the requested type of visual artifact. A mobile book cover needs recognizable genre, conflict and title hierarchy at thumbnail size. Complete requested lettering in the delivered image and inspect the actual pixels before claiming it is ready.
+- 把标题承诺、简介与卖点扎根于已上演的场景与真实的结局。把结果与意图、希望、邀约及未了结的可能性区分开。
+- 在简介中，把触发事件与其后续后果分开。追溯每件决定性证据是谁创造、持有并呈递的。当某份记录显示一次转账时，把记录的所有者与提供钱的人区分开。只保留理解压力、主角选择与其兑现所需的细节；推介不必复现证据清单。
+- 把一段时间跨度带进推介时，保持该跨度所度量的主体与动作。一个人可以多年想要某件东西，之后才见到这一件。当一件道具易手时，把提供它、接受它与使用它区分开。在描述结果之前，先读接收方接下来的动作。
+- 若推介列举了证据并给出一个总数，检查手稿把哪些条目计入该总数。把在别处结算的任何债务、损失或其他主张单独描述。
+- 通过真实的冲突与兑现来强化推介。不要为了改善文案而发明一个更便利的事实、事件或确定性。
+- 当道具承载可读的证据时，把该时刻手稿所支持的确切简短题字交给插画师，或给出作者要求的字面内容。把姓名、数值与单位正确挂到对应的人或物上。把不需要的字段描述为空白横线或不清晰的痕迹，使画师可以呈现该物件而不发明可读条目。
+- 保留成品封面时，从所提供的视觉证据描述画面构图。保留哪只手或哪个面托着关键道具、标题相对于脸的位置，以及较小的字迹是否可见。
+- 产出所要求类型的视觉产物。手机书封面需要在缩略图尺寸下就有可辨识的题材、冲突与标题层级。在交付的图片中完成所要求的字，并在声称就绪之前检视真实像素。

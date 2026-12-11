@@ -1,21 +1,21 @@
-# Cover brief
+# 封面简述
 
-Capture only decisions supported by the user or work:
+只记录由用户或作品支撑的决定：
 
-- artifact type and target platform;
-- aspect ratio and thumbnail context;
-- title treatment requirements, if any;
-- focal subject, expression, pose, and viewpoint;
-- one central conflict signal;
-- one or two legible genre objects;
-- who acts on each object, who witnesses the act, and whether the object shows an action in progress or an already established consequence;
-- palette, material, lighting, and atmosphere;
-- prohibited elements;
-- continuity references for recurring characters or places;
-- whether typography is image-generated or applied deterministically later.
+- 产物类型与目标平台；
+- 画幅比例与缩略图情境；
+- 标题处理要求（若有）；
+- 焦点主体、表情、姿态与视角；
+- 一个核心冲突信号；
+- 一到两个可辨识的题材物件；
+- 谁对每件物件行动、谁目击该行动，以及该物件显示的是进行中的动作还是已确立的后果；
+- 色板、材质、光线与氛围；
+- 禁止元素；
+- 反复出现的角色或地点的连续性参考；
+- 文字是由图像内生成，还是之后以确定性方式叠加。
 
-Evaluate at final size and thumbnail size. A beautiful image that hides genre, conflict, or title hierarchy may still be a poor cover.
+在最终尺寸与缩略图尺寸下评估。一张漂亮的图若隐藏了题材、冲突或标题层级，仍可能是糟糕的封面。
 
-Use the synopsis and selling points as visual context, not printed copy. The author's actual request determines additional lettering; a generated visual brief does not authorize it. Do not invent taglines, badges, awards or sales claims. When illustration is requested, describe the drawing at the face, hair and clothes: the edges a pen would mark, the grouped shapes and the shadow boundaries. Apply that treatment to the main character. Check the face at thumbnail size; a drawn title over a photographed face still reads as photography.
+把简介与卖点当作视觉上下文，而不是印上去的文案。作者实际的请求才决定额外的字；生成出来的视觉简述不授权加字。不要发明标语、徽标、奖项或销售主张。当要求插画时，在脸、头发与衣服上描述笔触：笔会勾出的边缘、成组的形状与阴影边界。把该处理应用到主角身上。在缩略图尺寸下检查脸；一个手绘标题盖在照片脸上，读起来仍然是摄影。
 
-If a previous design misrepresented the turning point, look for another scene in the manuscript that carries the same commercial promise in a clearer action or reaction. Decide what is on screen at one instant. Track where each person or object is and what has already happened at that point. The title can promise an outcome that the artwork has not reached. Stage separate moments in separate panels only if that is the intended composition.
+若先前的设计误置了转折点，就在手稿中寻找另一处能在更清晰的动作或反应中承载同一商业承诺的场景。确定某一个瞬间的画面里有什么。跟踪在那一点上每个人或每件物件的位置，以及已经发生了什么。标题可以承诺画面尚未抵达的结果。只有当那是有意的构图时，才把不同的时刻分置在不同格中。

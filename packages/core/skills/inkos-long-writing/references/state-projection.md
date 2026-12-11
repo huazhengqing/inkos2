@@ -1,22 +1,22 @@
-# Chapter fact and state projection
+# 章节事实与状态投影
 
-## Observe explicit change
+## 只观察显式变化
 
-Extract only what the chapter establishes. Track character action and physical state, location, resources, relationship movement, emotion, information boundaries, plot promises, time progression, and who is present. Prefer a precise fact over an abstract summary. An implication may remain an unresolved narrative promise, but it is not a completed event.
+只提取本章确立的内容。跟踪角色动作与身体状态、地点、资源、关系移动、情绪、信息边界、情节承诺、时间推进，以及谁在场。宁可要一条精确事实，也不要抽象摘要。一个暗示可以留作未了结的叙事承诺，但它不是已完成的事件。
 
-## Project incrementally
+## 增量投影
 
-Update the supplied runtime state instead of rebuilding it from scratch. Preserve unrelated facts and stable IDs. Character knowledge is scoped to what each person witnessed or learned. If the chapter stops at a threshold, the state must not move the character beyond it. Outline material is planning context, not evidence that an event happened.
+在所提供的运行期状态上更新，而不是从零重建。保留无关事实与稳定 ID。角色的所知以其亲历或得知的范围为限。若本章停在某个门槛前，状态不得把角色推过它。大纲材料是规划上下文，不是事件已发生的证据。
 
-## Hook identity and lifecycle
+## 钩子身份与生命周期
 
-- Reuse an existing hook ID whenever the new wording continues the same unresolved promise, even if names, numbers, evidence form, or phrasing change.
-- A mention repeats or recalls a hook without changing facts, risk, scope, relationships, or understanding. It does not advance `lastAdvancedChapter`.
-- An advance adds evidence, changes risk or scope, alters a relationship, or changes what a reader or character can conclude.
-- Resolve only when the chapter answers or invalidates the promise. Defer only when the story explicitly moves it into the background.
-- When current author-approved foundation or a scoped revision explicitly withdraws a promise's premise, update that existing hook to `superseded`, citing the withdrawal authority in notes. Preserve its ID, original premise and historical progression. This is withdrawn planning, not an in-story payoff or postponement. Never infer withdrawal merely because a hook is absent from this chapter; never withdraw resolved history. Superseded entries remain archival records and must not be treated as active promises or required future events.
-- Create a candidate only when no existing hook represents the new unresolved promise. Use `immediate`, `near-term`, `mid-arc`, `slow-burn`, or `endgame` for payoff timing.
+- 只要新措辞延续的是同一个未了结承诺，就复用既有钩子 ID，即使名称、数字、证据形式或措辞发生变化。
+- 一次提及是在重复或回想一个钩子，不改变事实、风险、范围、关系或理解。它不推进 `lastAdvancedChapter`。
+- 一次推进要新增证据、改变风险或范围、改变关系，或改变读者或角色能够得出的结论。
+- 只有当本章回答或使该承诺失效时才结算（resolve）。只有当故事显式把它移入背景时才延期（defer）。
+- 当当前作者已批准的地基，或一次限定范围的修订，明确撤销某个承诺的前提时，把该既有钩子更新为 `superseded`，并在 notes 中引用撤销的权威来源。保留其 ID、原始前提与历史进展。这是被撤回的规划，不是故事内的兑现或延后。绝不因为某个钩子在本章缺席就推断它被撤回；绝不撤回已结算的历史。被取代的条目仍是存档记录，不得当作活动承诺或必需的未来事件。
+- 只有当既有钩子都不代表这个新的未了结承诺时，才新建候选。兑现时机使用 `immediate`、`near-term`、`mid-arc`、`slow-burn` 或 `endgame`。
 
-## Numeric and cast state
+## 数值与演员表状态
 
-When a resource system exists, every explicit delta must reconcile opening value plus change to closing value. When full-cast tracking is enabled, record present characters, mentioned absent characters, relationship changes, and information boundaries.
+当存在资源体系时，每一处显式增减都必须让开值加上变化等于结值。当启用全演员表跟踪时，记录在场角色、被提及但缺席的角色、关系变化与信息边界。

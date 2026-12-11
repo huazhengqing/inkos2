@@ -1,16 +1,16 @@
-# Long-form decomposition lens
+# 长篇拆稿透镜
 
-## Layers
+## 层次
 
-- Promise: what continuing experience the reader expects.
-- Story engine: the repeatable pressure, choice, consequence, and reward loop.
-- Structure: opening contract, arc transitions, volume goals, midpoint changes, and payoff placement.
-- Character: desire, fear, tactic, relationship movement, voice, and irreversible choices.
-- Information: what the reader, protagonist, and opposition know at each stage.
-- Scene craft: entry pressure, concrete action, evidence, turn, consequence, and exit tension.
-- Prose behavior: viewpoint distance, sentence movement, dialogue subtext, detail selection, and paragraph rhythm.
-- Long-horizon state: facts, promises, hooks, unresolved costs, and continuity burdens.
+- 承诺：读者期待持续获得的体验。
+- 故事引擎：可重复的压力、选择、后果与回报回路。
+- 结构：开篇契约、弧线转场、卷目标、中点变化与回报位置。
+- 角色：欲望、恐惧、策略、关系移动、语声与不可逆选择。
+- 信息：在每一阶段读者、主角与对手各自知道什么。
+- 场景工艺：入场的压力、具体动作、证据、转折、后果与退场的张力。
+- 散文行为：视角距离、句子推进、对白潜台词、细节选取与段落节奏。
+- 长程状态：事实、承诺、钩子、未了结的代价与连续性负担。
 
-## Output discipline
+## 输出纪律
 
-Anchor important claims to a chapter or excerpt. End with transferable principles, failure conditions, and several recombination options. Never output a disguised rewrite of the source.
+把重要论断锚定到某一章或某段摘录。结尾给出可迁移的原则、失效条件与若干重组选项。绝不输出对源文的伪装改写。

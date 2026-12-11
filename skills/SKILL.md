@@ -1,47 +1,47 @@
 ---
 name: inkos
-description: Use InkOS as a Pi-agent creative harness for novels, short fiction, scripts, storyboards, interactive films, open worlds, derivative works, and long-document translation.
+description: 使用 InkOS 作为 Pi-agent 的创作工装（creative harness），支持小说、短篇、剧本、分镜、互动电影、开放世界、衍生作品以及长文档翻译。
 ---
 
-# InkOS Creative Harness
+# InkOS 创作工装
 
-InkOS is a text-creation harness. The main Pi agent understands the request, activates professional Skills, invokes typed capability actions, and reports only persisted results.
+InkOS 是一个文本创作工装。主 Pi agent 理解请求、激活专业 Skill、调用带类型的能力动作，并且只汇报已落盘的结果。
 
-## Core contract
+## 核心契约
 
-- Discussion stays discussion. Creation and mutation happen only through capability actions.
-- A successful action is proven by its `ActionResult` and artifact revision, never by assistant prose.
-- User intent, current Work constraints, established facts, and explicit prohibitions outrank model defaults.
-- Skills provide professional methods but never grant write permission.
-- Review returns evidence-backed observations. It does not score prose, reject a chapter, or authorize an automatic rewrite.
-- Revision is an explicit action. Preserve source revisions and report the new artifact revision.
-- Context is assembled per task: LLM semantic selection chooses relevant source sections after deterministic candidate discovery. Protected intent and selected current facts are never compressed; lower-priority context is semantically compiled only on budget overflow.
+- 讨论就只是讨论。创建与变更只能通过能力动作发生。
+- 动作是否成功，由其 `ActionResult` 与产物修订号证明，绝不依靠助手散文（prose）声明。
+- 用户意图、当前 Work 约束、已确立事实、显式禁止项，优先级高于模型默认行为。
+- Skill 提供专业方法，但从不授予写权限。
+- 审阅返回有证据支撑的观察结论。它不给散文打分、不否决章节，也不授权自动重写。
+- 修订是一个显式动作。保留源修订号，并汇报新产物修订号。
+- 上下文按任务装配：先做确定性候选发现，再由 LLM 语义选择挑出相关源片段。受保护的意图与选定的当前事实永不被压缩；较低优先级上下文仅在预算溢出时才做语义编译。
 
-## Creation profiles
+## 创作画像（profile）
 
-- `longform-novel`: foundation, chapter planning, writing, review, revision, state projection, forecast, cover.
-- `short-fiction`: complete short story, plan, review notes, sales package, cover.
-- `script`: screenplay, vertical short drama, audio drama, interactive script.
-- `storyboard`: editable storyboard, typed image-prompt assets, image generation.
-- `interactive-film`: story tree, flags, script, storyboard, image assets, playable graph, export.
-- `play-world`: open-world or guided interaction with persistent entities, relationships, time, evidence, inventory, scenes, and images.
-- `fanfic`, `spinoff`, `imitation`, `continuation`: derivative creation with explicit lineage and source canon.
-- `translation`: multilingual long-document translation with terminology and resumable artifacts.
+- `longform-novel`：地基、章节规划、写作、审阅、修订、状态投影、预测、封面。
+- `short-fiction`：完整短篇、规划、审阅意见、销售包、封面。
+- `script`：电影剧本、竖屏短剧、广播剧、互动剧本。
+- `storyboard`：可编辑分镜、带类型的图像提示词资产、图像生成。
+- `interactive-film`：故事树、标记位（flags）、剧本、分镜、图像资产、可玩图谱、导出。
+- `play-world`：开放世界或引导式交互，具备持久化实体、关系、时间、证据、物品栏、场景与图像。
+- `fanfic`、`spinoff`、`imitation`、`continuation`：带显式谱系与源正典的衍生创作。
+- `translation`：带术语表与可断点续做产物的多语言长文档翻译。
 
-## Natural-language use
+## 自然语言使用
 
-Use normal conversation to discuss or request work. The agent chooses the relevant profile and Skill. A creation proposal may require confirmation; recoverable edits inside the current Work can run directly.
+用普通对话讨论或请求工作。agent 自行选择相关的 profile 与 Skill。创作提案可能需要确认；当前 Work 内部可恢复的编辑可以直接执行。
 
-Force a Skill when needed:
+需要时强制指定 Skill：
 
 ```text
-@inkos-story-review review chapter 8 against the current reader promise
-@inkos-imitation-writing keep the reference cadence but create a new story
+@inkos-story-review 按当前读者承诺审阅第 8 章
+@inkos-imitation-writing 保持参考文本的节奏，但创造一个全新的故事
 ```
 
-Inspect available Skills and Works through the agent tools rather than guessing storage paths.
+通过 agent 工具查看可用的 Skill 与 Work，不要猜存储路径。
 
-## Explicit CLI actions
+## 显式 CLI 动作
 
 ```bash
 inkos studio
@@ -55,27 +55,27 @@ inkos fanfic init --title "Derived Story" --from source.txt --mode canon
 inkos export <book-id> --format epub
 ```
 
-Internal planning, semantic context selection, writing, state projection, and review are one Harness trajectory. `review` displays persisted qualitative observations.
+内部规划、语义上下文选择、写作、状态投影与审阅构成同一条 Harness 轨迹。`review` 展示已落盘的定性观察结论。
 
-## Revision modes
+## 修订模式
 
-- `spot-fix`: exact local text patches applied by the host.
-- `polish`: prose-surface changes only.
-- `rewrite`: rewrite the affected passage or chapter while preserving authority.
-- `rework`: restructure scenes when the user explicitly requests structural change.
-- `anti-detect`: explicit prose cleanup using the activated de-slop Skill.
+- `spot-fix`：由宿主执行精确的局部文本补丁。
+- `polish`：仅改动散文表层。
+- `rewrite`：重写受影响的段落或章节，同时保留权威来源。
+- `rework`：当用户显式要求结构性改动时，重构场景。
+- `anti-detect`：使用被激活的去 AI 味（de-slop）Skill 做显式散文清理。
 
-## Context and persistence
+## 上下文与持久化
 
-- Human-readable story assets remain Markdown.
-- Host-consumed state and action results use typed JSON/tool schemas.
-- Planner, writer, reviewer, reviser, settler, Play, translation, and production-document compilers submit typed results through Pi tools.
-- Conversation compaction and story-context compaction are separate. Both preserve protected current intent and use semantic compilation only after budget overflow.
-- Work manifests, artifact revisions, episode events, and model-call traces provide observable lineage.
+- 人类可读的故事资产保持为 Markdown。
+- 供宿主消费的状态与动作结果使用带类型的 JSON／工具 schema。
+- 规划器、写手、审阅者、修订者、结算器（settler）、Play、翻译与制作文档编译器，均通过 Pi 工具提交带类型的结果。
+- 对话压缩与故事上下文压缩是两回事。两者都保留受保护的当前意图，且仅在预算溢出后才使用语义编译。
+- Work 清单、产物修订号、剧集事件与模型调用轨迹，提供可观测的血缘（lineage）。
 
-## Failure handling
+## 失败处理
 
-- Model/provider failures remain operational errors; they are never converted into fictional world outcomes or content verdicts.
-- A failed optional asset is reported as an observation without invalidating a successfully persisted manuscript.
-- Interrupted actions preserve the last committed artifact and can be retried from persisted state.
-- Never claim a file was created or changed without an artifact reference from the action result.
+- 模型／提供方失败仍属运行期错误；它们绝不会被转换成虚构世界的剧情结果或内容判定。
+- 某个可选资产失败时，作为观察项汇报，且不因此使已成功落盘的手稿失效。
+- 被打断的动作保留最后一次已提交的产物，并可从已落盘状态重试。
+- 在没有动作结果中的产物引用时，绝不声称某文件已被创建或修改。

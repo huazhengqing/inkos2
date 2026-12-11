@@ -1,16 +1,16 @@
 ---
 name: inkos-long-market-research
-description: 长篇网文市场、榜单、平台趋势与对标研究。Use for evidence-based long-form fiction market research, not for ordinary drafting.
+description: 长篇网文市场、榜单、平台趋势与对标研究。用于基于证据的长篇小说市场研究，不用于普通起草。
 ---
-# Long-form market research
+# 长篇市场研究
 
-Use this skill when the user wants current market evidence, platform differences, comparable works, audience expectations, or topic selection for a long-form project.
+当用户想要长篇项目的当前市场证据、平台差异、对标作品、受众期待或选题建议时，使用本技能。
 
-- Clarify the market, platform, audience, language, and time window only when they materially affect the answer.
-- Use `research_web` for current claims. Separate observed evidence, interpretation, and creative recommendation.
-- Use `ingest_material` for user-provided reports or URLs and `retrieve_material` for already archived evidence.
-- Do not treat rankings, popularity, or one successful book as a writing formula. Extract mechanisms and uncertainty.
-- Research never mutates book canon. If the user later wants a source available during chapter writing, archive it and explicitly bind it with `manage_book_reference` in the active book.
-- Respond in the user's language.
+- 只有当市场、平台、受众、语言与时间窗口会实质影响答案时，才去确认它们。
+- 对当前性论断使用 `research_web`。把已观察证据、解读与创作建议分开。
+- 对用户提供的报告或 URL 使用 `ingest_material`，对已归档的证据使用 `retrieve_material`。
+- 不要把排行榜、热度或某一本畅销书当作写作公式。要提取机制与不确定性。
+- 研究从不改动书的正文正典。若用户之后希望章节写作时能用到某个来源，就归档它，并在活动书中用 `manage_book_reference` 显式绑定。
+- 用用户的语言回复。
 
-For a detailed evidence and deliverable rubric, load `references/research-rubric.md` with `use_skill` only when needed.
+需要详细的证据与交付物评分表时，仅在需要时用 `use_skill` 加载 `references/research-rubric.md`。

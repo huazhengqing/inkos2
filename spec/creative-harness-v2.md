@@ -1,265 +1,194 @@
-# InkOS 2.0 creative workflow contracts
+# InkOS 2.0 创作工作流契约
 
-## Work and execution identity
+## Work 与执行身份
 
-Studio, CLI, and agent tools operate on a canonical Work under `works/<id>/`.
-`work.json` records its profile and registered artifacts; `source/` contains its
-working files. Sessions bind to the created Work before subsequent production
-or recovery. A conversation finishing is not evidence that its deliverables
-have been produced.
+Studio、CLI 与 agent 工具都作用于 `works/<id>/` 下的规范 Work。
+`work.json` 记录它的画像（profile）与已登记产物；`source/` 存放其工作文件。
+会话在后续生产或恢复之前，先绑定到已创建的那个 Work。一场对话结束，并不能
+证明它的交付物已经产出。
 
-Actions return structured execution status, artifact revisions, observations,
-and recovery information. The main agent and delegated workers receive the
-original author request. Specialized creative methods live in the applicable
-Skills; they do not replace the author's requested scope.
+动作会返回结构化的执行状态、产物修订号、观察结论与恢复信息。主 agent 与被派
+发的 worker 收到的是原始作者请求。专业化的创作方法存放在相应 Skill 中；Skill
+不替代作者请求的范围。
 
-Before the first production action, a narrow interpretation of the original
-author request identifies professional-review and export instructions with exact
-quotations. It uses the session model without execution history or sampling
-presets. The executor may bind sources but cannot choose or remove requirements.
-Neither operation is implied when the author did not request it. Once sources exist, every intended source is
-bound by its registered Work/artifact identity. A requirement cannot disappear
-because its operation was never attempted. Completion checks execution receipts
-against the current source version, or an explicitly requested historical review.
-Structural inspection is not a content-review receipt. Existing domain reviews
-can supply receipts for the content they actually reviewed; unavailable reviews
-cannot. Requirements remain in the protected model context and survive Work
-transitions and failed-request restoration. A new request gets its own scope;
-export-only and information-only requests do not inherit old review obligations.
-Restored tool outcomes and prior host status notes remain chronological assistant
-history, with structured tool identity and error status. They are never appended
-to the current system policy or represented as new user requests. The same rule
-applies when restoring the same model and when switching providers. Historical
-records participate in the conversation budget and compaction; durable receipts
-and artifact versions remain the authority for actual execution outcomes.
-Images retain their native visual representation until the conversational model
-can inspect them. Text compaction receives image identity and byte metadata, not
-Base64 transport data. Context estimates reserve a visual-input allowance rather
-than counting that encoding as language tokens.
-External file reads use the same distinction: supported image signatures produce
-native pixels and a checksum receipt; other binary data cannot become UTF-8 prose.
-Across requests, successful reads retain addressable source/version receipts in
-model context. Their complete bodies remain in the transcript and can be read
-again when needed. A registered source requires its Work identity, since artifact
-IDs alone are not globally unique. Current-request observations and read errors
-retain their full content; loading history does not mutate the stored record.
-Cover delivery is also identified from the current author's request. A saved
-Work-level cover requirement survives partial production, but does not force
-image generation during a later manuscript-only revision or review. Retrying
-the original request preserves its cover obligation. Older saved request ledgers
-re-extract this scope without dropping their review/export bindings or receipts.
-Short-fiction planning records the applicable creation constraints. Later draft
-calls may inherit them; review takes a Work and review scope, and packaging takes
-a Work and packaging direction. Review and packaging do not require placeholder
-chapter-length, opening-length or cover arguments, nor can those stages change
-the persisted manuscript constraints. An explicitly requested cover is checked
-for the active Work even when an earlier production target did not require one.
-Packaged works ground their covers in the current package's story and visual
-brief; imported writing examples are not substituted for the finished story.
-Image generation activates cover methodology only.
+在第一个生产动作之前，会对原始作者请求做一次窄口径解析，用精确引文识别出专业
+审阅指令与导出指令。该解析使用会话模型，不携带执行历史，也不使用采样预设。执
+行者可以绑定源，但不能选择或删除需求。若作者未提出相应请求，这两种操作都不被
+隐含。一旦源已存在，每一个预期源都必须按其已登记的 Work／产物身份绑定。某项需
+求不能因为它的操作从未被尝试过就消失。完成校验用执行回执（execution receipt）
+对照当前源版本，或对照一处显式请求的历史审阅。结构性检查不构成内容审阅回执。
+已有的领域审阅可以为其实际审阅过的内容提供回执；不可用的审阅则不能。需求保留
+在受保护的模型上下文中，并能在 Work 迁移与失败请求恢复后继续存在。新请求获得
+自己的范围；仅导出、仅取信息的请求不继承旧的审阅义务。被恢复的工具结果与既有
+宿主状态说明，仍作为按时间排列的助手历史存在，并带有结构化的工具身份与错误状
+态。它们绝不会被追加到当前系统策略，也不会被表述成新的用户请求。同一规则在恢
+复同一模型与切换提供方时都适用。历史记录参与对话预算与压缩；而真实执行结果的
+权威依据始终是持久化回执与产物版本。
 
-## Artifacts, edits, and recovery
+图像在被对话模型解析之前，保持其原生视觉表示。文本压缩收到的是图像身份与字节
+元数据，而非 Base64 传输数据。上下文估算为视觉输入预留额度，而不是把该编码当
+作语言 token 计数。
 
-Source location can explicitly return no edit permission for a protected or
-different document. Script character references resolve against the cast before
-the full narrative is supplied; that focus travels with the selected dialogue
-and the execution receipt. A conversational exchange is located from context,
-while individual speech positions use indexed source order. Localized writing
-executes the original author request within both its immutable permission and
-any narrower current-operation ranges. Full-work creative guidance does not
-replace a bounded editing instruction.
-After an edit, immutable permissions are projected onto the current source before
-building replacement slots. Ambiguous mappings fail without guessing. Narrower
-operation ranges intersect those slots before a writer runs; earlier allowed
-changes outside this operation remain intact. Script dialogue selections exclude
-their physical line terminators, preserving Markdown structure and line numbers.
-Package fidelity review receives the package and complete manuscript without
-creative-writing methodology, and retains the same paired-source evidence checks.
+外部文件读取遵循同一区分：受支持的图像签名产成原生像素与校验和回执；其他二进
+制数据不能变成 UTF-8 散文。跨请求时，成功的读取在模型上下文中保留可寻址的
+源／版本回执。它们的完整正文仍留在会话记录中，需要时可以再次读取。已登记的源
+必须带上其 Work 身份，因为仅凭产物 ID 并不全局唯一。当前请求的观察结论与读取
+错误保留完整内容；加载历史不会改动已存储的记录。
 
-Studio derives download controls from committed export receipts. Each download
-reads and verifies the exact artifact revision recorded in that receipt, so a
-later export cannot silently change an earlier download link.
+封面交付同样从当前作者的请求中识别。已保存的 Work 级封面需求在部分生产后仍存
+在，但不会在后续仅改手稿的修订或审阅中强制进行图像生成。重试原请求会保留其封
+面义务。较旧的已保存请求台账会重新抽取该范围，同时不丢弃其审阅／导出绑定与回
+执。
 
-- Read, review, and export resolve registered artifact versions and verify their
-  checksums. A missing artifact returns a recoverable, typed lookup error.
-- Review-and-export fixes one version for both operations. Content findings and
-  successful execution are separate results. Valid current-artifact delivery
-  attempts retain their review/export obligations through failure. Export alone
-  cannot fulfill a failed review; completion requires each operation's current
-  revision receipt. Explicit historical reviews remain snapshot evidence.
-- Chapter exports measure their actual source text in its native language unit,
-  independent of cached chapter counts. Export receipts bind the complete source
-  and its length contract. Draft export remains available; final delivery checks
-  explicit author bounds and rejects stale exports. Chapter-only production checks
-  the chapters it touched; exporting a book checks every exported chapter.
-  Approximate length targets alone never become hard acceptance bounds.
-- Each produced chapter retains the original author's applicable length contract.
-  A new explicit target or range replaces that chapter's previous contract;
-  unrelated revisions retain it. Preserved imported text keeps its own contract.
-  Explicit bounds are checked before draft state settlement, so downstream
-  chapters do not depend on prose already known to require length repair.
-  Rejected complete drafts and revisions remain private recovery candidates,
-  bound to their source authority, request and contract. Recovery resumes the
-  closest candidate without treating it as accepted source.
-- Reviewers submit individual findings with source addresses, then select the
-  accepted finding codes for their final report. The host validates each finding
-  and assembles the report. A final report cannot reference an unaccepted finding;
-  corrections replace the same code. Independent findings may share one model
-  response. The host returns the actual selected excerpts, and finalization must
-  occur in a later response after that readback. Resolving a source address does
-  not prove a finding. Prior critique and delegated suggestions are rechecked
-  against current text and author constraints, not promoted to new requirements.
-  The review session has a bounded number of model turns.
-- Translation review reads the original independently before comparing it with
-  the current target. Original, target and the fallible independent reading are
-  aligned by segment. Translation issues require verified original and target
-  excerpts; the independent reading cannot serve as evidence or replace the
-  published translation. Review reports retain those excerpts and bind findings
-  to the reviewed target revision. Failed review preserves the prior report,
-  source, target and glossary.
-- Chapter review findings retain the reviewed prose hash. A later revision can
-  reuse content issues only when that hash matches the current prose; stale or
-  unbound findings and execution issues do not become writing instructions.
-  Completion summaries include only findings for the current registered revision,
-  including when the request ends blocked before its normal delivery checks.
-  Earlier findings remain in their original review and execution records.
-- Existing-chapter context carries the original author request separately from
-  the coordinator's revision instructions. A synthesized task memo is not a
-  story fact or an additional author requirement. Localized writers use the
-  author request, factual references and current review evidence. Whole-chapter
-  revisions retain the detailed instruction within the original authority.
-- Scoped chapter revisions share one replacement-length budget across all
-  authorized selections. Failed submissions report each field's source and
-  replacement count and the complete required reduction or increase. The
-  assembled chapter remains the authoritative length check. Recovery retains
-  the closest candidate and the original edit permission.
-- Local revisions preserve content outside the author's permitted range. The
-  request's original baseline remains available across retries for comparison.
-  Conversational agents edit through the scoped revision action; raw artifact
-  replacement is an internal commit primitive or an explicit host operation.
-  The same boundary covers raw chapter patches and replacements. Generated
-  chapter revisions default to source-bound edits with the persisted length
-  contract; a whole-chapter rewrite is an explicit authoring choice.
-- Short-fiction book-title changes require separate permission from the original
-  author request. A title-only revision preserves chapter prose, chapter headings,
-  opening, and the exact outline bytes. The existing revision checkpoint retains
-  the generated title across interruption; recovery does not generate it again.
-  Successful publication updates the Work title, manuscript title and production
-  contract together with their registered versions. A replaced title-named copy
-  becomes historical; the canonical full manuscript remains available. Managed
-  package filenames are reserved, so a matching book title cannot overwrite them.
-  Existing sales copy, cover and exports remain at their recorded versions until
-  the author requests those separate stages.
-  Generic generated edits of the short manuscript or its rendered copies return
-  the native revision action before invoking a writer. They cannot bypass author
-  scope by regenerating a serialized manuscript. Explicit host replacements and
-  historical-version adoption retain their validated projection commit.
-- A short-fiction stage reports its own observations and current measurable
-  manuscript constraints. Earlier packaging or cover observations stay in
-  persisted production history and are not re-emitted as findings of a later
-  manuscript revision or review.
-- Short-fiction reviews receive the persisted length requirements and a verified
-  request-baseline comparison. Changed chapters have citable earlier text;
-  unchanged chapters are compared in full without duplicating their text in the
-  model context. Review state records both artifact versions and checksums.
-- State projection review receives the actual before/proposed fact and hook
-  records, including fact validity and historical entries, plus chapter prose.
-  A derived active-state table is not the complete factual record. Corrections
-  identify a proposed record and cite chapter evidence; only those corrections
-  feed settlement recovery. Content review owns alignment with planning and
-  authoring documents. An unchanged projection still needs checking because it
-  may have omitted a new chapter event.
-- Atomic file sets journal multi-file writes. Interrupted operations can recover
-  without treating an unfinished candidate as an accepted version.
-- Filesystem discovery, pending writes, acceptance scopes, and image receipts
-  use the same `/`-separated artifact identity on all platforms. One native path
-  and its registered path must not create competing updates to one artifact.
-- Short-fiction revision checkpoints carry a stable operation identity and
-  completed chapter progress. A changed instruction cannot silently reset that
-  operation; source changes are detected before resuming.
-- Successful recovery writes bind an unbound session to their canonical Work
-  and refresh its tools. Reading another Work does not change the session target.
-- Short-fiction production retains a requested cover across draft checkpoints.
-  Delivery requires a readable, checksum-verified current cover artifact; a
-  cover prompt alone does not satisfy that requirement.
-- Derivative works retain registered source-version references. Source selection
-  and confirmation preserve the requested output constraints.
-  Directory imports pin the complete selected membership and each revision;
-  retries read those snapshots even if current files change or disappear.
+短篇规划记录适用的创作约束。后续草稿调用可以继承这些约束；审阅接收一个 Work
+与审阅范围，包装（packaging）接收一个 Work 与包装方向。审阅与包装不需要占位
+性的章节长度、开篇长度或封面参数，这些阶段也不能改变已持久化的手稿约束。被显
+式请求的封面会针对当前活动 Work 进行校验，即使先前某次生产目标并不要求封面。
+已包装的作品以当前包装的故事与视觉简述为依据来落定其封面；导入的写作范例不会
+被用来替代已完成的故事。图像生成只激活封面方法论。
 
-## Interactive and visual output
+## 产物、编辑与恢复
 
-World state, events, choices, and scene presentation are persisted together at
-their domain boundaries. Prose-only scene revisions preserve world state and
-choices. Player actions retain the actual player input; bounded context includes
-earlier narrative evidence as well as the current state. Interactive-film edits
-receive the complete graph's authoring context while keeping write scope bounded.
-Physical placement is identified by `value.role=placement` (entity to destination)
-or `value.role=holding` (holder to object), independently of free-form edge labels.
-Legacy `at`, `within`, `holding` and `holds` representations remain readable.
-Ending a tracked physical location, containment or holding relation must retain
-a resulting placement, or an explicit entity-status change recording intentional
-disappearance/consumption. The host rejects silent placement loss before commit
-and returns the affected identities for correction of the same turn. This checks
-that a disposition is recorded; it does not infer its meaning from action prose
-or certify the model's semantic interpretation. Relationship upserts include
-returns to locations/holders that appeared earlier in history.
-New graph display text is checked before persistence; wholly Unicode-escaped
-labels receive a field-addressed error for model correction. Opaque state values
-and mixed prose/code are preserved. Full-graph validation also protects exports.
-Players and the graph editor resolve registered speaker IDs to character names.
+源位置可以显式返回"无编辑权限"，用于受保护文档或其他文档。剧本角色引用在全
+量叙事被送入之前先对演员表（cast）解析；该聚焦点随选定的对白与执行回执一起传
+递。一段对话交换由上下文定位，而单条发言位置使用带索引的源顺序。局部化写作在
+其不可变权限与任何更窄的当前操作范围之内执行原始作者请求。适用于整部作品的创
+作指导不替代一条有边界的编辑指令。
 
-Image revisions can send the previous image as a provider reference. Image
-generation waits outside the Work mutation lock, then commits against its
-captured moment. A failed replacement retains the previous successful image.
-Provider credentials are only retried for image downloads on that provider's
-own origin.
-Background illustration progress and failures remain visible beside the chat
-input when the world inspector is collapsed. The inspector offers a retry for
-the enabled missing illustrations and suppresses duplicate in-flight requests.
+一次编辑之后，不可变权限被投影到当前源上，然后再构建替换槽位。有歧义的映射直
+接失败，不做猜测。更窄的操作范围在写手运行前与这些槽位求交；本次操作之外更早
+被允许的改动保持完整。剧本对白选区排除其物理行终止符，以保留 Markdown 结构与
+行号。包装保真度审阅接收包装与完整手稿，但不接收创作方法论，并保留同样的成对
+源证据校验。
 
-## Compatibility
+Studio 从已提交的导出回执中推导下载控件。每次下载都读取并校验该回执中记录的
+确切产物修订号，因此后续导出无法悄悄改变更早的下载链接。
 
-Node.js 22.16.0 or later is required. Core, Studio, and CLI package versions are
-aligned at 2.0.0. Legacy migration is available through `inkos work migrate`;
-preview before applying with `--apply`. Migration preserves legacy source files
-and reports conflicts rather than overwriting them.
+- 读取、审阅与导出都会解析已登记的产物版本并校验其校验和。产物缺失时返回一个
+  可恢复的、带类型的查找错误。
+- 审阅并导出（review-and-export）为两种操作固定同一个版本。内容发现与执行成功
+  是彼此分离的结果。对当前产物有效的交付尝试，在跨过失败时仍保留其审阅／导出
+  义务。仅导出无法满足一次失败的审阅；完成需要每个操作各自的当前修订回执。显
+  式请求的历史审阅仍作为快照证据。
+- 章节导出以其原生语言单位度量其真实源文本长度，独立于缓存中的章节字数。导出
+  回执绑定完整源与其长度契约。草稿导出仍然可用；最终交付会检查作者显式给出的
+  上下界，并拒绝陈旧导出。仅产出章节时检查它触及的章节；导出整本书时检查每一
+  个被导出的章节。仅凭近似长度目标永远不构成硬性验收边界。
+- 每个已产出的章节保留原始作者适用的长度契约。新的显式目标或区间替换该章节先
+  前的契约；无关的修订保留它。被保留的导入文本保持其自身契约。显式上下界在草
+  稿状态结算之前检查，因此下游章节不会依赖一段已知需要长度修复的散文。被拒的
+  完整草稿与修订仍是私有恢复候选，绑定其源权威、请求与契约。恢复从最接近的候
+  选继续，而不把它当作已验收的源。
+- 审阅者提交带源地址的单条发现，然后为其最终报告选择已接受的发现代码。宿主校
+  验每条发现并组装报告。最终报告不能引用未被接受的发现；更正会替换同一代码。
+  相互独立的发现可以共享一次模型响应。宿主返回实际选定的摘录，而定稿必须发
+  生在该回读之后的另一次响应中。解析出一个源地址并不能证明一条发现。先前的批
+  评与被派发的建议要针对当前文本与作者约束重新核对，而不是被提升为新的需求。
+  审阅会话有受限的模型轮次额度。
+- 翻译审阅先独立阅读原文，再与当前译文比较。原文、译文与那个可能出错的独立阅
+  读按段落对齐。翻译问题必须提供经过核验的原文与译文摘录；独立阅读不能充当证
+  据，也不能替代已发布的译文。审阅报告保留这些摘录，并把发现绑定到被审阅的译
+  文修订号。审阅失败会保留先前的报告、源、译文与术语表。
+- 章节审阅发现保留被审阅散文的哈希。后续修订只有在哈希与当前散文匹配时才能复
+  用内容问题；陈旧或未绑定的发现以及执行问题不会变成写作指令。完成摘要只包含
+  当前已登记修订号的发现，包括请求在正常交付检查之前以阻塞结束的情况。更早的
+  发现留在其原始审阅与执行记录中。
+- 既有章节的上下文把原始作者请求与协调者的修订指令分开携带。一份合成的任务备
+  忘既不是故事事实，也不是额外的作者需求。局部化写手使用作者请求、事实引用与
+  当前审阅证据。整章修订在原始权威之内保留详细指令。
+- 限定范围的章节修订在所有已授权选区之间共享同一份替换长度预算。失败提交会报
+  告每个字段的源长度与替换长度，以及完整的所需削减量或增加量。组装后的章节仍
+  是长度权威检查。恢复保留最接近的候选与原始编辑权限。
+- 局部修订保留作者许可范围之外的内容。请求的原始基线在多次重试之间保持可用以便
+  比较。对话式 agent 通过限定范围的修订动作进行编辑；裸产物替换是内部提交原语
+  或显式的宿主操作。同一边界覆盖裸章节补丁与整体替换。生成的章节修订默认使用
+  绑定源的编辑，并沿用已持久化的长度契约；整章重写是显式的创作选择。
+- 短篇书名变更需要独立于原始作者请求的单独权限。仅改标题的修订保留章节散文、
+  章节标题、开篇以及大纲的确切字节。既有修订检查点在中断后保留已生成的标题；
+  恢复不会再次生成它。成功发布时，连同其已登记版本一并更新 Work 标题、手稿标
+  题与生产契约。被替换的以标题命名的副本转为历史版本；规范完整手稿仍然可用。
+  受管理的包装文件名是保留名，因此同名书名无法覆盖它们。既有销售文案、封面与
+  导出保持其记录的版本，直到作者请求那些独立阶段。
+- 对短篇手稿或其渲染副本的通用生成式编辑，在调用写手之前会返回原生修订动作。
+  它们不能通过重新生成一份序列化手稿来绕过作者范围。显式的宿主替换与历史版本
+  采纳保留其经过校验的投影提交。
+- 短篇的每个阶段汇报自身的观察结论与当前可度量的手稿约束。更早的包装或封面观
+  察结论留在持久化生产历史中，不会作为后续手稿修订或审阅的发现被重新报送。
+- 短篇审阅接收已持久化的长度要求，以及一份经过核验的请求基线对比。已变更章节
+  拥有可引用的早前文本；未变更章节则整体比较，而不在模型上下文中重复其文本。
+  审阅状态同时记录两边的产物版本与校验和。
+- 状态投影审阅接收实际的改动前／拟定事实与钩子记录，包括事实有效性与历史条目，
+  以及章节散文。派生出的活动状态表不是完整的事实记录。更正须指明一条拟定记录
+  并以章节证据引用；只有这些更正会喂给结算恢复。内容审阅负责与规划文档及写作
+  文档的对齐。未发生变化的投影仍需要检查，因为它可能遗漏了新章节中的事件。
+- 原子文件集为多文件写入做日志。被打断的操作可以恢复，而不会把未完成的候选当
+  作已验收版本。
+- 文件系统发现、待处理写入、验收范围与图像回执在所有平台上使用同一套以 `/` 分
+  隔的产物身份。同一产物的原生路径与其登记路径不得造成相互竞争的更新。
+- 短篇修订检查点携带稳定的操作身份与已完成的章节进度。指令变更不能悄悄重置该
+  操作；恢复之前会先检测源变更。
+- 成功的恢复写入会把未绑定会话绑定到其规范 Work，并刷新其工具。读取另一个
+  Work 不会改变会话的目标。
+- 短篇生产在草稿检查点之间保留被请求的封面。交付要求存在一个可读、校验和可验
+  证的当前封面产物；仅有一条封面提示词不能满足该要求。
+- 衍生作品保留已登记的源版本引用。源选择与确认保留被请求的输出约束。
+  目录导入固定完整的选定成员集合与各自的修订号；即使当前文件发生变化或消失，
+  重试也读取这些快照。
 
-Model cards declare request constraints independently of the gateway protocol.
-Text-producing workers and tool-producing workers share the final payload
-normalizer across the Pi SDK and custom HTTP transports.
-Requests use the protocol default for tool selection, while the host requires
-the originally selected tool result. Sampling parameters are omitted by default;
-only explicit configuration or per-call user overrides supply a temperature.
-Creative agents do not inject stage-specific sampling presets. A missing result receives explicit tool-contract feedback
-on its bounded retry; another missing result fails with
-`MODEL_REQUIRED_TOOL_MISSING`. Models that prohibit sampling overrides receive
-their server defaults. Sonnet 5.5's documented limits and request constraints
-apply through both native Claude and OpenAI-compatible gateways.
-Malformed structured results receive bounded schema feedback with field paths,
-expected and received types, and native JSON container instructions when needed.
-The host does not rewrite malformed prose into a passing result.
+## 交互与视觉输出
 
-## Verification recorded on 2026-09-25
+世界状态、事件、选项与场景呈现，都在各自的领域边界上一并持久化。仅改散文的场
+景修订保留世界状态与选项。玩家动作保留实际的玩家输入；有界上下文既包含当前的
+状态，也包含更早的叙事证据。互动电影编辑接收整张图的创作上下文，同时保持写范
+围有界。物理放置通过 `value.role=placement`（实体→目的地）或 `value.role=holding`
+（持有者→物件）标识，与自由格式的边标签无关。旧式 `at`、`within`、`holding` 与
+`holds` 表示仍可读。结束一条被追踪的物理位置、容纳或持有关系时，必须保留一个结
+果性放置，或记录一次显式的实体状态变更以表示有意的消失／消耗。宿主在提交前拒绝
+静默的放置丢失，并返回受影响的身份以便在同一轮内更正。这只检查处置（disposition）
+是否被记录；它不从动作散文推断其含义，也不认证模型的语义解释。关系 upsert 包含
+返回到历史中更早出现过位置／持有者的情况。
+新的图谱展示文本在持久化前会被检查；完全被 Unicode 转义的标签会收到一个按字段
+定位的错误，供模型更正。不透明状态值与散文／代码混排的内容会被保留。全图校验
+同时保护导出。玩家与图谱编辑器把已登记的说话者 ID 解析为角色名。
 
-This section records that historical candidate. Current design alignment,
-evidence boundaries and the next acceptance goals are maintained in
-[the 2026-10-12 progress review](../docs/harness-result-first-redesign.md#20-目标与进度审查2026-10-12).
+图像修订可以把上一张图作为提供方参考图发送。图像生成在 Work 变更锁之外等待，然
+后按其捕获的时刻提交。替换失败时保留上一次成功的图像。
+提供方凭据仅针对该提供方自身源站上的图像下载进行重试。
+当世界检查器折叠时，背景插画的进度与失败信息仍显示在聊天输入框旁边。检查器为已
+启用但缺失的插画提供重试，并抑制重复的在途请求。
 
-The frozen `delivery-verification-2026-09-25` candidate has source digest
-`7fe5443820cf7e566c68765ce9f3d86ca6820c76d7fdb5b5874d52d011456232`.
-Its 758 source files match implementation commit `7e60e13`. Subsequent Windows
-integration fixes normalize artifact identities before deduplication and scope
-checks, and close cached test sessions before deleting their temporary projects.
-The frozen candidate remains unchanged; its real-model evidence describes that
-baseline, while GitHub CI checks the current integration commit.
+## 兼容性
 
-- Node 22 and Node 24 each passed 1,093 checks: Core 701, Studio 304, CLI 88.
-- Fresh installation matched all 1,779 packaged production files.
-- Configured migration preserved the legacy files and chapter content.
+要求 Node.js 22.16.0 或更高版本。Core、Studio 与 CLI 的包版本对齐为 2.0.0。旧版
+迁移通过 `inkos work migrate` 提供；先用 `--apply` 预览再应用。迁移保留旧版源文
+件，并报告冲突而不是覆盖它们。
 
-Full real-model acceptance for all 13 creative types on this same frozen
-candidate remains in progress. Earlier candidates' completed journeys do not
-count as this candidate's acceptance. Content, cover, and market acceptance
-remain separate from the engineering checks above. Merging this implementation
-does not assert that stable-release acceptance has completed.
+模型卡（model card）独立于网关协议声明请求约束。产生文本的 worker 与产生工具调
+用的 worker，在 Pi SDK 与自定义 HTTP 传输之间共享同一个最终载荷规范化器。请求在
+工具选择上使用协议默认值，而宿主要求得到最初选定的那个工具结果。采样参数默认省
+略；只有显式配置或按调用给出的用户覆盖才提供 temperature。创作类 agent 不注入
+分阶段的采样预设。结果缺失时，在其有界重试上收到显式的工具契约反馈；再次缺失则
+以 `MODEL_REQUIRED_TOOL_MISSING` 失败。禁止采样覆盖的模型获得其服务端默认值。
+Sonnet 5.5 的文档化限制与请求约束，在原生 Claude 与 OpenAI 兼容网关两条通道上都
+适用。格式错误的结构化结果会收到有界的 schema 反馈，包含字段路径、期望类型与实
+际类型，必要时还有原生 JSON 容器指令。宿主不会把格式错误的散文改写成一份能通过
+的结果。
+
+## 2026-09-25 记录的验证
+
+本节记录的是那个历史候选。当前的设计对齐、证据边界与下一批验收目标维护在
+[2026-10-12 进度审查](../docs/harness-result-first-redesign.md#20-目标与进度审查2026-10-12)。
+
+冻结的 `delivery-verification-2026-09-25` 候选，其源码摘要为
+`7fe5443820cf7e566c68765ce9f3d86ca6820c76d7fdb5b5874d52d011456232`。
+它的 758 个源文件匹配实现提交 `7e60e13`。随后的 Windows 集成修复在去重与范
+围检查之前规范化产物身份，并在删除其临时项目之前关闭缓存的测试会话。冻结候选保
+持不变；其真实模型证据描述的是那个基线，而 GitHub CI 检查的是当前集成提交。
+
+- Node 22 与 Node 24 各通过 1,093 项检查：Core 701、Studio 304、CLI 88。
+- 全新安装与全部 1,779 个打包生产文件一致。
+- 配置化迁移保留了旧版文件与章节内容。
+
+在同一个冻结候选上，全部 13 种创作类型的完整真实模型验收仍在进行中。更早候选已
+完成的旅程不计入本候选的验收。内容、封面与市场验收与上述工程检查相互独立。合并
+该实现并不表示稳定版验收已经完成。

@@ -1,5 +1,5 @@
-# Draw the commissioned cover
+# 绘制受托封面
 
-Place the focal character, gesture and central object so that the conflict reads at thumbnail size. Give the commissioned title enough space and contrast to remain legible.
+把焦点角色、手势与核心物件安排到使冲突在缩略图尺寸下即可读出的位置。给受托标题留出足够的空间与对比度，使其保持可读。
 
-For writing on an object, use the exact short inscription commissioned by the author or established for that object in the depicted scene. Keep its owner, value and unit together. When a proposed composition or a previous illustration gives an entry that the source does not establish, leave that field blank or use indistinct graphic marks. Letter an expressly commissioned inscription fully and clearly. Palette, pose, camera angle and layout belong to the drawing direction.
+对于物件上的文字，使用作者委托的、或该物件在被描绘场景中已确立的确切简短题字。把它的所有者、数值与单位放在一起。当某个拟定构图或先前的插画给出了源未确立的条目时，就把该字段留空，或使用不清晰的图形痕迹。把所有明确委托的题字完整、清晰地写上。色板、姿态、机位角度与布局属于绘制方向。

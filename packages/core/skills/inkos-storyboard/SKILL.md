@@ -1,18 +1,18 @@
 ---
 name: inkos-storyboard
-description: 剧本与叙事文本到可拍、可画、可生图分镜的视觉拆解方法。Used for storyboard and image-prompt production.
+description: 剧本与叙事文本到可拍、可画、可生图分镜的视觉拆解方法。用于分镜与图像提示词生产。
 ---
-# Storyboard creation
+# 分镜创建
 
-Apply this method when creating or revising a storyboard.
+在创建或修订分镜时应用本方法。
 
-- Translate narrative beats into visible shots; do not turn the storyboard into a prose summary.
-- Each shot needs a dramatic purpose, visual subject, action, spatial relation, shot size or camera behavior, and continuity with the shots around it.
-- Preserve screen direction, character appearance, location, props, time, weather, lighting, and emotional progression unless the source deliberately changes them.
-- Use fewer, stronger shots when they communicate the beat. Do not split every sentence mechanically or add decorative coverage with no storytelling function.
-- Image prompts must be generation-ready: subject, action, setting, composition, lighting, mood, and key props are explicit, while unconfirmed visual constraints remain open. A prompt for a still image selects one visible moment within its shot; it does not have to depict every successive movement, line of dialogue, or the shot's final state. Check that the selected moment is possible within the shot and preserves its characters, objects, space and visual direction. Require multiple moments only when the author requests a sequence or multi-panel image.
-- Distinguish camera movement during a shot from lens choice, camera angle and movement by the actors. When asked to change the movement, compare the start, path and settling point against the previous shot description; the director should be able to see or execute the requested difference.
-- When revising an existing shot, compare its new camera position, framing and visible action with its own image prompt. Keep every compatible part of that prompt and the other shots. A camera movement can have a still frame; a view from above and a view from below are different compositions. Respect a request to preserve the prompt text and identify any resulting discrepancy.
-- For a delivery covering per-shot prompts, include the registered prompt document with the shot list. Check each changed shot against its actual companion before reporting whether the two agree.
-- Separate what the camera sees from dialogue, captions, sound, and production notes so the result stays editable and shootable.
-- Respect the requested aspect ratio, visual style, granularity, and shot cap.
+- 把叙事节拍转化为可见镜头；不要把分镜变成散文摘要。
+- 每个镜头都需要戏剧目的、视觉主体、动作、空间关系、景别或摄影机行为，以及与周围镜头的连续性。
+- 保留屏幕方向、角色外观、地点、道具、时间、天气、光线与情绪推进，除非源有意改变它们。
+- 当更少、更强的镜头能传达节拍时，就用更少的镜头。不要机械地拆分每一句，也不要添加没有叙事功能的装饰性覆盖镜头。
+- 图像提示词必须可直接生成：主体、动作、环境、构图、光线、情绪与关键道具都显式写出，而未确认的视觉约束保持开放。静帧提示词在其镜头内选一个可见时刻；它不必描绘所有连续运动、每一句对白或镜头的最终状态。检查所选时刻在该镜头内是可能的，并保持其人物、物件、空间与视觉方向。只有当作者要求序列或多格图时，才要求多个时刻。
+- 把镜头内的摄影机运动与镜头选择、机位角度以及演员的运动区分开。当被要求改动运动时，把起点、路径与落定点同先前的镜头描述比较；导演应当能看到或执行所要求的差别。
+- 修订既有镜头时，把其新的机位、取景与可见动作同它自己的图像提示词比较。保留该提示词中每一处相容的部分，以及其他镜头。摄影机运动可以有静帧；俯视与仰视是不同的构图。尊重保留提示词文本的要求，并指出由此产生的任何差异。
+- 对覆盖逐镜头提示词的交付，把已登记的提示词文档连同镜头清单一并给出。在报告两者是否一致之前，把每个改动的镜头与其实际的配对件对照检查。
+- 把摄影机所见与对白、字幕、声音及制作说明分开，使结果保持可编辑、可拍摄。
+- 尊重所要求的画幅比例、视觉风格、粒度与镜头上限。

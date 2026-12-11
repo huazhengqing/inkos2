@@ -1,19 +1,19 @@
-# Long-form market research rubric
+# 长篇市场研究评分表
 
-## Evidence
+## 证据
 
-- Record source, publication date, observation window, platform, and whether a number is first-party, third-party, or inferred.
-- Distinguish durable reader needs from a temporary chart pattern.
-- Compare at least two sources when making a market-level claim.
-- State missing evidence rather than filling it with genre common sense.
+- 记录来源、发布日期、观察窗口、平台，以及某个数字是一手、三方还是推断所得。
+- 把持久的读者需求与临时的榜单形态区分开。
+- 作出市场层论断时至少比较两个来源。
+- 明确说明缺失的证据，而不是用题材常识去填补。
 
-## Deliverable
+## 交付物
 
-1. Market boundary and user objective.
-2. Observed signals with sources.
-3. Audience and reading-context implications.
-4. Transferable story mechanisms.
-5. Risks, saturation, and counter-signals.
-6. Two or three differentiated directions, not a single mandatory formula.
+1. 市场边界与用户目标。
+2. 带来源的已观察信号。
+3. 受众与阅读情境的含义。
+4. 可迁移的故事机制。
+5. 风险、饱和与反向信号。
+6. 两到三个有区分度的方向，而不是一条必须遵守的公式。
 
-Do not copy titles, character configurations, signature scenes, or wording from a comparable work.
+不要照抄对标作品的标题、角色配置、标志性场景或措辞。

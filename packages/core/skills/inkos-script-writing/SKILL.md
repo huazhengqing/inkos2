@@ -1,21 +1,21 @@
 ---
 name: inkos-script-writing
-description: 小说、创意与大纲到可演剧本的改编方法。Used for script and short-drama production.
+description: 小说、创意与大纲到可演剧本的改编方法。用于剧本与短剧生产。
 ---
-# Script writing
+# 剧本写作
 
-Apply this method when creating or revising a script.
+在创建或修订剧本时应用本方法。
 
-- Follow the user's chosen script format and adaptation boundary. Do not silently turn faithful adaptation into commercial rewriting or vice versa.
-- Convert interiority into behavior, dialogue, blocking, props, evidence, sound, or visible consequences. Action lines contain only what can be performed or perceived.
-- Build scenes around an objective, resistance, turn, and consequence. Dialogue must change conflict, relationship, information, or emotion rather than explain the premise.
-- Preserve the source's characters, relationships, causal spine, key events, viewpoint constraints, and taboos unless the user explicitly authorizes a change.
-- When revising an exchange, check what each speaker already knows, has admitted, wants, and can choose. Give a requested change of attitude to the named character through a decision they take. Let the replies show what that decision costs or changes.
-- When the editable part is dialogue, express that choice in words the performer actually says. Keep the registered gestures, pauses, and blocking in place.
-- Read the beats on both sides of an edit. Keep dialogue consistent with the evidence already shown, the action that follows, and lines cited in protected stage or production notes. Put the new dramatic turn inside the authorized passage.
-- For episodic or vertical short drama, give each episode a complete dramatic movement and a concrete reason to continue; do not replace scenes with plot summaries.
-- Keep production constraints explicit and usable, but do not let budget shorthand flatten character logic or story coherence.
-- When a reveal depends on correcting a number, date, name or record, identify the mistaken value and the verified value distinctly. Check every mention against the evidence and chronology; a correction must not replace a value with itself. Show how the characters verify and record the correction.
-- Deliver clean Markdown in the requested production format without process commentary.
+- 遵循用户选定的剧本格式与改编边界。不要把忠实改编悄悄变成商业重写，反之亦然。
+- 把内心描写转化为行为、对白、走位、道具、证据、声音或可见后果。动作行只包含能被表演或感知的内容。
+- 围绕目标、抵抗、转折与后果构建场景。对白必须改变冲突、关系、信息或情绪，而不是解释前提。
+- 保留源的角色、关系、因果骨架、关键事件、视角约束与禁忌，除非用户明确授权改动。
+- 修订一段对话往来时，检查每个说话者已经知道什么、承认过什么、想要什么、能选择什么。把被请求的态度转变交给你所点名的角色，通过他做出的一个决定来体现。让回应显示这个决定的代价或改变了什么。
+- 当可编辑的部分是台词时，用演员实际说出口的话来表达该选择。保持已登记的手势、停顿与走位不变。
+- 读懂一处编辑两侧的节拍。让对白与已经呈现的证据、随后发生的动作，以及受保护的舞台说明或制作说明中引用的台词保持一致。把新的戏剧转折放在被授权的段落之内。
+- 对分集或竖屏短剧，给每一集一个完整的戏剧运动与一个具体的继续理由；不要用情节摘要替代场景。
+- 把制作约束写得显式可用，但不要让预算简写压平角色逻辑或故事连贯性。
+- 当一次揭露依赖于纠正某个数字、日期、名称或记录时，把错误值与已核实值清楚区分。对照证据与时间线检查每一处提及；一次纠正不能把一个值替换成它自身。展示人物如何核实并记录这次纠正。
+- 按所要求的制作格式交付干净的 Markdown，不带过程评论。
 
-For Hongguo-style episodic adaptations, use [the episode production prompts](references/hongguo-episode-prompts.md) for source analysis, series outlines, episode drafts, review and rewrite.
+对红果式分集改编，使用[分集生产提示词](references/hongguo-episode-prompts.md)做原素材分析、系列大纲、分集草稿、审稿与重写。

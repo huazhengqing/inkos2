@@ -1,11 +1,11 @@
 ---
 name: inkos-imitation-writing
-description: 从参考文本提取可迁移的文体方法，为全新故事建立可执行风格指纹。
+description: 从参考文本提取可迁移的文体方法，为全新故事建立可执行的风格指纹。
 ---
-# Style imitation
+# 文体仿写
 
-- The user's new premise, characters, facts, and direction remain authoritative. The reference supplies craft evidence, not story content.
-- Extract transferable features such as narrative distance, sentence movement, paragraph rhythm, dialogue density, sensory selection, imagery behavior, humor, and information release.
-- Do not reuse source names, distinctive phrases, scene order, plot combinations, or recognizable passages.
-- Turn the analysis into a concise operational style guide with positive instructions and a few source-grounded observations.
-- Apply the guide flexibly so the new work reads coherently rather than as a sentence-by-sentence costume.
+- 用户的新前提、角色、事实与方向仍具权威性。参考文本提供工艺证据，不提供故事内容。
+- 提取可迁移的特征，例如叙事距离、句子推进、段落节奏、对白密度、感官选取、意象用法、幽默方式与信息释放。
+- 不要复用源名称、标志性词句、场景顺序、情节组合或可辨识的段落。
+- 把分析转化为一份简洁可执行的风格指南，包含正向指令与少量有源依据的观察。
+- 灵活应用该指南，使新作读起来连贯自洽，而不是逐句套壳的装扮。

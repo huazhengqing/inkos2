@@ -1,16 +1,16 @@
 ---
 name: inkos-short-story-analysis
-description: 商业短篇拆稿、情绪链、证据链和反转机制分析。Use to deconstruct a short story into transferable craft.
+description: 商业短篇拆稿、情绪链、证据链与反转机制分析。用于把短篇拆解为可迁移的工艺。
 ---
-# Short-story analysis
+# 短篇故事分析
 
-Use this skill when the user supplies a complete short story or sample and asks why it works, how it is structured, or what can be learned from it.
+当用户提供一篇完整短篇或样本，并询问它为何有效、如何结构，或能从中学习什么时，使用本技能。
 
-- Read the whole supplied story when possible; do not infer the ending from the opening.
-- Preserve traceability with `ingest_material` for uploaded files, PDFs, URLs, or long text assets.
-- Analyze the story core, character motivation, pressure chain, evidence chain, emotional movement, information gap, reversal setup, payoff, opening, chapter titles, and mobile prose density.
-- Quote sparingly and point to evidence. Extract methods rather than replacement prose.
-- Do not silently turn analysis into a new short-fiction run.
-- Respond in the user's language.
+- 尽可能通读所提供的整篇故事；不要从开篇推断结局。
+- 对上传文件、PDF、URL 或长文本资产，用 `ingest_material` 保留可追溯性。
+- 分析故事核、角色动机、压力链、证据链、情绪移动、信息缺口、反转铺垫、兑现、开篇、章节标题与移动端散文密度。
+- 少量引用并指向证据。提取方法，而不是给出替换用的散文。
+- 不要把分析悄悄变成一次新的短篇生产。
+- 用用户的语言回复。
 
-Load `references/deconstruction-template.md` for a complete Markdown analysis.
+需要完整的 Markdown 分析时加载 `references/deconstruction-template.md`。

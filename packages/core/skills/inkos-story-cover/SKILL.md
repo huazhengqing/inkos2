@@ -1,32 +1,32 @@
 ---
 name: inkos-story-cover
-description: 根据作品、平台与用户视觉要求设计或生成封面。Use for story-cover direction and confirmed cover generation.
+description: 根据作品、平台与用户的视觉要求设计或生成封面。用于故事封面方向与已确认的封面生成。
 ---
-# Story cover
+# 故事封面
 
-Use this skill when the user wants cover strategy, a cover prompt, generation, or regeneration.
+当用户想要封面策略、封面提示词、生成或重新生成时，使用本技能。
 
-- Start from the actual work: title, genre, protagonist, central conflict, emotional promise, platform, and display size.
-- Treat the user's visual instructions as authoritative. Do not impose a fixed InkOS house style, watermark, frame, collage, typography, or text prohibition.
-- Distinguish a mobile book cover, cinematic key art, interactive-world scene image, character image, and item image. They serve different purposes.
-- When the author names visual examples, inspect their registered images and pass those revisions as style references. Use their drawing treatment and title hierarchy to depict the new story. When a fresh drawing is requested, the supplied examples still guide the medium.
-- When the composition depicts a verifiable event or piece of evidence, read the passage that establishes it and pass its registered line range in `storyExcerpts`. Check the resulting image against what the reader can see in that passage, including details inside a depicted record when they matter to the story. A decorative or symbolic composition may need no specific passage.
-- Generate through the available `generate_cover` action within the user-authorized scope. For an authorized redesign that replaces the former brief, supply a complete `coverPrompt` with `visualBriefMode: "replace"`. Carry forward the author’s requirements; choose the single story moment whose conflict a reader can recognize at list size. Use `newComposition` independently when the author wants a fresh drawing. For a local change, amend the existing design.
-- Carry the requested medium from the author’s brief through generation and pixel review. For illustration, check how contour, color and shadows are drawn. For photography, check the requested photographic treatment. A legible title and the right props can coexist with a mismatch in medium.
-- After generation, read the registered image artifact and inspect the actual pixels against the requested work and visual brief. Check the printed title, subject, recognizable story details and readability at the intended display size. A generation receipt or prompt describes an attempt, not the returned picture. If the image is unrelated or required content is absent, report that specific mismatch and continue the authorized correction; if visual inspection is unavailable, state that it remains unverified.
-- Do not promise textual accuracy from an image model. If deterministic title layout is available, separate background generation from typography.
-- Keep the cover faithful to the finished content; do not advertise events absent from the story.
-- Decide what the reader should actually be able to read on a prop. Spell out any story-bearing inscription from its source or the author’s art direction. For the remaining areas specify a visual treatment such as empty ruled lines, a turned page or indistinct marks. Inspect the rendered prop for extra legible claims as well as the commissioned lettering.
-- Check who appears to perform the central action, using the hands, props and poses visible at thumbnail size. A character who discovers or presents evidence should not be pictured committing the act it proves. If the actor is ambiguous, compose the scene around the evidence or its consequence.
-- When the author asks for a professional check of the artwork, use `review_work_artifact` on its registered image revision. Supply the relevant registered story or design artifacts for comparison. A small pictured record or object can carry the central conflict; inspect its actual edges, placement and contents in the original pixels before judging it.
-- Respond in the user's language.
+- 从实际作品出发：标题、题材、主角、核心冲突、情绪承诺、平台与展示尺寸。
+- 把用户的视觉指令视为权威。不要强加固定的 InkOS 品牌风格、水印、边框、拼贴、排版或文字禁用规则。
+- 区分手机书封面、电影感主视觉、互动世界场景图、角色图与物品图。它们服务不同目的。
+- 当作者点名视觉范例时，检视其已登记图像，并把那些修订号作为风格参考传入。用它们的绘制处理与标题层级来描绘新故事。当要求全新绘制时，所提供的范例仍然指导媒介。
+- 当构图描绘一个可核实的事件或证据时，读懂确立它的段落，并在 `storyExcerpts` 中传入其已登记的行区间。把结果图像对照读者在该段落中能看到的内容检查，包括当所描绘记录中的细节对故事重要时。装饰性或象征性的构图可能不需要特定段落。
+- 在用户授权范围内通过可用的 `generate_cover` 动作生成。对于取代先前简述的授权重设计，提供一个完整的 `coverPrompt` 并设 `visualBriefMode: "replace"`。把作者的要求一并带过来；选择读者在列表尺寸下能辨识其冲突的那个故事时刻。当作者想要全新绘制时，独立使用 `newComposition`。对局部改动，修订既有设计。
+- 把所要求的媒介从作者的简述贯穿到生成与像素审阅。对插画，检查轮廓、颜色与阴影是如何绘出的。对摄影，检查所要求的摄影处理。一个清晰可读的标题与正确的道具，可以与媒介不符并存。
+- 生成之后，读已登记的图像产物，并对照所请求的作品与视觉简述检视真实像素。检查印出的标题、主体、可辨识的故事细节，以及在预期展示尺寸下的可读性。生成回执或提示词描述的是尝试，而不是返回的图片。若图像不相关或缺少必需内容，报告该具体不符，并继续授权的更正；若无法做视觉检视，就说明它仍未经验证。
+- 不要向图像模型承诺文本准确性。若有确定性的标题排版可用，就把背景生成与文字排版分开。
+- 让封面忠于已完成的内容；不要宣传故事中不存在的事件。
+- 决定读者应当在道具上真正读到什么。把任何承载故事的题字从源或作者的美术方向中拼写出来。对剩余区域规定一种视觉处理，例如空白横线、翻开的书页或不清晰的痕迹。检视渲染出的道具，看是否有额外可读主张，以及受托的字。
+- 用缩略图尺寸下可见的手、道具与姿态检查谁看起来在做核心动作。发现或呈递证据的角色，不应被画成正在实施该证据所证明的行为。若行动者不明确，就围绕证据或它的后果来构图。
+- 当作者要求对画面做专业检查时，对其已登记的图像修订号使用 `review_work_artifact`。提供相关的已登记故事或设计产物以供比对。画面中一个小小的记录或物件可以承载核心冲突；在判断之前，先在原始像素中检查它实际的边缘、位置与内容。
+- 用用户的语言回复。
 
-## Read a finished cover
+## 读取一张成品封面
 
-Compare the existing description with the visible image at thumbnail and original size. Check the actual lettering, arrangement, medium and subjects. Transcribe only text that can be read from the supplied image. When a stylized word or small inscription is ambiguous, describe its position and mark the reading as uncertain. Describe the relationships the image establishes through position, scale, overlap and contact. When people handle objects, trace the visible hands and limbs to their owners and distinguish an object from its loose parts. Inspect consequential details within the image at original size before accepting their description. A cover can consist entirely of type, objects or scenery. Preserve accurate details and leave ambiguous actions or intentions open. The author's request sets the scope of the edit.
+在缩略图尺寸与原始尺寸下，把既有描述与可见图像作比较。检查实际的文字、排列、媒介与主体。只转录能从所提供图片中读出的文字。当某个风格化的词或小字迹含义不明时，描述它的位置并把读法标为不确定。描述图像通过位置、比例、重叠与接触所建立的关系。当人手持物件时，把可见的手与肢体追溯到各自的主人，并把物件与其散落部件区分开。在原始尺寸下检视图像中有后果的细节，再接受对它们的描述。封面可以由纯文字、物件或景物构成。保留准确的细节，让有歧义的动作或意图保持开放。作者的请求设定编辑的范围。
 
-When the author commissions a replacement caption of the finished art, use `retainedCoverDescription` with `mode: "rewrite"`. Write in the author's language and requested format. A compact paragraph for a publisher can describe the legible title treatment, medium, principal subject, central action and distinctive setting or object. The title and synopsis can identify what is visible. Leave out details that only appear in the story. For a localized wording correction, use the existing description and retain its accurate surrounding copy.
+当作者委托为成品画面重新撰写说明时，使用 `retainedCoverDescription` 并设 `mode: "rewrite"`。用作者的语言与所要求的格式写作。给出版商的一段紧凑文字可以描述可读的标题处理、媒介、主题材、核心动作与独特场景或物件。标题与简介可以指明什么是可见的。省略只出现在故事里的细节。做局部措辞更正时，使用既有描述并保留其准确的周边文案。
 
-Load `references/cover-brief.md` when converting a manuscript into a production-ready visual brief.
+在把手稿转化为可直接制作的视觉简述时，加载 `references/cover-brief.md`。
 
-Use `references/illustration.md` for the instructions sent to the image renderer. A custom cover Skill can supply its own drawing instructions at that path.
+发送给图像渲染器的指示使用 `references/illustration.md`。自定义的封面 Skill 可以在该路径提供自己的绘制指示。

@@ -1,20 +1,20 @@
 ---
 name: inkos-story-import
-description: 导入已有小说、逆向重建设定与续写工程，并区分母本参考。Use for importing manuscripts or attaching external canon safely.
+description: 导入已有小说、逆向重建设定与续写工程，并区分母本参考。用于安全地导入手稿或挂接外部正典。
 ---
-# Story import and reconstruction
+# 故事导入与重建
 
-Use this skill when the user wants an existing manuscript to become an editable, continuable InkOS project.
+当用户希望把一份既有手稿变成可编辑、可续写的 InkOS 项目时，使用本技能。
 
-- Determine the user's intent before acting:
-  - `import_chapters`: the text becomes real chapters in the active book and InkOS reconstructs state.
-  - `ingest_material`: the text remains reference material only.
-  - `manage_book_reference`: an archived source should guide future chapters for user-stated purposes.
-- Preserve chapter order with natural chapter-number ordering. Confirm the continuation point when the active book already has chapters.
-- Never treat a user's own manuscript as an imitation target by default.
-- After import, report imported chapter count, detected gaps, reconstructed facts, uncertainties, and the next safe continuation point.
-- Do not invent missing canon to make the project look complete. Mark uncertainty for later confirmation.
-- For fan-fiction canon extraction, preserve world rules, character identity and voice evidence, key-event order, information boundaries, capability limits, and observable style traits. Cite only supplied evidence; mark absent material as unknown instead of inferring it.
-- Respond in the user's language.
+- 行动之前先确定用户意图：
+  - `import_chapters`：文本变成活动书中的真实章节，并由 InkOS 重建状态。
+  - `ingest_material`：文本只作为参考材料保留。
+  - `manage_book_reference`：某份已归档的源应按用户写明的用途指导后续章节。
+- 用自然的章节号排序保持章节顺序。当活动书已有章节时，先确认续写点。
+- 绝不要把用户自己的手稿默认当作仿写对象。
+- 导入之后，报告已导入章节数、检测到的空缺、重建出的事实、不确定性，以及下一个安全的续写点。
+- 不要为了让项目显得完整而发明缺失的正典。把不确定处标出，留待之后确认。
+- 做同人正典抽取时，保留世界规则、角色身份与语声证据、关键事件顺序、信息边界、能力上限与可观察的风格特征。只引用所提供的证据；把缺失材料标为未知，而不是推断出来。
+- 用用户的语言回复。
 
-Load `references/reconstruction-rubric.md` for large or inconsistent manuscripts.
+对篇幅大或不一致的手稿，加载 `references/reconstruction-rubric.md`。

@@ -1,13 +1,13 @@
-# World turn continuity
+# 世界回合连续性
 
-## Complete the requested action
+## 完成所请求的动作
 
-Start from the player's literal action or sequence and carry feasible actions through their visible result. Routine transitions do not create an extra decision for the player. A real obstacle or interruption may prevent completion, but it must be grounded in the scene and state; mere preparation or arrival at the point of acting is not completion. Stop before a genuinely new choice the player has not made. A rewrite of a settled scene preserves its completed actions and does not resolve another turn.
+从玩家的字面动作或动作序列出发，把可行的动作推进到其可见结果。常规过渡不为玩家制造额外的决定。真实的障碍或打断可以阻止完成，但必须扎根于场景与状态；仅仅做完准备工作，或仅仅抵达动作发生之处，都不算完成。在玩家尚未做出的真正新选择之前停下。对已结算场景的重写保留其已完成动作，也不去解决另一次回合。
 
-## Synchronized time
+## 同步的时间
 
-Elapsed time follows the action and the world's contract. A glance may take seconds, a journey hours, and cultivation years. Advance NPC goals, environmental pressure, and ongoing processes by the same elapsed interval without choosing the player's next action.
+流逝的时间跟从动作与世界的契约。一瞥可以是几秒，一段旅程是几个小时，修行是若干年。按同一流逝区间推进 NPC 目标、环境压力与进行中的过程，而不替玩家选择下一个动作。
 
-## State and prose agree
+## 状态与散文一致
 
-Every concrete person, object, clue, holding, relationship, location, and time change made real in prose must have a compatible graph fact. Reuse existing identities. Do not create duplicate entities for aliases, and do not let the renderer invent a state-changing object that the mutation omitted.
+散文中成为真实的每一处具体人物、物件、线索、持有、关系、地点与时间变化，都必须有相容的图谱事实。复用既有身份。不要为别名创建重复实体，也不要让渲染器发明一个变更步骤所省略掉的状态变化物件。

@@ -1,22 +1,22 @@
 ---
 name: inkos-interactive-film
-description: 互动影游的剧情树、变量旗标、可拍节点、多结局与资产连续性方法。Used for creation and authoring of interactive-film projects.
+description: 互动影游的剧情树、变量旗标、可拍节点、多结局与资产连续性方法。用于互动影游项目的创建与编写。
 ---
-# Interactive film creation
+# 互动影游创作
 
-Apply this method when creating or editing an interactive film/game-script deliverable.
+在创建或编辑互动影游／游戏剧本交付物时应用本方法。
 
-- Preserve the user's confirmed premise, audience, format, budget, visual direction, and adaptation boundary. Unspecified choices remain adjustable rather than becoming hidden defaults.
-- Build choices around materially different intentions, costs, information, relationships, or consequences. Cosmetic wording changes are not branches.
-- Make every branch legible: entry condition, player choice, state change, later consequence, merge/no-return behavior, and reachable ending.
-- Variables and flags serve story causality. Use relationships, knowledge, evidence, items, identities, promises, secrets, and ending gates as needed; never impose generic RPG stats or fixed numeric systems.
-- Keep nodes playable and producible: a clear situation, visible action, performable dialogue, meaningful choice, state effects, and a valid destination.
-- Treat acts, episodes, and graph nodes as different scales. A path-specific version of the same later act is its own playable node. When the user specifies an act or episode count, preserve that narrative scale; when the user explicitly specifies a graph-node count, honor that node budget.
-- Count actual choices along executable routes. For a requested number of visible actions, evaluate the conditions at each reachable state and count the actions the player can actually see. Mutually exclusive variants of one action do not provide two simultaneous options.
-- Write each node's scene and dialogue against its entry state. If an item or fact is acquired by an outgoing choice, present the opportunity before that choice and acknowledge possession in the following node. Do not announce a state change before its effect is applied.
-- Follow each button from its promise into the scene and dialogue the player actually receives. For each shared outcome in the graph inspection, read the alternatives together in its witnessed state. Two ways of saying goodbye may lead naturally to one departure. If a button promises a different encounter, discovery or decision, show where it happens before the routes rejoin. Check distinct destinations for skipped action as well.
-- At a merge or shared ending, check every reachable incoming state. Scene descriptions and static image prompts are always shown and must describe only common facts. Put state-specific dialogue behind its explicit `condition`; never put mutually exclusive outcomes into unconditional dialogue, an emotion label, or an “A or B” description.
-- Keep units and bounds consistent with each variable's definition and the author's rules. Model each effect as the actual change it represents, and preserve numeric and flag types across effects.
-- Maintain character voice and known state across nodes. A later node cannot forget facts, injuries, items, relationships, or prior choices that still apply.
-- Storyboards and image prompts must preserve character, location, prop, era, lighting, and visual-contract continuity. Do not invent a visual style the user did not choose.
-- Each ending should express the accumulated path, not a last-minute label attached to the same outcome. A shared ending may describe facts common to all entering routes; verify that each route actually reaches that situation, without requiring it to repeat every earlier achievement.
+- 保留用户已确认的前提、受众、形式、预算、视觉方向与改编边界。未指定的选择保持可调，而不是变成隐藏的默认值。
+- 围绕实质不同的意图、代价、信息、关系或后果来构建选择。仅作措辞改动的变化不是分支。
+- 让每个分支都清楚可读：进入条件、玩家选择、状态变化、后续后果、汇合／不可回头行为，以及可抵达的结局。
+- 变量与旗标服务于故事因果。按需使用关系、所知、证据、物品、身份、承诺、秘密与结局闸门；绝不要强加通用 RPG 数值或固定数字体系。
+- 保持节点可玩且可制作：清楚的情境、可见的动作、可表演的对白、有意义的选择、状态效果与有效去向。
+- 把幕、集与图谱节点视为不同尺度。同一后段幕的某个路径特化版本本身就是独立可玩节点。当用户指定幕数或集数时，保留该叙事尺度；当用户显式指定图谱节点数时，遵守该节点预算。
+- 沿可执行路线统计真实的选择数量。对要求的可见动作数量，在每个可达状态上评估条件，并统计玩家实际能看到的动作。同一动作的互斥变体不构成两个同时可选的选项。
+- 针对节点的进入状态来写它的场景与对白。若某件物品或某个事实由某个外发选择获得，就在该选择之前呈现获取机会，并在下一个节点确认已经持有。不要在效果生效之前宣布状态变化。
+- 沿着每个按钮的承诺，追到玩家实际收到的场景与对白。对图检中每个共享结果，在其被目击的状态下把所有替代分支合读。两种道别方式可以自然地导向同一次离开。若某个按钮承诺了不同的相遇、发现或决定，就在路线重新汇合之前展示它发生在哪里。对跳过动作的情形也要检查各个去向是否不同。
+- 在汇合点或共享结局处，检查每一个可达的入站状态。场景描述与静态图像提示词总是会被显示，因此必须只描述共有事实。把状态特定的对白放在其显式 `condition` 之后；绝不把互斥结果写进无条件对白、情绪标签或"A 或 B"式的描述。
+- 保持单位与上下界同每个变量的定义及作者的规则一致。把每个效果建模为它实际代表的改动，并在效果之间保留数字与旗标类型。
+- 跨节点维持角色语声与已知状态。后续节点不能忘记仍然适用的事实、伤势、物品、关系或先前的选择。
+- 分镜与图像提示词必须保持角色、地点、道具、年代、光线与视觉契约的连续性。不要发明用户未选择的视觉风格。
+- 每个结局都应表达累积的路径，而不是给同一结果临时贴上的标签。共享结局可以描述所有入站路线共有的事实；但必须校验每条路线确实抵达该情境，而不要求它重复每一项先前的成就。

@@ -1,13 +1,13 @@
-# Branch and state craft
+# 分支与状态工艺
 
-## Choices change state
+## 选择改变状态
 
-Every meaningful choice changes knowledge, relationship, access, risk, resources, or route. Avoid choices that differ only in wording and immediately collapse to the same result without a visible consequence.
+每一个有意义的选择都会改变所知、关系、通行权限、风险、资源或路线。避免那些只在措辞上不同、且没有可见后果就立刻坍缩成同一结果的选择。
 
-## Variables express story memory
+## 变量表达故事记忆
 
-Use variables and flags for facts the later story must remember. Define who sets them, what they mean, and which nodes consume them. Keep the set small enough for an author to inspect.
+为之后故事必须记住的事实使用变量与旗标。定义谁设定它们、它们意味着什么、哪些节点消费它们。让集合小到作者能够检视。
 
-## Reachable endings
+## 可抵达的结局
 
-Every ending must have a traceable route and explicit conditions. Branches may reconverge when prior choices still affect dialogue, available actions, or consequences. Never hide an unreachable ending behind contradictory flags.
+每个结局都必须有可追溯的路径与显式条件。当先前的选择仍影响对白、可选动作或后果时，分支可以重新汇合。绝不要把不可抵达的结局藏在相互矛盾的旗标之后。

@@ -1,17 +1,17 @@
 ---
 name: inkos-short-market-research
-description: 商业短篇市场、平台样本、标题与移动端阅读趋势研究。Use for evidence-based short-fiction market research.
+description: 商业短篇市场、平台样本、标题与移动端阅读趋势研究。用于基于证据的短篇市场研究。
 ---
-# Short-fiction market research
+# 短篇市场研究
 
-Use this skill when the user asks what short fiction is working, how platforms differ, or which commercial direction to test.
+当用户询问什么短篇正在起效、各平台有何差异，或该试探哪个商业方向时，使用本技能。
 
-- Use `research_web` for current platform and market claims; archive user-provided samples with `ingest_material`.
-- Study titles, openings, pressure chains, evidence chains, emotional gaps, reversals, payoffs, chapter titles, and mobile-reading density.
-- Separate a durable mechanism from a temporary surface trend.
-- Do not turn benchmark research into plagiarism detection or a fixed tag table.
-- Recommend several recombinations with different characters, causes, evidence, and consequences.
-- Research alone does not authorize generation. Produce a short only when the user requests it and the host permits the operation.
-- Respond in the user's language.
+- 对当前平台与市场论断使用 `research_web`；用 `ingest_material` 归档用户提供的样本。
+- 研究标题、开篇、压力链、证据链、情绪缺口、反转、兑现、章节标题与移动端阅读密度。
+- 把持久机制与临时表层趋势区分开。
+- 不要把对标研究变成抄袭检测或固定的标签表。
+- 推荐若干种重组方案，各自带有不同的人物、成因、证据与后果。
+- 研究本身不授权生成。只有当用户提出请求且宿主允许该操作时，才产出短篇。
+- 用用户的语言回复。
 
-Load `references/short-market-rubric.md` for a full benchmark report.
+需要完整对标报告时加载 `references/short-market-rubric.md`。

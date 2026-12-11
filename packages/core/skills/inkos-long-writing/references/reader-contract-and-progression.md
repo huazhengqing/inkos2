@@ -1,29 +1,29 @@
-# Reader contract and progression
+# 读者契约与推进
 
-## Opening chapters
+## 开篇章节
 
-Establish the active story pressure before background explanation takes over. The first mobile screen needs a concrete disturbance, contradiction, risk, or unanswered fact that makes the next sentence necessary. Introduce only the people and rules required for that pressure.
+在背景解释占据主导之前，先确立当前的故事压力。第一屏手机画面需要一个具体的扰动、矛盾、风险或未解事实，使下一句成为必要。只引入该压力所需的人物与规则。
 
-In chapter two, demonstrate the protagonist's unusual leverage, information, constraint, or capability through a visible use and consequence rather than explanation. By chapter three, make the next short-term objective legible through action. These are craft defaults for commercial serial openings, not authority over a user's chosen literary pace or form.
+在第二章，通过一次可见的使用与后果，展示主角异乎寻常的杠杆、信息、约束或能力，而不是靠解释。到第三章，用动作让下一个短期目标变得可读。这些是商业连载开篇的工艺默认值，而不是凌驾于用户所选文学节奏或形式之上的权威。
 
-## Keep promises visible
+## 让承诺保持可见
 
-The opening establishes what kind of pleasure, tension, or question the story will repeatedly deliver. Later chapters may vary pace, but they must keep feeding that contract through concrete events. A hook is not maintained by mentioning it; someone must act on evidence, pay a cost, make a choice, or change their understanding.
+开篇确立故事将反复交付的愉悦、张力或问题类型。后续章节可以变化节奏，但必须通过具体事件持续喂养这份契约。钩子不会因为被提及而维持；必须有人依据证据行动、付出代价、做出选择或改变理解。
 
-## Progress on more than one axis
+## 不止一条轴上的推进
 
-A useful chapter changes at least one primary axis and one supporting axis: plot position, knowledge, relationship, status, danger, resources, or self-understanding. Quiet chapters still need a durable change. Climaxes need aftermath before the next escalation.
+一个有用的章节至少改变一条主轴与一条辅轴：情节位置、所知、关系、地位、危险、资源或自我理解。安静的章节也需要持久的变化。高潮需要余波，然后才进入下一轮升级。
 
-Plan serial movement in short dramatic cycles rather than isolated chapters. A chapter memo should name the immediate action, active reader expectation, payoff or deliberate delay, function of quieter beats, character-choice causality, end-state change, and explicit hook movement. Use only hook ids present in the supplied ledger.
+以短戏剧周期而非孤立章节来规划连载推进。章节备忘应写明即时动作、活动中的读者期待、兑现或有意的延迟、较安静节拍的功能、角色选择的因果、结束状态的变化，以及显式的钩子移动。只使用所提供钩子清单中存在的钩子 ID。
 
-When the user specifies proportions between story lines, realize each active line through scenes, dialogue, action, evidence, or relationship change. Do not satisfy a requested proportion by repeating the percentage in planning prose. In a shared event with several important characters, preserve distinct motives and interpretations without multiplying viewpoints beyond the chosen narrative form.
+当用户指定各故事线之间的比例时，要通过场景、对白、动作、证据或关系变化来实现每一条活动线。不要靠在规划散文里重复该百分比来满足要求的比例。在多个重要角色参与的共享事件中，保留各自不同的动机与解读，同时不要把视角数量扩张到超出所选叙事形式。
 
-## Preserve causal ownership
+## 保留因果归属
 
-Consequences come from character choices under constraints. Do not solve pressure through coincidence, unexplained competence, or an antagonist becoming careless. When a new fact changes the route, show how it was discovered and why it matters now.
+后果来自约束下的角色选择。不要靠巧合、无来由的能力或对手忽然大意来解决压力。当新事实改变路线时，要展示它是如何被发现的，以及为什么此刻重要。
 
-Separate the date an event occurred from the date the protagonist discovers it. If canon places a stocktake, death, transfer or report in the past, stage the discovery of its evidence without moving the event into the present. Before a character opens, moves or alters an important object, preserve its established holder, access rules and visible handoff.
+把事件发生的时间与主角发现它的时间分开。如果正典把一次盘点、死亡、调动或报告置于过去，就要安排对支撑证据的发现过程，而不把事件挪到现在。在角色打开、移动或改动一件重要物品之前，保留其已确立的持有者、获取规则与可见的交接。
 
-## Reviewing the same edition again
+## 再次审阅同一版
 
-Read the cited passage and enough of the surrounding scene to test each earlier finding independently. Consider a reading that could explain the apparent problem. Keep a supported defect open, explain which passage settles a mistaken concern, and identify any missing evidence. A newly rebuilt outline or state summary cannot settle a claim about what the reader sees in the prose.
+读懂被引段落及其周围足够的场景，以独立检验每一条先前的发现。考虑一种能解释该表面问题的读法。把有支撑的缺陷保持开放，说明哪一段解决了误判的关切，并指出任何缺失的证据。新重建的大纲或状态摘要无法裁定一个关于"读者在散文里看到什么"的论断。

@@ -1,13 +1,13 @@
-# Shot continuity
+# 镜头连续性
 
-## Shots serve the beat
+## 镜头服务于节拍
 
-Use a new shot when information, power, attention, spatial understanding, or emotion changes. Do not convert every sentence into a shot and do not collapse a full dramatic turn into one decorative image.
+只有当信息、权力、注意力、空间理解或情绪发生变化时，才使用新镜头。不要把每一句都变成一个镜头，也不要把一个完整的戏剧转折压缩成一张装饰性画面。
 
-## Visual continuity
+## 视觉连续性
 
-Track screen direction, character position, eyelines, props, lighting, time, and location identity across adjacent shots. Repeated locations should preserve stable visual anchors unless the story explicitly changes them.
+在相邻镜头之间跟踪屏幕方向、角色位置、视线、道具、光线、时间与地点身份。重复出现的地点应保留稳定的视觉锚点，除非故事显式改变它们。
 
-## Image prompts remain executable
+## 图像提示词保持可执行
 
-Describe the visible moment, subjects, composition, camera, environment, light, and required continuity anchors. Avoid abstract story summaries. The prompt should depict the selected beat without adding text, characters, or objects not present in the storyboard.
+描述可见时刻、主体、构图、摄影机、环境、光线与必需的连续性锚点。避免抽象的故事摘要。提示词应当描绘选定的节拍，而不添加分镜中不存在的人物或物件。

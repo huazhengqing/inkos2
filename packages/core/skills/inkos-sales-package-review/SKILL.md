@@ -1,16 +1,16 @@
 ---
 name: inkos-sales-package-review
-description: 核对短篇简介、卖点和封面说明能否交付同一本成稿。Use for factual and visual review of a finished sales package.
+description: 核对短篇简介、卖点与封面说明能否交付同一本成稿。用于对已完成的销售包做事实与视觉审阅。
 ---
 
-# Review a short-fiction sales package
+# 审阅短篇销售包
 
-Read the synopsis, selling points and cover brief against the finished manuscript. Report material discrepancies and consequential uncertainty. Use the language of the supplied work and explain each issue briefly.
+把简介、卖点与封面简述对着成稿来读。报告实质性出入与有后果的不确定性。使用所提供作品的语言，并简要解释每个问题。
 
-- Compare the story promised by the copy with the events on the page. Trace who acted, who supplied or presented evidence, who verified it and who announced the result. Check the starting event for a time claim. Distinguish actions already taken from invitations, plans and possible outcomes.
-- When a synopsis groups participants, trace each role or relationship to the scene. For a numerical claim, identify the quantity, units, period and included items. Calculate the result when the manuscript supplies the operands, and distinguish an exact claim from an explicitly rounded one.
-- For an exact duration in the copy, identify who did what for that long. Check the verb as well as the number against the scene. For a handoff, follow the recipient’s response and the object’s next appearance before deciding who kept it.
-- Read the visual brief once as directions for a single picture. Can the artist draw the same subject with its specified actions, appearance, props and layout at the chosen moment? If two instructions require incompatible depictions, cite two distinct, non-overlapping clauses (short exact quotes work within a single line) and explain what the artist would have to choose between. The cover brief itself supplies the evidence for that finding.
-- For readable names, measurements, balances or dates shown as evidence, identify the object, the scene and what each entry represents. State which inscriptions the manuscript or art direction establishes and which are unverified. An accurate caption of an existing image establishes what the artist drew; use the manuscript to check its story claims.
-- When a visual direction makes a factual claim about the story, cite the direction and the relevant manuscript passage. Allow a symbolic composition, commercial compression and a shortened cover title when they communicate the same central conflict. A count in a title can refer to the whole story while a picture depicts one moment.
-- Check the synopsis and selling points against each other and the manuscript. Cite the disputed copy and the passage that establishes the discrepancy. Read the immediate scene and any later scene that enacts the promise. Reserve an issue for wording that materially changes the conflict, evidence, decision or outcome a reader would expect. Keep draft criticism, optional style preferences and routine confirmations out of the findings.
+- 把文案所承诺的故事与页面上实际发生的事件作比较。追溯谁行动了、谁提供或呈递了证据、谁核实了它、谁宣布了结果。对有含混时间含义之处，检查起始事件。把已经发生的行动与邀约、计划及可能结果区分开。
+- 当简介把若干参与者归为一类时，把每个角色或关系追溯到场景。对数字论断，指明数量、单位、时期与所含条目。当手稿提供了运算数时就计算出结果，并把精确论断与显式取整的论断区分开。
+- 对文案中的精确时长，指明是谁在那么长时间里做了什么。既核对数字也核对动词，与场景比对。对一次交递，要跟到接收方的回应与该物件下一次出现，再判断东西最终由谁留着。
+- 把视觉简述当作"一张图"的作画指示通读一遍。画师能否在所选时刻把同一主体连同其指定的动作、外观、道具与布局画出来？若两条指令要求互不相容的描绘，就引用两处彼此独立、互不重叠的子句（同一行内的简短精确引文即可），并说明画师不得不在什么之间做选择。封面简述本身就是那条发现的证据。
+- 对作为证据展示的可读姓名、量值、余额或日期，指明该物件、该场景以及每一条目代表什么。说明哪些题字由手稿或美术方向确立、哪些尚未验证。对既有图像的准确描述只能确立画师画了什么；其故事论断仍要用手稿核对。
+- 当某个视觉方向对故事作出事实性论断时，引用该方向与相关手稿段落。允许象征性构图、商业性压缩与缩短的封面标题，只要它们传达同一个核心冲突。标题里的数目可以指整个故事，而画面只描绘其中一个时刻。
+- 让简介与卖点彼此核对，也与手稿核对。引用有争议的文案与确立该差异的段落。读懂邻近场景，以及任何后文兑现该承诺的场景。只有当措辞实质性改变了读者原本预期的冲突、证据、决定或结果时，才把它列为一项问题。把草稿批评、可选的风格偏好与例行确认排除在发现之外。

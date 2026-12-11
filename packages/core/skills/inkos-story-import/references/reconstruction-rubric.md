@@ -1,13 +1,13 @@
-# Manuscript reconstruction rubric
+# 手稿重建评分表
 
-Reconstruct only what the text supports:
+只重建文本所支持的内容：
 
-- chapter order and titles;
-- character identity, voice, goals, relationships, and last known state;
-- world rules and exceptions;
-- timeline and location changes;
-- revealed facts versus reader-facing uncertainty;
-- planted, advanced, resolved, and dormant hooks;
-- current conflict, unresolved costs, and immediate continuation pressure.
+- 章节顺序与标题；
+- 角色身份、语声、目标、关系与最后已知状态；
+- 世界规则与例外；
+- 时间线与地点变化；
+- 已揭示的事实 与 面向读者的不确定性；
+- 已埋设、已推进、已结算与休眠的钩子；
+- 当前冲突、未了结的代价与即时的续写压力。
 
-For contradictions, retain both evidence pointers and mark the conflict. Do not silently choose one version. Imported chapter prose is authoritative unless the user explicitly requests a rewrite or retcon.
+遇到矛盾时，保留双方的证据指针并标出该冲突。不要静默地选定其中一个版本。除非用户显式要求重写或改写既有设定（retcon），导入的章节散文具有权威性。

@@ -1,32 +1,32 @@
-# Adaptive review matrix
+# 自适应审阅矩阵
 
-Always inspect:
+始终检查：
 
-- user intent and durable constraints;
-- continuity and causal coherence;
-- character motivation and voice;
-- scene function and consequence;
-- information and evidence consistency;
-- prose clarity and viewpoint stability;
-- promised versus delivered emotion.
+- 用户意图与持久约束；
+- 连续性与因果连贯；
+- 角色动机与语声；
+- 场景功能与后果；
+- 信息与证据的一致性；
+- 散文清晰度与视角稳定性；
+- 所承诺的情绪与所交付的情绪。
 
-Adjust by form:
+按形式调整：
 
-- Comedy may accept coincidence or exaggeration when setup, rhythm, and character logic support the joke.
-- Romance prioritizes relationship movement, subtext, and emotional credibility.
-- Mystery requires evidence visibility, fair inference, and controlled information release.
-- Commercial serials require continuation pressure without sacrificing scene completeness.
-- Literary work may trade plot velocity for perception, language, or thematic movement, but not for empty repetition.
+- 喜剧在铺垫、节奏与角色逻辑支撑笑点时，可以接受巧合或夸张。
+- 言情优先看重关系移动、潜台词与情绪可信度。
+- 悬疑要求证据可见、推理公平与信息释放受控。
+- 商业连载要求继续压力，同时不牺牲场景的完整性。
+- 文学性作品可以用情节速度换取感知、语言或主题推进，但不换取空洞的重复。
 
-For every blocking issue, include evidence, impact, and a repair direction. Separate objective contradiction from taste preference.
+对每一条阻塞性问题，都要给出证据、影响与修补方向。把客观矛盾与口味偏好分开。
 
-## Long-form progression
+## 长篇推进
 
-- Read the chapter memo as the local delivery contract. Judge only populated requirements; a sparse memo is valid for a breather or aftermath chapter.
-- Inspect pacing across recent chapters, not from one chapter in isolation. Look for pressure, escalation, payoff, aftermath, and a durable change before another cycle starts.
-- A subplot or emotional arc advances only when action, knowledge, relationship, status, or interpretation changes. Repeating its name is not movement.
-- Track reader promises through concrete evidence and consequences. Curiosity can deepen, pause, or pay off, but unresolved expectation must not accumulate without visible progress.
-- Treat the supplied hook status as authority. Quote real hook ids and concrete chapter evidence; do not invent urgency from chapter age or silently promote a seed.
-- Compare viewpoint, character knowledge, motive, and voice against the governed context. Distinguish unchanged circumstances from an emotionally flat arc.
+- 把章节备忘当作本地交付契约。只评判其中填写了的要求；一份稀疏的备忘对喘息章或余波章是有效的。
+- 跨近期章节检查节奏，而不是孤立地看一章。寻找压力、升级、兑现、余波，以及在下一轮循环开始前的持久变化。
+- 支线或情绪弧只有在动作、所知、关系、地位或解读发生变化时才算推进。重复它的名称不是推进。
+- 通过具体证据与后果跟踪读者承诺。好奇可以加深、暂停或兑现，但未了结的期待不得在没有可见进展的情况下累积。
+- 把所提供的钩子状态视为权威。引用真实的钩子 ID 与具体的章节证据；不要因为章龄而虚构紧迫性，也不要悄悄把一个种子提升为活动钩子。
+- 对照受辖上下文比较视角、角色所知、动机与语声。把未变的处境与情绪上扁平的弧线区分开。
 
-Route the repair scope explicitly: `local` for sentence or narrow paragraph work, `structural` for scene, causality, timeline, viewpoint, character logic, or missing payoff, and `unknown` only when the evidence does not support either.
+明确指定修补范围：`local` 用于句子或窄段落层面的工作，`structural` 用于场景、因果、时间线、视角、角色逻辑或缺失兑现，`unknown` 仅在证据不足以支持前两者时使用。

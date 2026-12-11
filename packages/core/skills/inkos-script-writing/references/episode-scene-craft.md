@@ -1,13 +1,13 @@
-# Episode and scene craft
+# 集与场景工艺
 
-## Dramatic units
+## 戏剧单位
 
-Each scene has a playable objective, resistance, turn, and exit condition. Convert exposition into visible action, dialogue, props, or blocking. Preserve the source's causal spine when adapting, but change the delivery to fit performance.
+每个场景都有可演的目标、抵抗、转折与退场条件。把说明性内容转化为可见动作、对白、道具或走位。改编时保留源的因果骨架，但改变交付方式以适配表演。
 
-## Episode budget
+## 单集预算
 
-Allocate duration before writing. Reserve time for action and reaction, not only plot facts. A short episode should end on a changed situation, decision, discovery, or pressure that follows from the episode rather than a generic teaser.
+写作前先分配时长。为动作与反应预留时间，而不只是情节事实。一集短剧应当停在一个由本集生长出来的变化处境、决定、发现或压力上，而不是通用的预告钩子。
 
-## Production clarity
+## 制作清晰度
 
-Keep locations, cast, props, and difficult effects legible. If the user supplies budget or staging constraints, solve creatively inside them instead of silently discarding required beats.
+保持地点、演员、道具与困难效果清晰可读。若用户给出预算或置景约束，就在约束之内创造性地解决，而不是悄悄丢弃必需节拍。

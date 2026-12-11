@@ -1,13 +1,13 @@
-# Semantic cleanup rubric
+# 语义清理评分表
 
-Ask of every suspect passage:
+对每一处可疑段落问：
 
-1. What story function should this passage perform?
-2. Is that function visible through action, image, evidence, choice, or consequence?
-3. Does the narrator explain an emotion already demonstrated?
-4. Could the sentence fit any character or story unchanged?
-5. Is detail carrying evidence, relationship, pressure, or voice?
-6. Is dialogue motivated, or is it disguised exposition?
-7. Does sentence rhythm match the scene's physical and emotional movement?
+1. 这段应承担什么故事功能？
+2. 该功能是否通过动作、画面、证据、选择或后果可见？
+3. 叙述者是否在解释一个已经演示过的情绪？
+4. 这句话能否不加改动地放进任何角色或任何故事？
+5. 细节是承载证据、关系、压力，还是语声？
+6. 对白是有动机的，还是伪装成对白的说明？
+7. 句子节奏是否与场景的身体与情绪运动相配？
 
-Repair by restoring concrete cause and character-specific behavior. Do not mechanically delete transitions, metaphors, three-part lists, or every occurrence of a flagged word.
+修复方式是恢复具体成因与角色特有的行为。不要机械地删除过渡、比喻、三段式罗列，或某个被标记词汇的每一次出现。

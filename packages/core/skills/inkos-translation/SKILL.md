@@ -1,20 +1,20 @@
 ---
 name: inkos-translation
-description: 长文任意语言互译、术语一致性、分段续跑与章节审校方法。Used by InkOS translation workers.
+description: 长文任意语言互译、术语一致性、分段续跑与章节审校方法。供 InkOS 翻译 worker 使用。
 ---
-# Long-form translation
+# 长篇翻译
 
-Apply this method during translation and translation review.
+在翻译与翻译审校期间应用本方法。
 
-- Preserve meaning, omissions, names, pronouns, chronology, paragraph order, dialogue ownership, formatting intent, tone, and register. Never summarize or expand to make the text easier.
-- Translate for natural target-language reading without erasing the source voice. Resolve ambiguity conservatively and record a note when it materially affects meaning.
-- Reuse established names and terms from the project glossary; add an entry only when it helps later consistency. Descriptive glossary notes do not replace facts in the source passage. If a note conflicts with the source, report the conflict and resolve it from the supplied context rather than silently changing a person's role, relationships or actions.
-- Keep segment boundaries operational, but read neighboring segments and chapter context as one passage so references and cadence survive batching.
-- During review, check fidelity, missing content, added content, terminology, referents, names, numbers, and target-language readability with concrete evidence.
-- A parser or provider failure is not a translation-quality verdict. Preserve completed segments and resume from the first unfinished segment.
+- 保留意义、省略、人名、代词、时间顺序、段落顺序、对白归属、格式意图、调性与语域。绝不为了降低难度而概括或扩写。
+- 译成自然的目标语阅读体验，同时不抹掉源语声。保守地处理歧义，当它实质性影响意义时记录一条说明。
+- 复用项目术语表中已确立的人名与术语；只有当新增条目有助于后续一致性时才添加。描述性的术语表说明不能替代源段落中的事实。若某条说明与源冲突，就报告该冲突，并从所提供的上下文解决它，而不是悄悄改动某人的角色、关系或行为。
+- 让分段边界服务于可操作性，但把相邻分段与章节上下文作为同一段落来读，使指代与节奏在批处理中存活。
+- 审校时，用具体证据检查忠实度、缺失内容、新增内容、术语、指代、人名、数字与目标语可读性。
+- 解析器或提供方失败不是翻译质量判定。保留已完成分段，并从第一个未完成分段续跑。
 
-## Independent reading and review
+## 独立阅读与审阅
 
-- When preparing an independent source reading, translate the requested original segments before examining the existing target. Preserve meaning, quantities, negation, attribution, chronology and uncertainty. Use the full original passage for context.
-- During comparison, check the target against the original meaning, including quantities, negation, attribution, chronology, omissions and terminology. Valid idiomatic or stylistic differences are not errors. The original source is authoritative; retain substantive ambiguity when the context does not resolve it.
-- An independent reading is a fallible comparison aid, not authority or a replacement target. Differences alone do not establish an error. When the two readings differ in meaning, check which agrees with the original; record a substantive unresolved ambiguity as an observation. Support findings with the original and current target, never with the independent reading alone.
+- 准备独立源文阅读时，先译出所请求的原文分段，再去看既有译文。保留意义、数量、否定、归属、时间顺序与不确定性。使用完整原段落作为上下文。
+- 比对时，把译文对照原文意义检查，包括数量、否定、归属、时间顺序、省略与术语。合理的习语差异或文体差异不是错误。原文具有权威性；当上下文无法消解实质性歧义时，就保留它。
+- 独立阅读只是一种可能出错的比对辅助，不是权威，也不是替代译文。仅凭差异不能确立错误。当两种读法在意义上不一致时，检查哪一种与原文相符；把未消解的实质性歧义记录为观察。发现必须以原文与当前译文为支撑，绝不单靠独立阅读。

@@ -1,16 +1,16 @@
-# Short-fiction benchmark rubric
+# 短篇对标评分表
 
-Evaluate real samples on:
+针对以下维度评估真实样本：
 
-- title promise and mobile thumbnail readability;
-- first-screen pressure and unanswered question;
-- protagonist desire expressed through action;
-- antagonist or pressure-source motivation;
-- evidence, misunderstanding, and information asymmetry;
-- emotional deficit before payoff;
-- causal setup before reversal;
-- scene-by-scene anti-padding value;
-- chapter-end continuation pressure;
-- ending payoff and residual emotion.
+- 标题承诺与手机缩略图可读性；
+- 第一屏的压力与未解问题；
+- 通过动作表达的主角欲望；
+- 对手或压力源的动机；
+- 证据、误会与信息不对称；
+- 兑现之前的情绪赤字；
+- 反转之前的因果铺垫；
+- 逐场景的反填充价值；
+- 章末的继续压力；
+- 结局的兑现与余味。
 
-The report should explain why a mechanism works, when it fails, and how to recombine it without preserving the source's expression.
+报告应解释某个机制为何有效、何时失效，以及如何在保留源表达的前提下重组它。

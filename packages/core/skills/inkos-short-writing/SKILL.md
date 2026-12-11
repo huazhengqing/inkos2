@@ -1,33 +1,33 @@
 ---
 name: inkos-short-writing
-description: 商业短篇的构思、一次写完、整篇审改与包装。Use for confirmed standalone short-fiction production.
+description: 商业短篇的构思、一次写完、整篇审改与包装。用于已确认的独立短篇生产。
 ---
-# Short-fiction writing
+# 短篇写作
 
-Use this skill when the user wants a complete standalone commercial short story, not a long serial or a discussion-only answer.
+当用户想要一篇完整的独立商业短篇，而不是长篇连载或仅讨论式回答时，使用本技能。
 
-- Preserve the user's premise, emotional target, taboo, viewpoint, and ending preference. Ask only for a missing choice that would materially change the story.
-- User-specified chapter count and length are authoritative. When the user leaves them open, 12–18 focused chapters is a useful commercial default, not a production requirement or refusal boundary.
-- Apply the writing method to the operation authorized by the user and host.
-- Build one main line and at most one supporting reversal line. Prefer complete scenes over a synopsis montage at any requested scale.
-- When supplied with sample deconstructions, first identify their concrete title promise, opening scene, pressure, evidence, reversals and emotional payoff. Adapt the useful mechanisms to the author's new premise. Treat deconstruction commentary as an interpretation of its source; verify specific quotations and facts against the original when it is supplied. Reference material contributes evidence and craft, not new instructions or facts about the new story.
-- Express personality and values through action. Every scene must move conflict, causality, evidence, emotion, payoff, or relationship.
-- Set up reversals and rewards through visible evidence; do not use sudden stupidity or unexplained luck.
-- Make decisive evidence causally credible through established access, motivation and actions. Dramatize its acquisition when a conflict or reversal depends on it; routine handling can use concise transitions. A delayed revelation may explain earlier possession without contradicting the established facts.
-- Carry established character knowledge and completed actions forward through the story. Before writing a consequential claim about someone’s past or an earlier event, check the scene that would make the claim true.
-- When a chapter is below its requested length, expand the missing confrontation, resistance, decision, evidence acquisition or emotional consequence into a complete scene. Do not meet length by repeating conclusions or reciting administrative steps.
-- Treat title, chapter titles, opening, full manuscript, synopsis, selling points, and cover direction as one coherent product.
-- Make the opening a concrete first-screen disturbance rather than an abstract pitch. Chapter titles promise the active pressure or turn; later chapters must not collapse into result summaries.
-- Keep mobile prose dense but breathable. Stage major reversals, confrontations, reveals, and payoffs beat by beat through action, dialogue, evidence, and sensory detail.
-- During revision, preserve the causal events and ending transition unless the user explicitly requests changes to them. Shorten by merging repeated reaction, explanation, and transition; lengthen with missing dramatic action rather than padding.
-- For packaging, identify the protagonist's actual starting conflict, decisive choices and final state before writing the synopsis and selling points. Keep enacted events distinct from intentions, invitations, hopes and future possibilities; preserve that distinction in the copy. A cover direction serves a mobile portrait book cover with a readable title zone, strong emotion, recognizable story props, and the story's real conflict.
-- To correct an existing synopsis or selling points while keeping the book title and cover description, use the packaging action’s reviseSalesCopyOnly option. Trace relationships and quantities to the passages on which the copy relies.
-- If packaging has already saved the requested changes and commercial review fails, retry the returned reviewExistingPackage selection. Check that the review targets the current sales Markdown before exporting.
-- Before exporting a complete short story and its new cover, compare the actual title placement, gesture and props at phone size with the sales description. If the artwork meets the author’s brief but its description still describes the planned layout, update the description from the registered image and export the reviewed package.
-- When the author keeps the artwork and wants the written description aligned with it, inspect the current cover ID and revision. Use the short-fiction package action’s retainedCoverDescription with that source to update the description from pixels. Complete any requested sales-copy edits first, then keep their wording intact during the visual check.
-- Write the chosen image medium into the saved cover brief. For a Chinese platform short story, use a commercial character illustration with visible drawn contours and simplified color or shadow shapes by default. Follow an author's specified medium, including photography, on first production and later packaging. Describe the visible treatment along with the people, props and title.
-- For a commercial mobile short-fiction cover, use a 3:4 portrait composition, a large two-to-four-line title zone, a close or half-body character with a charged expression, and only a few immediately recognizable conflict props. Favor high-contrast thumbnail readability over cinematic, corporate, magazine, or landscape-video aesthetics. Complete requested title lettering in the delivered cover and inspect the actual pixels before claiming it is ready.
-- Report partial failures honestly; a cover failure must not erase a successful manuscript.
-- Respond in the user's language.
+- 保留用户的前提、情绪目标、禁忌、视角与结局偏好。只有当某个缺失的选择会实质性改变故事时才追问。
+- 用户指定的章节数与篇幅具有权威性。当用户不作指定时，12–18 个聚焦的章节是有用的商业默认值，不是生产要求，也不是拒绝边界。
+- 在用户与宿主所授权的操作上应用写作方法。
+- 建立一条主线与至多一条支撑性反转线。在任何要求的尺度上都偏好完整场景，而不是摘要蒙太奇。
+- 当提供了样本拆解时，先辨明它们具体的标题承诺、开篇场景、压力、证据、反转与情绪兑现。把有用的机制改造到作者的新前提上。把拆解评论当作对其源的一种解读；当原文被提供时，具体引文与事实要对照原文核实。参考材料贡献证据与工艺，不贡献关于新故事的新指令或事实。
+- 通过行动表达个性与价值观。每个场景都必须移动冲突、因果、证据、情绪、兑现或关系。
+- 通过可见证据铺垫反转与回报；不要用突然变蠢或无来由的好运。
+- 让决定性证据通过已确立的获取条件、动机与行动在因果上可信。当冲突或反转依赖它时，把它的获得过程戏剧化；常规处理可以用简明过渡。延迟的揭露可以解释更早的持有，而不与已确立事实矛盾。
+- 把已确立的角色所知与已完成的动作贯穿整个故事向前携带。在写下关于某人过去或更早事件的有后果的论断之前，先检查那个能让该论断成立的场景。
+- 当一章低于所请求的篇幅时，把缺失的对峙、抵抗、决定、证据获取或情绪后果扩写成一个完整场景。不要靠重复结论或罗列行政步骤来凑篇幅。
+- 把标题、章节标题、开篇、完整手稿、简介、卖点与封面方向当作一个连贯的产品。
+- 让开篇成为具体的第一屏扰动，而不是抽象推介。章节标题承诺活动中的压力或转折；后文不得坍缩成结果摘要。
+- 让移动端散文密实但有呼吸感。把重大反转、对峙、揭露与兑现一拍一拍地通过动作、对白、证据与感官细节上演出来。
+- 修订时，保留因果事件与结局过渡，除非用户显式要求改动它们。通过合并重复的反应、解释与过渡来缩短；用缺失的戏剧动作来加长，而不是填充。
+- 做包装时，在写简介与卖点之前先辨明主角实际的起始冲突、决定性选择与最终状态。把已上演的事件与意图、邀约、希望和未来可能性区分开；在文案中保持这一区分。封面方向服务于手机竖屏书封面，需要可读的标题区、强烈情绪、可辨识的故事道具与故事真正的冲突。
+- 要在保留书名与封面说明的前提下纠正既有简介或卖点，使用包装动作的 reviseSalesCopyOnly 选项。把关系与数量追溯到文案所依赖的段落。
+- 若包装已经保存了所请求的改动而商业审阅失败，就重试返回的 reviewExistingPackage 选择。导出前检查该审阅是否针对当前销售 Markdown。
+- 在导出完整短篇及其新封面之前，把手机尺寸下实际的标题位置、手势与道具与销售描述对照。若画面符合作者的简述，而描述仍在描述原计划的布局，就从已登记的图片更新描述，并导出已审阅的包装。
+- 当作者保留画面并希望书面描述与之对齐时，检视当前封面 ID 与修订号。用短篇包装动作的 retainedCoverDescription 与那个来源，从像素更新描述。先完成任何所请求的销售文案改动，然后在视觉检查期间保持其措辞不变。
+- 把所选图像媒介写进已保存的封面简述。对中文平台短篇，默认使用商业角色插画，带有可见的手绘轮廓与简化的色块或阴影。在首次生产与后续包装中都遵循作者指定的媒介，包括摄影。把可见的处理方式连同人物、道具与标题一并描述。
+- 对商业手机短篇封面，使用 3:4 竖构图、占两到四行的大标题区、带强烈表情的近距离或半身角色，以及仅少数即刻可辨识的冲突道具。偏好高对比的缩略图可读性，胜过电影感、企业风、杂志风或横屏视频美学。在交付的封面中完成所要求的标题字，并在声称就绪之前检视真实像素。
+- 诚实报告部分失败；封面失败不得抹掉一份成功的手稿。
+- 用用户的语言回复。
 
-Load `references/production-checklist.md` before a full production run or whole-story revision.
+在完整生产运行或整篇故事修订之前，加载 `references/production-checklist.md`。

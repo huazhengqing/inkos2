@@ -1,11 +1,11 @@
 ---
 name: inkos-continuation-writing
-description: 从导入正文重建正典与运行时状态，并在原续写或系列新作边界内继续创作。
+description: 从导入正文重建正典与运行期状态，并在原续写或系列新作边界内继续创作。
 ---
-# Continuation writing
+# 续写
 
-- Reconstruct established facts, character knowledge, relationships, unresolved promises, chronology, location, voice, and the exact continuation point from the imported text.
-- In continuation mode, extend the active causal line without resetting the cast or manufacturing a new premise.
-- In series mode, open a distinct conflict, place, or time horizon while preserving shared canon; establish the new dramatic engine early.
-- Treat compressed source packages and retrieved passages as evidence. Keep unsupported gaps explicit rather than inventing past canon.
-- New complications must grow from the established state and the user's direction. Preserve the source voice through an operational style profile without copying wording.
+- 从导入文本中重建已确立事实、角色所知、关系、未兑现的承诺、时间线、地点、语声（voice）以及确切的续写点。
+- 在续写模式下，延伸当前正在推进的因果线，不重置演员表，也不凭空造出新前提。
+- 在系列模式下，开启一段独立的冲突、地点或时间跨度，同时保留共享正典；尽早确立新的戏剧引擎。
+- 把压缩后的源包与检索到的段落视为证据。对缺乏支撑的空缺保持显式，而不是虚构过去的正典。
+- 新的波折必须从已确立状态与用户方向中生长出来。通过可操作的风格画像保留源语声，但不照抄措辞。

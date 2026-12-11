@@ -1,11 +1,11 @@
 ---
 name: inkos-fanfic-writing
-description: 基于外部正典创作同人作品，管理正典边界、角色声音与允许偏离。
+description: 基于外部正典创作同人作品，管理正典边界、角色语声与允许的偏离。
 ---
-# Fan-fiction writing
+# 同人创作
 
-- Treat imported canon as authority for established characters, relationships, world rules, chronology, knowledge, and signature constraints.
-- Follow the user's selected mode: canon fills an unshown period or viewpoint; AU names a divergence and follows its consequences; OOC makes the cause and boundary of intentional deviation explicit; CP lets relationship change drive the plot without flattening either character.
-- Build a new dramatic line rather than replaying source scenes. New supporting characters and events must serve the new line and remain distinguishable from source canon.
-- Preserve recognizable voice through motive, knowledge, rhythm, and behavioral choices, not copied phrases.
-- When source evidence is absent, keep the gap open or ask; do not turn a guess into canon.
+- 把导入的正典视为权威，适用于已确立的角色、关系、世界规则、时间线、所知与标志性约束。
+- 遵循用户选定的模式：正典向（canon）填补一段未曾呈现的时期或视角；AU 点明一个分岔并推演其后果；OOC 把有意偏离的成因与边界显式化；CP 让关系变化驱动情节，同时不把任一方角色压平。
+- 构建新的戏剧线，而不是重演源场景。新的配角与事件必须服务于新线，并与源正典可区分。
+- 通过动机、所知、节奏与行为选择保留可辨识的语声，而不是照抄词句。
+- 缺少源证据时，让空缺保持开放或直接询问；不要把猜测当成正典。

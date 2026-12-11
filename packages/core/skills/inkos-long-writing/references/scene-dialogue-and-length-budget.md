@@ -1,13 +1,13 @@
-# Scene, dialogue, and length budget
+# 场景、对白与篇幅预算
 
-## Build length before prose
+## 先搭长度再写散文
 
-Treat the chapter target as a scene budget, not a request to pad or trim a finished chapter. Assign the available words or characters to two to five scenes according to dramatic work. A scene earns space through action, resistance, discovery, relationship change, or consequence. If the plan cannot spend the budget on real events, fix the plan before drafting.
+把章节目标当作场景预算，而不是对已成稿章节做填充或删减的指令。按戏剧工作量把可用字数或字符数分配给两到五个场景。一个场景靠动作、抵抗、发现、关系变化或后果赢得空间。如果规划无法把预算花在真实事件上，就先修规划再起草。
 
-## Dialogue carries pressure
+## 对白承载压力
 
-In a confrontation, each meaningful reply changes leverage, reveals a constraint, creates a debt, or forces a choice. Remove exchanges that only restate known positions. Let subtext arise from what a character risks by speaking, withholding, or changing the subject.
+在一场对峙中，每一次有意义的回应都要改变杠杆、揭示约束、制造债务或迫使做出选择。删掉那些只是重述已知立场的往来。让潜台词来自角色因开口、隐忍或转移话题而冒的风险。
 
-## Repair measured drift
+## 修掉可度量的漂移
 
-When a draft misses its hard range, repair the scenes responsible for the drift. Expand a missing action, consequence, or reaction beat; compress recap, repeated interiority, and duplicated description. Preserve established facts and the chapter's intended turn. Never rewrite the whole chapter merely to hit a number.
+当草稿偏离其硬性区间时，修掉造成漂移的那些场景。补上一处缺失的动作、后果或反应节拍；压缩回顾、重复的内心描写与重复的场景描述。保留已确立事实与本章既定的转折。绝不要只为了凑一个数字而重写整章。

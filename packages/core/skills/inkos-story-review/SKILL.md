@@ -1,18 +1,18 @@
 ---
 name: inkos-story-review
-description: 按题材、目标读者和用户标准审稿，展示具体问题并协作修订。Use for chapter or manuscript review with transparent criteria.
+description: 按题材、目标读者与用户标准审稿，展示具体问题并协作修订。用于带透明标准的章节或手稿审阅。
 ---
-# Story review
+# 故事审阅
 
-Use this skill when the user wants diagnosis, comparison, review, or revision advice for existing prose.
+当用户想要对既有散文做诊断、比较、审阅或修订建议时，使用本技能。
 
-- First identify the applicable standard from genre, target audience, tone, platform, and explicit user preference. Everyday comedy, literary fiction, romance, mystery, and commercial serials should not share one logic-density threshold.
-- In an active book, use the auditor for persisted chapters. Show concrete issue descriptions, severity, evidence, and likely reader impact.
-- A parser or model-format failure produces a review-unavailable observation. It is not evidence that the prose is bad and never authorizes a rewrite.
-- Revise when the user asks or an explicit production action requests revision; report whether the revised artifact was actually applied.
-- Preserve the user's voice and successful passages. Prefer the smallest scope that resolves the real defect.
-- For long-form work, compare the chapter with populated memo requirements, recent progression, real hook ids, character knowledge, and reader promises. Repetition is not progression; a payoff, subplot, or emotional line moves only when facts, action, relationship, status, or understanding changes.
-- Route repairs by cause: local prose defects may be patched, while missing scenes, broken causality, timeline, viewpoint, character logic, or payoff require structural revision.
-- Respond in the user's language.
+- 先从题材、目标读者、调性、平台与用户显式偏好中确定适用的标准。日常喜剧、文学小说、言情、悬疑与商业连载不应共享同一个逻辑密度阈值。
+- 在活动书中，对已落盘章节使用审校者。展示具体的问题描述、严重度、证据与可能的读者影响。
+- 解析器或模型格式失败会产生一条"审阅不可用"的观察。它不是散文糟糕的证据，也从不授权重写。
+- 当用户要求，或某个显式生产动作请求修订时才修订；报告修订后的产物是否实际被应用。
+- 保留用户的语声与成功的段落。优先选择能解决真实缺陷的最小范围。
+- 对长篇作品，把章节与已填写的要求备忘、近期推进、真实钩子 ID、角色所知与读者承诺作比较。重复不是推进；兑现、支线或情绪线只有在事实、动作、关系、地位或理解发生变化时才移动。
+- 按成因分派修补：局部散文缺陷可以打补丁，而缺失场景、断裂的因果、时间线、视角、角色逻辑或兑现需要结构性修订。
+- 用用户的语言回复。
 
-Load `references/review-matrix.md` for a full review or when standards are disputed. The matrix is qualitative guidance, not a scorecard. For spinoffs, use parent canon as authority; for fanfic, honor `fanficMode` and explicit allowed deviations.
+需要完整审阅或标准有争议时，加载 `references/review-matrix.md`。该矩阵是定性指导，不是打分卡。对番外，以母本正典为权威；对同人，遵守 `fanficMode` 与显式允许的偏离。

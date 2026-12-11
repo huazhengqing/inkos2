@@ -1,18 +1,18 @@
 ---
 name: inkos-long-story-analysis
-description: 长篇小说拆稿、文风分析与可迁移机制提炼。Use when analyzing a full novel or long sample without copying its expression.
+description: 长篇小说拆稿、文风分析与可迁移机制提炼。用于分析整本小说或长样本，而不复制其表达。
 ---
-# Long-form story analysis
+# 长篇故事分析
 
-Use this skill when the user asks to deconstruct, compare, learn from, or continue from a long novel or substantial sample.
+当用户要求对一部长篇小说或篇幅可观的样本进行拆解、比较、学习或续写准备时，使用本技能。
 
-- Preserve the source as traceable material with `ingest_material` when it comes from a file, PDF, URL, or upload.
-- Analyze semantic mechanisms: reader promise, conflict escalation, character motivation, information release, scene function, emotional payoff, volume rhythm, prose behavior, and continuity load.
-- Keep source evidence pointers. Separate direct observation from inference.
-- Extract reusable craft, not names, wording, scene order, or signature combinations.
-- For style analysis, describe narrative distance and tone, dialogue behavior, scene-detail selection, transitions, sentence and paragraph rhythm, diction, emotional externalization, and distinctive habits. Anchor each important claim to a short source example.
-- If the user explicitly wants the active book to consult this source later, call `manage_book_reference(action="bind")` with the user's natural-language purposes. Binding is guidance, never canon.
-- If the user only asks a question, answer it; do not start writing or editing a book.
-- Respond in the user's language.
+- 当源文来自文件、PDF、URL 或上传时，用 `ingest_material` 把它保留为可追溯的材料。
+- 分析语义机制：读者承诺、冲突升级、角色动机、信息释放、场景功能、情绪回报、卷节奏、散文行为与连续性负担。
+- 保留源证据指针。把直接观察与推断分开。
+- 提取可复用的工艺，而不是名字、措辞、场景顺序或标志性组合。
+- 做文风分析时，描述叙事距离与调性、对白行为、场景细节选取、转场、句段节奏、用词、情绪外化与标志性习惯。把每一条重要论断锚定到一段简短的源例。
+- 如果用户明确希望活动书之后能参考这份源，就带上用户自然语言写明的用途调用 `manage_book_reference(action="bind")`。绑定是指导，从不是正典。
+- 如果用户只是提了个问题，就回答问题；不要开始写书或改书。
+- 用用户的语言回复。
 
-Load `references/analysis-lens.md` only for a full decomposition or comparison deliverable.
+仅在需要完整拆稿或对比交付物时加载 `references/analysis-lens.md`。

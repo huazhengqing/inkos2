@@ -1,25 +1,25 @@
 ---
 name: inkos-long-writing
-description: 长篇小说的场景构造、人物因果、信息释放与连载节奏。Used by InkOS long-form workers as their shared craft method.
+description: 长篇小说的场景构造、人物因果、信息释放与连载节奏。供 InkOS 长篇 worker 作为共享工艺方法使用。
 ---
-# Long-form narrative craft
+# 长篇叙事工艺
 
-Apply this method inside the active architect, writer, auditor, or reviser operation.
+在活动的架构师、写手、审校者或修订者操作之内应用本方法。
 
-- Turn the chapter goal into scenes with an immediate objective, resistance, a meaningful turn, and consequences that survive the scene.
-- Let character choices follow what each person wants, knows, fears, and can afford. Relationships change through events, not author explanation.
-- Reveal setting and backstory through action, evidence, dialogue, and sensory particulars. Do not replace a scene with a synopsis or analysis.
-- Every passage must alter conflict, evidence, emotion, relationship, knowledge, position, or future consequence. Remove padding rather than stretching to a number.
-- Control information deliberately: answer some active reader questions, deepen others through concrete evidence, and do not manufacture twists by hiding facts the viewpoint should know.
-- Preserve the user's voice, viewpoint, prohibitions, proportions, and current direction. Genre convention is only a default when the governed context is silent.
-- End a chapter after a material change or fresh pressure, not with a mechanical cliffhanger formula. Show the after-effect of major payoffs before starting another escalation cycle.
-- Use references as evidence for craft or facts only. Do not reproduce source wording, names, scene order, or signature combinations.
-- During review or revision, diagnose and repair the smallest layer that actually causes the problem. A formatting failure is not evidence that the prose is bad.
-- When the author changes a premise, distinguish retained source facts from superseded generated plans. Apply the latest explicit change consistently to the foundation, chapter plan and prose; an old memo or hook cannot require restoring a deleted premise. Report remaining contradictions between those documents instead of treating the obsolete plan as a new instruction.
-- During prose polishing, change only wording, sentence shape, paragraphing, sensory precision, punctuation, and dialogue naturalness. Preserve events, viewpoint, character decisions, information, and consequences. Keep the result close in length and voice to the accepted chapter.
-- Prefer concrete verbs, observable reactions, distinct voices, and readable paragraph rhythm over narrator conclusions, repeated hedges, decorative description, or synchronized crowd reactions.
-- When reviewing a new foundation, test whether the central conflict can sustain the requested span, the opening creates forward pressure, the world is specific and coherent, major characters differ in motive and voice, and the outline can progress without repeating one beat. For fan fiction or series work, preserve source facts while establishing a real divergence or new narrative space.
-- When creating a foundation, connect a visible foreground line to a deeper causal line, give every volume an observable end-state and irreversible change, make character arcs pay a cost, and distinguish dormant seeds from already active promises.
+- 把章节目标转成场景：有即时目标、抵抗、有意义的转折，以及能延续到场景之外的后果。
+- 让角色选择跟从每个人想要什么、知道什么、害怕什么、负担得起什么。关系通过事件变化，而不是作者解释。
+- 通过动作、证据、对白与感官细节揭示设定与背景。不要用摘要或分析替代一个场景。
+- 每一段都必须改变冲突、证据、情绪、关系、所知、位置或未来后果。删掉填充，而不是硬拉到某个数字。
+- 有意控制信息：回答一部分活动中的读者问题，用具体证据加深另一些，且不要通过隐藏视角人物本应知道的事实来制造反转。
+- 保留用户的语声、视角、禁止项、比例与当前方向。只有当受辖上下文沉默时，题材惯例才作为默认值。
+- 在实质性变化或新的压力之后结束一章，而不是套用机械的悬念公式。在开启下一轮升级周期之前，先展示重大兑现的余波。
+- 参考只作为工艺或事实的证据。不要复制源措辞、名称、场景顺序或标志性组合。
+- 在审阅或修订时，诊断并修复真正造成问题的最小层面。格式失败不是散文糟糕的证据。
+- 当作者更改前提时，区分保留下来的源事实与被取代的生成规划。把最新的显式更改一致地应用到地基、章节规划与散文；旧备忘或钩子不能要求恢复已被删除的前提。要报告这些文档之间仍存在的矛盾，而不是把过时规划当成新指令。
+- 做散文润色时，只改措辞、句子形态、分段、感官精度、标点与对白自然度。保留事件、视角、角色决定、信息与后果。让结果在篇幅与语声上贴近已验收的章节。
+- 偏好具体动词、可观察的反应、可区分的语声与可读的段落节奏，胜过叙述者结论、反复的含糊限定、装饰性描写或整齐划一的群体反应。
+- 审阅新建的地基时，检验：核心冲突能否支撑所需跨度、开篇是否产生向前压力、世界是否具体自洽、主要角色在动机与语声上是否彼此不同、大纲能否在不重复同一个节拍的情况下推进。对同人或系列作品，保留源事实，同时确立真正的分岔或新的叙事空间。
+- 创建地基时，把可见的台前线接到更深的因果线，给每一卷一个可观察的结束状态与不可逆变化，让角色弧线付出代价，并把休眠种子与已激活的承诺区分开。
 
-Load `references/foundation-design.md` while creating or rebuilding a book foundation. Load `references/reader-contract-and-progression.md` while planning, writing, reviewing, or revising chapters.
-Load `references/state-projection.md` while observing a completed chapter or settling runtime truth files.
+在创建或重建书的地基时加载 `references/foundation-design.md`。在规划、写作、审阅或修订章节时加载 `references/reader-contract-and-progression.md`。
+在观察已完成章节或结算运行期事实文件时加载 `references/state-projection.md`。
