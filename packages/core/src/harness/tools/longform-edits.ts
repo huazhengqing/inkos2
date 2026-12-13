@@ -8,6 +8,7 @@ import { assertSafeBookId } from "../../utils/book-id.js";
 import { safeChildPath } from "../../utils/path-safety.js";
 import { BookRulesDataToolSchema } from "../../agents/architect-tool.js";
 import { BookRulesSchema } from "../../models/book-rules.js";
+import { syncWorkSourceArtifacts } from "../source-sync.js";
 import { commitAtomicFileSet } from "../../utils/atomic-file-set.js";
 
 const SAFE_TRUTH_FLAT_FILE_NAMES = new Set([
@@ -25,9 +26,14 @@ const SAFE_TRUTH_FLAT_FILE_NAMES = new Set([
 const SAFE_TRUTH_OUTLINE_FILE_NAMES = new Set([
   "outline/story_frame.md",
   "outline/volume_map.md",
+  "design/world_bible.md",
+  "design/relationships.md",
+  "design/foreshadowing.md",
 ]);
 
 const SAFE_ROLE_TRUTH_FILE_RE = /^roles\/(主要角色|次要角色|major|minor)\/[^/\\]+\.md$/u;
+const SAFE_WORLD_DESIGN_FILE_RE = /^design\/world\/[^/\\]+\.md$/u;
+const SAFE_VOLUME_DESIGN_FILE_RE = /^design\/volumes\/volume-\d{3}\.md$/u;
 
 export function assertSafeTruthFileName(fileName: string): string {
   const trimmed = fileName.trim();
@@ -44,6 +50,8 @@ export function assertSafeTruthFileName(fileName: string): string {
   }
   if (SAFE_TRUTH_FLAT_FILE_NAMES.has(lower)) return lower;
   if (SAFE_TRUTH_OUTLINE_FILE_NAMES.has(lower)) return lower;
+  if (SAFE_WORLD_DESIGN_FILE_RE.test(withExtension)) return withExtension;
+  if (SAFE_VOLUME_DESIGN_FILE_RE.test(withExtension)) return withExtension;
   if (SAFE_ROLE_TRUTH_FILE_RE.test(withExtension)) return withExtension;
   throw new Error(`Invalid truth file name: ${JSON.stringify(fileName)}`);
 }
@@ -121,6 +129,9 @@ export function createWriteTruthFileTool(
           await writeFile(targetPath, params.content, "utf-8");
         }
       });
+      const sourcePaths = [`source/story/${fileName.replaceAll("\\", "/")}`];
+      if (fileName === "book_rules.md") sourcePaths.push("source/story/book_rules.json");
+      await syncWorkSourceArtifacts({projectRoot, workId: bookId, accept: true, acceptPaths: sourcePaths});
       return textResult(`Updated "${fileName}" for "${bookId}".`, {
         kind: "truth_file_updated",
         workId: bookId,

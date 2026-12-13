@@ -1,0 +1,7 @@
+# 运行时产物
+runs/
+.cache/
+.dagu/data/
+.dagu/logs/
+# 本地密钥与端点
+.env

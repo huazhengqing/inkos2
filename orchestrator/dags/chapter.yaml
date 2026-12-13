@@ -1,0 +1,80 @@
+# 单章：下一章 brief → current_focus → InkOS 写正文 → 按需 spot-fix
+# 章号由已落盘章节推导（内核同款口径），所以任何时刻重跑都会写"下一章"，不会重复。
+type: graph
+params:
+  - name: RUN
+    type: string
+    required: true
+  - name: REVISE
+    type: string
+    default: "0"
+
+steps:
+
+  - id: wsrc
+    run: node lib/plan.mjs work-source --run "${params.RUN}"
+    output: WORKSRC
+  - id: ch
+    run: node lib/plan.mjs next-chapter --run "${params.RUN}"
+    output: CH
+
+  - id: chid
+    depends: [ch]
+    run: node lib/plan.mjs pad --chapter "${env.CH}"
+    output: CHID
+
+  - id: vn
+    depends: [ch]
+    run: node lib/plan.mjs volume-of-chapter --run "${params.RUN}" --chapter "${env.CH}"
+    output: VN
+
+  - id: mode
+    depends: [ch]
+    run: node lib/plan.mjs brief-mode --run "${params.RUN}" --chapter "${env.CH}"
+    output: BRIEFMODE
+
+  - id: prev
+    depends: [chid]
+    run: node lib/plan.mjs prev-tail --run "${params.RUN}" --chapter "${env.CH}" --out "runs/${params.RUN}/chapters/prev-${env.CHID}.md"
+    output: PREV
+
+  - id: brief
+    depends: [mode, prev, vn, wsrc]
+    run: |
+      if [ "${env.BRIEFMODE}" != "on" ]; then echo "brief: off (chapterBrief policy)"; exit 0; fi
+      node lib/llm.mjs \
+        --stage chapter \
+        --run "${params.RUN}" \
+        --prompt prompts/chapter.md \
+        --var chapter="${env.CH}" \
+        --var volume="${env.VN}" \
+        --context "全书设计=${env.WORKSRC}/story" \
+        --context "当前卷设计=runs/${params.RUN}/design/volume-${env.VN}.md" \
+        --context "上一章结尾=${env.PREV}" \
+        --out "runs/${params.RUN}/chapters/ch-${env.CHID}.brief.md" \
+        --skip-existing
+
+  - id: focus
+    depends: [brief, vn]
+    run: |
+      WORK=$(node lib/plan.mjs work-id --run "${params.RUN}")
+      FOCUS="$(pwd)/../works/$WORK/source/story/current_focus.md"
+      mkdir -p "$(dirname "$FOCUS")"
+      {
+        echo "# 当前焦点"
+        echo
+        echo "## 当前卷第 ${env.VN} 卷"
+        cat "runs/${params.RUN}/design/volume-${env.VN}.md" 2>/dev/null || echo "（缺卷设计）"
+        echo
+        echo "## 当前章"
+        cat "runs/${params.RUN}/chapters/ch-${env.CHID}.brief.md" 2>/dev/null || echo "（无章 brief，由 Planner 自行生成）"
+      } > "$FOCUS"
+      echo "focus -> $FOCUS"
+
+  - id: write
+    depends: [focus]
+    run: node lib/inkos.mjs write --run "${params.RUN}" --chapter "${env.CH}"
+
+  - id: revise
+    depends: [write]
+    run: node lib/inkos.mjs revise --run "${params.RUN}" --chapter "${env.CH}" --enable "${params.REVISE}"

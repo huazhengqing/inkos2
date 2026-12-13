@@ -1,0 +1,21 @@
+{
+  "name": "inkos-orchestrator",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "dagu-based commercial story orchestrator for InkOS: research input -> seed -> story core -> book design -> volume loop -> chapter loop -> package -> translate",
+  "scripts": {
+    "validate": "./scripts/validate.sh",
+    "research": "./scripts/dagu.sh start dags/research.yaml --",
+    "full": "./scripts/dagu.sh start dags/long-full.yaml --",
+    "campaign": "./scripts/dagu.sh start dags/campaign.yaml --",
+    "short": "./scripts/dagu.sh start dags/short-full.yaml --",
+    "serial": "./scripts/dagu.sh start dags/long-serial.yaml --",
+    "translate": "./scripts/dagu.sh start dags/translate.yaml --",
+    "ui": "./scripts/dagu.sh server",
+    "status": "./scripts/dagu.sh status"
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}

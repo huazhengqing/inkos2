@@ -24,7 +24,8 @@ export async function readPinnedParentCanon(projectRoot:string,targetWorkId:stri
   const mandatory=['source/story/outline/story_frame.md','source/story/outline/volume_map.md','source/story/book_rules.md'];
   for(const path of mandatory)if(!current.some(item=>item.revision.path===path))throw Object.assign(new Error('The parent requires registered foundation artifacts before canon import.'),{code:'PARENT_SOURCE_NOT_REGISTERED',path});
   const selected=current.filter(({revision:r})=>mandatory.includes(r.path)||(r.path.startsWith('source/story/roles/')&&r.path.endsWith('.md'))
-    ||['source/story/current_state.md','source/story/pending_hooks.md','source/story/chapter_summaries.md','source/story/style_guide.md'].includes(r.path));
+    ||['source/story/current_state.md','source/story/pending_hooks.md','source/story/chapter_summaries.md','source/story/style_guide.md'].includes(r.path)
+    || (r.path.startsWith('source/story/design/') && r.path.endsWith('.md')));
   if(!selected.some(({revision:r})=>r.path.startsWith('source/story/roles/')))throw Object.assign(new Error('The parent requires registered character cards.'),{code:'PARENT_SOURCE_NOT_REGISTERED'});
   const sources=await Promise.all(selected.map(async({artifact,revision})=>{
     const source=await readArtifactRevision({projectRoot,workId:parentWorkId,artifactId:artifact.id,revisionId:revision.id});

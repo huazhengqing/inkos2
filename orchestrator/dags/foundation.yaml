@@ -1,0 +1,375 @@
+# 全书地基（长篇两模式共用）
+#   调研结果(用户提供) → 候选种子 → 定稿种子 → 【全书设计各维度】 → 拼装 → 设计审查(闸门) → 修订 → brief → 建书
+#
+# 维度按项目 SKILL.md 的参考顺序逐维生成（每步只加载该维的技能参考）：
+#   读者立场 → 卖点与竞品 → 读者承诺 → 故事核 → 世界观 → 世界规则 → 金手指
+#   → 角色系统 → 单角色设计 → 冲突 → 多线 → 叙事 → 开篇 → 卷级 → 改编适配
+# 索引见 packages/core/skills/inkos-long-writing/references/story_frame_design.md
+# 落盘结构由 InkOS 自己的建书协议负责（Architect 三阶段），编排层只提供设计内容。
+#
+# 幂等：每步产物存在即跳过；重跑同一条命令从断点继续，LLM 调用走缓存不重复付费。
+type: graph
+params:
+  - name: RUN
+    type: string
+    required: true
+
+steps:
+  - id: seed_ideas
+    run: |
+      node lib/llm.mjs \
+        --stage seed \
+        --run "${params.RUN}" \
+        --prompt prompts/seeds.md \
+        --context "调研结果=runs/${params.RUN}/input/research.md" \
+        --context "用户提供的种子=runs/${params.RUN}/input/seed.md" \
+        --out "runs/${params.RUN}/design/seeds.md" \
+        --skip-existing \
+        --max-tokens 12000 \
+        --temperature 0.8
+
+  - id: pick
+    depends: [seed_ideas]
+    run: |
+      node lib/llm.mjs \
+        --stage seed \
+        --run "${params.RUN}" \
+        --prompt prompts/seed.md \
+        --context "候选种子=runs/${params.RUN}/design/seeds.md" \
+        --context "调研结果=runs/${params.RUN}/input/research.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/seed.md" \
+        --skip-existing \
+        --max-tokens 4000 \
+        --temperature 0.7
+
+
+  # 闸门：定稿种子 —— 不达标就修，修到达标才放行（最多 2 轮修订）
+  - id: gate_seed
+    depends: [pick]
+    run: |
+      N=0
+      while :; do
+        node lib/llm.mjs \
+          --stage seed \
+          --run "${params.RUN}" \
+          --prompt prompts/gate.md \
+          --var dimension="定稿种子" \
+          --context "本维产物=runs/${params.RUN}/design/seed.md" \
+          --context "上游承诺=runs/${params.RUN}/input/requirements.md" \
+          --out "runs/${params.RUN}/design/seed-gate.md" \
+          --max-tokens 6000 \
+          --temperature 0.2
+        V=$(node lib/plan.mjs verdict --run "${params.RUN}" --file design/seed-gate.md)
+        if [ "$V" = "pass" ]; then echo "gate[定稿种子]: pass"; break; fi
+        N=$((N+1))
+        if [ "$N" -gt 2 ]; then echo "gate[定稿种子]: FAIL（修订两轮仍不达标）"; exit 1; fi
+        echo "gate[定稿种子]: fail → 修订"
+        node lib/llm.mjs \
+          --stage seed \
+          --run "${params.RUN}" \
+          --prompt prompts/gate-revise.md \
+          --var dimension="定稿种子" \
+          --context "当前产物=runs/${params.RUN}/design/seed.md" \
+          --context "闸门意见=runs/${params.RUN}/design/seed-gate.md" \
+          --context "上游承诺=runs/${params.RUN}/input/requirements.md" \
+          --out "runs/${params.RUN}/design/seed.md" \
+          --max-tokens 4000
+      done
+
+  - id: stance
+    depends: [gate_seed]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before stance --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage stance \
+        --run "${params.RUN}" \
+        --prompt prompts/stance.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/stance.md" \
+        --skip-existing
+
+  - id: positioning
+    depends: [stance]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before positioning --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage positioning \
+        --run "${params.RUN}" \
+        --prompt prompts/positioning.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "调研结果=runs/${params.RUN}/input/research.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/positioning.md" \
+        --skip-existing
+
+  - id: promise
+    depends: [positioning]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before promise --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage promise \
+        --run "${params.RUN}" \
+        --prompt prompts/promise.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/promise.md" \
+        --skip-existing
+
+  - id: story_core
+    depends: [promise]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before story-core --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage story-core \
+        --run "${params.RUN}" \
+        --prompt prompts/story-core.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "调研结果=runs/${params.RUN}/input/research.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/story-core.md" \
+        --skip-existing
+
+
+  # 闸门：故事核 —— 不达标就修，修到达标才放行（最多 2 轮修订）
+  - id: gate_story_core
+    depends: [story_core]
+    run: |
+      N=0
+      while :; do
+        node lib/llm.mjs \
+          --stage story-core \
+          --run "${params.RUN}" \
+          --prompt prompts/gate.md \
+          --var dimension="故事核" \
+          --context "本维产物=runs/${params.RUN}/design/story-core.md" \
+          --context "上游承诺=runs/${params.RUN}/design/seed.md" \
+          --out "runs/${params.RUN}/design/story-core-gate.md" \
+          --max-tokens 6000 \
+          --temperature 0.2
+        V=$(node lib/plan.mjs verdict --run "${params.RUN}" --file design/story-core-gate.md)
+        if [ "$V" = "pass" ]; then echo "gate[故事核]: pass"; break; fi
+        N=$((N+1))
+        if [ "$N" -gt 2 ]; then echo "gate[故事核]: FAIL（修订两轮仍不达标）"; exit 1; fi
+        echo "gate[故事核]: fail → 修订"
+        node lib/llm.mjs \
+          --stage story-core \
+          --run "${params.RUN}" \
+          --prompt prompts/gate-revise.md \
+          --var dimension="故事核" \
+          --context "当前产物=runs/${params.RUN}/design/story-core.md" \
+          --context "闸门意见=runs/${params.RUN}/design/story-core-gate.md" \
+          --context "上游承诺=runs/${params.RUN}/design/seed.md" \
+          --out "runs/${params.RUN}/design/story-core.md" \
+          --max-tokens 6000
+      done
+
+  - id: worldview
+    depends: [gate_story_core]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before worldview --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage worldview \
+        --run "${params.RUN}" \
+        --prompt prompts/worldview.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/worldview.md" \
+        --skip-existing
+
+  - id: world_rules
+    depends: [worldview]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before world-rules --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage world-rules \
+        --run "${params.RUN}" \
+        --prompt prompts/world-rules.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/world-rules.md" \
+        --skip-existing
+
+  - id: golden
+    depends: [world_rules]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before golden --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage golden \
+        --run "${params.RUN}" \
+        --prompt prompts/golden.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/golden.md" \
+        --skip-existing
+
+  - id: character_system
+    depends: [golden]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before character-system --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage character-system \
+        --run "${params.RUN}" \
+        --prompt prompts/character-system.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/character-system.md" \
+        --skip-existing
+
+  - id: character_design
+    depends: [character_system]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before character-design --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage character-design \
+        --run "${params.RUN}" \
+        --prompt prompts/character-design.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/character-design.md" \
+        --skip-existing
+
+  - id: conflict
+    depends: [character_design]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before conflict --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage conflict \
+        --run "${params.RUN}" \
+        --prompt prompts/conflict.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/conflict.md" \
+        --skip-existing
+
+  - id: storylines
+    depends: [conflict]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before storylines --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage storylines \
+        --run "${params.RUN}" \
+        --prompt prompts/storylines.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/storylines.md" \
+        --skip-existing
+
+  - id: narrative
+    depends: [storylines]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before narrative --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage narrative \
+        --run "${params.RUN}" \
+        --prompt prompts/narrative.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/narrative.md" \
+        --skip-existing
+
+  - id: opening
+    depends: [narrative]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before opening --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage opening \
+        --run "${params.RUN}" \
+        --prompt prompts/opening.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/opening.md" \
+        --skip-existing
+
+  - id: structure
+    depends: [opening]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before structure --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage structure \
+        --run "${params.RUN}" \
+        --prompt prompts/structure.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/structure.md" \
+        --skip-existing \
+        --max-tokens 12000
+
+  - id: adaptation
+    depends: [structure]
+    run: |
+      node lib/plan.mjs parts --run "${params.RUN}" --before adaptation --out "runs/${params.RUN}/design/_so-far.md"
+      node lib/llm.mjs \
+        --stage adaptation \
+        --run "${params.RUN}" \
+        --prompt prompts/adaptation.md \
+        --context "定稿种子=runs/${params.RUN}/design/seed.md" \
+        --context "设计前文=runs/${params.RUN}/design/_so-far.md" \
+        --context "用户要求=runs/${params.RUN}/input/requirements.md" \
+        --out "runs/${params.RUN}/design/adaptation.md" \
+        --skip-existing
+
+  - id: assemble
+    depends: [adaptation]
+    run: node lib/plan.mjs parts --run "${params.RUN}" --all --out "runs/${params.RUN}/design/book-design.md"
+
+  # 闸门：全书设计 —— 不达标就修，修到达标才放行（最多 2 轮修订）
+  - id: gate_design
+    depends: [assemble]
+    run: |
+      N=0
+      while :; do
+        node lib/llm.mjs \
+          --stage review \
+          --run "${params.RUN}" \
+          --prompt prompts/gate.md \
+          --var dimension="全书设计" \
+          --context "本维产物=runs/${params.RUN}/design/book-design.md" \
+          --context "上游承诺=runs/${params.RUN}/design/story-core.md" \
+          --out "runs/${params.RUN}/design/book-design-gate.md" \
+          --max-tokens 6000 \
+          --temperature 0.2
+        V=$(node lib/plan.mjs verdict --run "${params.RUN}" --file design/book-design-gate.md)
+        if [ "$V" = "pass" ]; then echo "gate[全书设计]: pass"; break; fi
+        N=$((N+1))
+        if [ "$N" -gt 2 ]; then echo "gate[全书设计]: FAIL（修订两轮仍不达标）"; exit 1; fi
+        echo "gate[全书设计]: fail → 修订"
+        node lib/llm.mjs \
+          --stage review \
+          --run "${params.RUN}" \
+          --prompt prompts/gate-revise.md \
+          --var dimension="全书设计" \
+          --context "当前产物=runs/${params.RUN}/design/book-design.md" \
+          --context "闸门意见=runs/${params.RUN}/design/book-design-gate.md" \
+          --context "上游承诺=runs/${params.RUN}/design/story-core.md" \
+          --out "runs/${params.RUN}/design/book-design.md" \
+          --max-tokens 20000
+      done
+  - id: brief
+    depends: [gate_design]
+    run: node lib/plan.mjs brief --run "${params.RUN}" --out "runs/${params.RUN}/foundation/brief.md"
+
+  - id: title
+    depends: [pick]
+    run: node lib/plan.mjs title --run "${params.RUN}"
+    output: TITLE
+
+  - id: create
+    depends: [brief, title]
+    run: node lib/inkos.mjs create --run "${params.RUN}" --title "${env.TITLE}"
+

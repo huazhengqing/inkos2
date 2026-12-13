@@ -1,0 +1,20 @@
+{
+  "id": "fanqie-short-01",
+  "profile": "fanqie-short",
+  "length": "short",
+  "mode": "full",
+  "language": "zh",
+  "targetChapters": 12,
+  "chapterWordCount": 3000,
+  "requirements": "短篇：婚姻背叛后的证据反杀，一次读完。\n\n情绪目标：先憋屈、后翻盘、结尾留一点冷。\n\n硬要求：\n- 第一屏必须出具体扰动，不能从背景介绍开始；\n- 反转必须靠前文可见的证据，不能靠突然变蠢；\n- 主线一条，最多一条支撑性反转线；\n- 结局必须让主角付出代价，不是纯爽。",
+  "constraints": {
+    "mustKeep": [
+      "第一屏出扰动",
+      "反转有可见证据"
+    ],
+    "taboos": [
+      "不靠突然变蠢反转",
+      "不写摘要蒙太奇"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+# 单卷：卷设计 → 章循环 → 卷复盘
+#   BOUND=volume（全本）：把这一卷写完
+#   BOUND=batch （连载）：只写到今天这批的上限，卷没写完就留到明天
+# 章循环用 shell while 而不是 repeat_policy：每章都是一次独立的 dagu run（可见、可单独重试），
+# 且"已经写够了"是正常退出而不是 skip，不会把下游一起带停。
+type: graph
+params:
+  - name: RUN
+    type: string
+    required: true
+  - name: BOUND
+    type: string
+    default: volume
+    enum: [volume, batch]
+
+steps:
+
+  - id: wsrc
+    run: node lib/plan.mjs work-source --run "${params.RUN}"
+    output: WORKSRC
+  - id: vn
+    run: node lib/plan.mjs next-volume --run "${params.RUN}"
+    output: VN
+
+  - id: next
+    depends: [vn]
+    run: node lib/plan.mjs next-chapter --run "${params.RUN}"
+    output: NEXT
+
+  - id: nextid
+    depends: [next]
+    run: node lib/plan.mjs pad --chapter "${env.NEXT}"
+    output: NEXTID
+
+  - id: prev
+    depends: [nextid]
+    run: node lib/plan.mjs prev-tail --run "${params.RUN}" --chapter "${env.NEXT}" --out "runs/${params.RUN}/design/prev-${env.NEXTID}.md"
+    output: PREV
+
+  - id: design
+    depends: [vn, prev, wsrc]
+    run: |
+      if ! node lib/plan.mjs volume-allowed --run "${params.RUN}" --volume "${env.VN}" >/dev/null; then
+        echo "volume ${env.VN}: beyond volumeCount, nothing to design"
+        exit 0
+      fi
+      node lib/llm.mjs \
+        --stage volume \
+        --run "${params.RUN}" \
+        --prompt prompts/volume.md \
+        --var volume="${env.VN}" \
+        --context "全书设计=${env.WORKSRC}/story" \
+        --context "上一卷复盘=runs/${params.RUN}/design/volume-$(( ${env.VN} - 1 )).summary.md" \
+        --context "最近一章结尾=${env.PREV}" \
+        --out "runs/${params.RUN}/design/volume-${env.VN}.md" \
+        --skip-existing \
+        --max-tokens 12000
+
+
+  # 闸门：第 N 卷设计 —— 不达标就修，修到达标才放行（最多 2 轮修订）
+  - id: gate_volume
+    depends: [design]
+    run: |
+      N=0
+      while :; do
+        node lib/llm.mjs \
+          --stage volume \
+          --run "${params.RUN}" \
+          --prompt prompts/gate.md \
+          --var dimension="第 ${env.VN} 卷设计" \
+          --context "本维产物=runs/${params.RUN}/design/volume-${env.VN}.md" \
+          --context "上游承诺=${env.WORKSRC}/story" \
+          --out "runs/${params.RUN}/design/volume-${env.VN}-gate.md" \
+          --max-tokens 6000 \
+          --temperature 0.2
+        V=$(node lib/plan.mjs verdict --run "${params.RUN}" --file "design/volume-${env.VN}-gate.md")
+        if [ "$V" = "pass" ]; then echo "gate[第 ${env.VN} 卷]: pass"; break; fi
+        N=$((N+1))
+        if [ "$N" -gt 2 ]; then echo "gate[第 ${env.VN} 卷]: FAIL（修订两轮仍不达标）"; exit 1; fi
+        echo "gate[第 ${env.VN} 卷]: fail → 修订"
+        node lib/llm.mjs \
+          --stage volume \
+          --run "${params.RUN}" \
+          --prompt prompts/gate-revise.md \
+          --var dimension="第 ${env.VN} 卷设计" \
+          --context "当前产物=runs/${params.RUN}/design/volume-${env.VN}.md" \
+          --context "闸门意见=runs/${params.RUN}/design/volume-${env.VN}-gate.md" \
+          --context "上游承诺=${env.WORKSRC}/story" \
+          --out "runs/${params.RUN}/design/volume-${env.VN}.md" \
+          --max-tokens 12000
+      done
+
+  - id: chapters
+    depends: [gate_volume]
+    run: |
+      while node lib/plan.mjs more-chapters --run "${params.RUN}" --volume "${env.VN}" --bound "${params.BOUND}" >/dev/null; do
+        ./scripts/dagu.sh start dags/chapter.yaml -- RUN="${params.RUN}" || exit 1
+      done
+      echo "volume ${env.VN}: chapter loop finished (bound=${params.BOUND})"
+
+  - id: list_chapters
+    depends: [chapters]
+    run: node lib/plan.mjs chapter-list --run "${params.RUN}" --out "runs/${params.RUN}/design/chapter-list.md"
+    output: CHAPTERS
+
+  - id: summary
+    depends: [list_chapters]
+    run: |
+      if ! node lib/plan.mjs volume-summary-ready --run "${params.RUN}" --volume "${env.VN}" >/dev/null; then
+        echo "volume ${env.VN}: summary deferred (volume not finished yet)"
+        exit 0
+      fi
+      node lib/llm.mjs \
+        --stage volume-summary \
+        --run "${params.RUN}" \
+        --prompt prompts/volume-summary.md \
+        --var volume="${env.VN}" \
+        --context "全书设计=${env.WORKSRC}/story" \
+        --context "本卷章节=${env.CHAPTERS}" \
+        --out "runs/${params.RUN}/design/volume-${env.VN}.summary.md" \
+        --skip-existing \
+        --max-tokens 8000

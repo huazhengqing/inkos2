@@ -1,0 +1,69 @@
+# M2 长篇连载：每跑一次写 N 章（默认 3），并出当天的发布物
+#   入口：dagu start dags/long-serial.yaml -- REQUEST=requests/xxx.json
+#   每天跑一次（或由外部定时器触发）就是"每天更新 3 章"；中断后重跑会补完当天这批。
+type: graph
+params:
+  - name: REQUEST
+    type: string
+    required: true
+  - name: RUN
+    type: string
+    default: ""
+
+steps:
+  - id: request
+    run: |
+      ARGS="--request ${params.REQUEST}"
+      if [ -n "${params.RUN}" ]; then ARGS="$ARGS --run ${params.RUN}"; fi
+      node lib/plan.mjs request $ARGS
+    output: RUN
+
+  - id: foundation
+    depends: [request]
+    action: dag.run
+    with:
+      dag: foundation
+      params:
+        RUN: ${env.RUN}
+
+  - id: wsrc
+    depends: [foundation]
+    run: node lib/plan.mjs work-source --run "${env.RUN}"
+    output: WORKSRC
+
+  - id: batch
+    depends: [foundation]
+    run: node lib/plan.mjs batch-target --run "${env.RUN}"
+    output: TARGET
+
+  - id: volumes
+    depends: [batch]
+    run: |
+      N=0
+      while node lib/plan.mjs batch-more --run "${env.RUN}" >/dev/null; do
+        N=$((N+1))
+        if [ "$N" -gt 200 ]; then echo "safety stop: 200 volume iterations without finishing the batch"; exit 1; fi
+        ./scripts/dagu.sh start dags/volume.yaml -- RUN="${env.RUN}" BOUND=batch || exit 1
+      done
+      echo "today's batch finished (target ${env.TARGET})"
+
+  - id: daily
+    depends: [volumes, wsrc]
+    run: |
+      PUBDIR=$(node lib/plan.mjs daily-bundle --run "${env.RUN}")
+      if [ -z "$PUBDIR" ]; then echo "batch not finished; publish deferred"; exit 0; fi
+      if [ -f "$PUBDIR/daily.md" ]; then echo "daily publish already exists: $PUBDIR"; exit 0; fi
+      LATEST=$(node lib/plan.mjs latest-volume --run "${env.RUN}")
+      NEXT=$(node lib/plan.mjs next-chapter --run "${env.RUN}")
+      node lib/plan.mjs prev-tail --run "${env.RUN}" --chapter "$NEXT" --out "$PUBDIR/last-tail.md"
+      node lib/llm.mjs \
+        --stage daily \
+        --run "${env.RUN}" \
+        --prompt prompts/daily.md \
+        --var date="$(basename "$PUBDIR" | sed 's/daily-//')" \
+        --context "本批清单=$PUBDIR/manifest.md" \
+        --context "全书设计=${env.WORKSRC}/story" \
+        --context "当前卷设计=$LATEST" \
+        --context "最后一章结尾=$PUBDIR/last-tail.md" \
+        --out "$PUBDIR/daily.md" \
+        --max-tokens 8000

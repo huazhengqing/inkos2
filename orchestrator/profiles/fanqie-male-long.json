@@ -1,0 +1,246 @@
+{
+  "id": "fanqie-male-long",
+  "title": "规则编译",
+  "platform": "番茄小说",
+  "channel": "男频",
+  "genre": "都市异能逆袭",
+  "language": "zh",
+  "storyType": "long",
+  "targetChapters": 300,
+  "chapterWordCount": 2200,
+  "minChapterLength": 1800,
+  "maxChapterLength": 2800,
+  "volumeCount": 6,
+  "chaptersPerVolume": 50,
+  "chapterBrief": "auto",
+  "briefFirstChapters": 3,
+  "targetEpisodes": 60,
+  "episodeDuration": "2-3分钟",
+  "seeds": [
+    "../examples/fanqie-male-long.seed.md"
+  ],
+  "skills": {
+    "market": [
+      "inkos-long-market-research"
+    ],
+    "volume": [
+      "inkos-long-market-research",
+      "inkos-long-writing",
+      "inkos-story-review"
+    ],
+    "chapter": [
+      "inkos-long-writing",
+      "inkos-story-review"
+    ],
+    "volume-summary": [
+      "inkos-long-writing",
+      "inkos-story-review"
+    ],
+    "package": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "seed": [
+      "inkos-story-ideation",
+      "inkos-long-writing"
+    ],
+    "review": [
+      "inkos-story-review"
+    ],
+    "daily": [
+      "inkos-long-writing",
+      "inkos-long-market-research"
+    ],
+    "stance": [
+      "inkos-story-ideation",
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "positioning": [
+      "inkos-story-ideation",
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "promise": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "story-core": [
+      "inkos-story-ideation",
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "worldview": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "world-rules": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "golden": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "character-system": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "character-design": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "conflict": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "storylines": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "narrative": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "opening": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "structure": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ],
+    "adaptation": [
+      "inkos-long-market-research",
+      "inkos-long-writing"
+    ]
+  },
+  "constraints": {
+    "mustKeep": [
+      "主角是底层普通人，不是精英/权贵",
+      "金手指有代价和边界",
+      "每 3–5 章至少一次反转或证据揭露",
+      "主要场景控制在都市/职场/家庭/医院/派出所/法庭",
+      "主要角色控制在 8 人以内"
+    ],
+    "taboos": [
+      "不写现实政治/民族/宗教/地域歧视",
+      "不写露骨色情/虐待/未成年恋爱",
+      "不美化犯罪/诈骗/赌博/毒品",
+      "不长期无爽点",
+      "不写无代价的违法成功"
+    ]
+  },
+  "skillRefs": {
+    "market": [
+      "market-scan.md",
+      "reader-psychology.md",
+      "cross-market-research.md",
+      "platforms/fanqie.md"
+    ],
+    "seed": [
+      "quality_gate.md",
+      "foundation_design.md"
+    ],
+    "volume": [
+      "quality_gate.md",
+      "foundation_design.md"
+    ],
+    "chapter": [
+      "chapter_planning.md",
+      "quality_gate.md"
+    ],
+    "volume-summary": [
+      "foundation_design.md",
+      "quality_gate.md"
+    ],
+    "package": [
+      "platforms/fanqie.md",
+      "market-scan.md",
+      "quality_gate.md",
+      "package.md"
+    ],
+    "review": [
+      "design-review.md",
+      "review-matrix.md"
+    ],
+    "daily": [
+      "quality_gate.md",
+      "market-scan.md"
+    ],
+    "stance": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "positioning": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md",
+      "market-scan.md"
+    ],
+    "promise": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "story-core": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "worldview": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "world-rules": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "golden": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "character-system": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "character-design": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "conflict": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "storylines": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "narrative": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "opening": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "structure": [
+      "quality_gate.md",
+      "foundation_design.md",
+      "platforms/fanqie.md"
+    ],
+    "adaptation": [
+      "platforms/fanqie.md"
+    ]
+  }
+}

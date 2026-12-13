@@ -1,8 +1,8 @@
 ---
 name: inkos-translation
-description: 长文任意语言互译、术语一致性、分段续跑与章节审校方法。供 InkOS 翻译 worker 使用。
+description: 任意长度文本的长篇/短篇互译、术语一致性、分段续跑与章节审校方法。供 InkOS 翻译 worker 使用。
 ---
-# 长篇翻译
+# 翻译
 
 在翻译与翻译审校期间应用本方法。
 

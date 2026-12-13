@@ -26,7 +26,13 @@ export function normalizeTruthFileName(fileName: string): string {
 }
 
 export function classifyTruthAuthority(fileName: string): TruthAuthority {
-  switch (normalizeTruthFileName(fileName)) {
+  const normalized = normalizeTruthFileName(fileName);
+  if (/^design\/(world_bible|relationships|foreshadowing)\.md$/.test(normalized)
+    || /^design\/world\/[^/\\]+\.md$/.test(normalized)
+    || /^design\/volumes\/volume-\d{3}\.md$/.test(normalized)) {
+    return "foundation";
+  }
+  switch (normalized) {
     case "author_intent.md":
     case "current_focus.md":
       return "direction";

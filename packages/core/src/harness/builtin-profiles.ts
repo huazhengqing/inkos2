@@ -9,6 +9,7 @@ const PROFILE_INPUTS = [
     title: "Creative workspace",
     description: "Discuss goals, inspect works, and create derived works.",
     capabilityIds: ["workspace", "adaptation", "translation", "visual"],
+    recommendedSkillIds: ["inkos-story-ideation"],
     artifactKinds: ["brief", "source", "export"],
   },
   {
@@ -16,7 +17,7 @@ const PROFILE_INPUTS = [
     title: "Long-form novel",
     capabilityIds: ["workspace", "longform", "adaptation", "visual"],
     requiredSkillIds: ["inkos-long-writing"],
-    recommendedSkillIds: ["inkos-story-review"],
+    recommendedSkillIds: ["inkos-story-ideation", "inkos-story-review"],
     artifactKinds: ["foundation", "chapter-plan", "chapter", "review", "cover"],
   },
   {
@@ -24,6 +25,7 @@ const PROFILE_INPUTS = [
     title: "Short fiction",
     capabilityIds: ["workspace", "short-fiction", "adaptation", "visual"],
     requiredSkillIds: ["inkos-short-writing"],
+    recommendedSkillIds: ["inkos-story-ideation"],
     artifactKinds: ["outline", "manuscript", "sales-package", "cover"],
   },
   {

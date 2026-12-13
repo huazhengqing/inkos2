@@ -1,0 +1,19 @@
+# 海外线：用已有 EPUB 建翻译项目 → 翻译 → 导出（复用 InkOS 原生 translate）
+type: graph
+params:
+  - name: RUN
+    type: string
+    required: true
+  - name: TARGET
+    type: string
+    default: en
+  - name: FROM
+    type: string
+    default: ""
+
+steps:
+  - id: translate
+    run: |
+      ARGS="--run ${params.RUN} --target ${params.TARGET}"
+      if [ -n "${params.FROM}" ]; then ARGS="$ARGS --from ${params.FROM}"; fi
+      node lib/inkos.mjs translate $ARGS

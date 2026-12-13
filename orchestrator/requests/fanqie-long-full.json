@@ -1,0 +1,23 @@
+{
+  "id": "fanqie-long-full-01",
+  "profile": "fanqie-male-long",
+  "length": "long",
+  "mode": "full",
+  "language": "zh",
+  "title": "规则编译",
+  "targetChapters": 300,
+  "chapterWordCount": 2200,
+  "volumeCount": 6,
+  "chaptersPerVolume": 50,
+  "translate": false,
+  "requirements": "主角是一个被规则碾压的底层普通人：他能“编译”现实里那些没人注意的异常规则，但每次改写都要付代价，而且代价会落在他在乎的人身上。\n\n我想要的核心体验是：读者每次以为他要翻身了，规则就反过来咬他一口；但每一次咬伤都让他更懂规则。\n\n硬要求：\n- 金手指必须有边界，不能无成本；\n- 反派要有自己的利益逻辑，不是为了坏而坏；\n- 每 3–5 章至少一次反转或新证据；\n- 主要场景控制在都市/职场/家庭/医院/派出所/法庭；\n- 主要角色 8 人以内。\n\n不要：现实政治、露骨色情、无代价的违法成功、长期无爽点。",
+  "constraints": {
+    "mustKeep": [
+      "主角是底层普通人",
+      "金手指有代价和边界"
+    ],
+    "taboos": [
+      "不写无代价的违法成功"
+    ]
+  }
+}

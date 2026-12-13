@@ -1,0 +1,66 @@
+# M3 短篇全本：一次跑完整篇（原生 short-fiction 全链：大纲→初稿→审改→包装）
+#   入口：dagu start dags/short-full.yaml -- REQUEST=requests/xxx-short.json
+#   调研是用户的一次性动作（dags/research.yaml 或外部工具），结果通过 request 注入。
+type: graph
+params:
+  - name: REQUEST
+    type: string
+    required: true
+  - name: RUN
+    type: string
+    default: ""
+
+steps:
+  - id: request
+    run: |
+      ARGS="--request ${params.REQUEST}"
+      if [ -n "${params.RUN}" ]; then ARGS="$ARGS --run ${params.RUN}"; fi
+      node lib/plan.mjs request $ARGS
+    output: RUN
+
+  - id: seed_ideas
+    depends: [request]
+    run: |
+      node lib/llm.mjs \
+        --stage seed \
+        --run "${env.RUN}" \
+        --prompt prompts/seeds.md \
+        --context "调研结果=runs/${env.RUN}/input/research.md" \
+        --context "用户提供的种子=runs/${env.RUN}/input/seed.md" \
+        --out "runs/${env.RUN}/design/seeds.md" \
+        --skip-existing \
+        --max-tokens 12000 \
+        --temperature 0.8
+
+  - id: pick
+    depends: [seed_ideas]
+    run: |
+      node lib/llm.mjs \
+        --stage seed \
+        --run "${env.RUN}" \
+        --prompt prompts/seed.md \
+        --context "候选种子=runs/${env.RUN}/design/seeds.md" \
+        --context "调研结果=runs/${env.RUN}/input/research.md" \
+        --context "用户要求=runs/${env.RUN}/input/requirements.md" \
+        --out "runs/${env.RUN}/design/seed.md" \
+        --skip-existing \
+        --max-tokens 4000 \
+        --temperature 0.7
+
+  - id: core
+    depends: [pick]
+    run: |
+      node lib/llm.mjs \
+        --stage story-core \
+        --run "${env.RUN}" \
+        --prompt prompts/story-core.md \
+        --context "定稿种子=runs/${env.RUN}/design/seed.md" \
+        --context "调研结果=runs/${env.RUN}/input/research.md" \
+        --context "用户要求=runs/${env.RUN}/input/requirements.md" \
+        --out "runs/${env.RUN}/design/story-core.md" \
+        --skip-existing \
+        --max-tokens 6000
+
+  - id: write
+    depends: [core]
+    run: node lib/inkos.mjs short --run "${env.RUN}"

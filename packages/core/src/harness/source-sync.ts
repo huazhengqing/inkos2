@@ -350,6 +350,7 @@ function artifactKindFor(workPath: string): string {
   const path=normalized.startsWith("source/")?normalized.slice("source/".length):normalized;
   const namedKind=ARTIFACT_FILE_KINDS.get(path);
   if(namedKind)return namedKind;
+  if(path.startsWith("story/design/"))return "foundation";
   if (/\.(?:png|jpe?g|webp|gif)$/iu.test(path)) return "image";
   if(path.startsWith("translated/")&&path.endsWith(".json"))return "translation-chapter";
   if(path.startsWith("source/")&&path.endsWith(".json"))return "source-chapter";

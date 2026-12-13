@@ -1,0 +1,8 @@
+# 所有 DAG 共享的默认值。DAG 里的 working_dir 相对 DAG 文件所在目录解析，
+# 所以 `..` 就是 orchestrator/ 根目录，仓库搬家不用改。
+type: graph
+working_dir: ..
+log_output: separate
+hist_retention_runs: 500
+max_active_steps: 4
+max_output_size: 4194304

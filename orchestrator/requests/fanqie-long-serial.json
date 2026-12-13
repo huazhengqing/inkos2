@@ -1,0 +1,23 @@
+{
+  "id": "fanqie-long-serial-01",
+  "profile": "fanqie-male-long",
+  "length": "long",
+  "mode": "serial",
+  "language": "zh",
+  "targetChapters": 300,
+  "chapterWordCount": 2200,
+  "volumeCount": 6,
+  "chaptersPerVolume": 50,
+  "dailyChapters": 3,
+  "requirements": "连载更新：每天跑一次，每次写 3 章并产出当天的发布单。\n\n故事：一个在大厂做数据标注的外包员工，发现公司用他的“异常样本”训练出的模型会预测人死亡时间，而他自己是第一个被标红的人。他要做的不是推翻系统，而是学会在系统里改标签。\n\n硬要求：\n- 每章末尾必须留一个具体钩子（选择/后果/新问题），供第二天接；\n- 每 3–5 章至少一次反转或证据揭露；\n- 主角是普通人，靠信息差和代价推进，不靠超能力碾压；\n- 主要角色 8 人以内。",
+  "constraints": {
+    "mustKeep": [
+      "章末必须有可接续的具体钩子",
+      "金手指有代价和边界"
+    ],
+    "taboos": [
+      "不写现实政治",
+      "不写无代价的成功"
+    ]
+  }
+}

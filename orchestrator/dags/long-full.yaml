@@ -1,0 +1,76 @@
+# M1 长篇全本：一次跑到底，把整本书写完再发布
+#   入口：dagu start dags/long-full.yaml -- REQUEST=requests/xxx.json
+#   进度由文件推导，重跑同一条命令即从断点继续（已完成的产物与 LLM 调用都会被跳过/缓存）。
+type: graph
+params:
+  - name: REQUEST
+    type: string
+    required: true
+    description: request 文件路径（相对 orchestrator/）
+  - name: RUN
+    type: string
+    default: ""
+    description: 运行 ID 覆盖；留空时用 request.id（campaign 批量时会传）
+
+steps:
+  - id: request
+    run: |
+      ARGS="--request ${params.REQUEST}"
+      if [ -n "${params.RUN}" ]; then ARGS="$ARGS --run ${params.RUN}"; fi
+      node lib/plan.mjs request $ARGS
+    output: RUN
+
+  - id: foundation
+    depends: [request]
+    action: dag.run
+    with:
+      dag: foundation
+      params:
+        RUN: ${env.RUN}
+
+  - id: wsrc
+    depends: [foundation]
+    run: node lib/plan.mjs work-source --run "${env.RUN}"
+    output: WORKSRC
+
+  - id: volumes
+    depends: [foundation]
+    run: |
+      while node lib/plan.mjs more-volumes --run "${env.RUN}" >/dev/null; do
+        ./scripts/dagu.sh start dags/volume.yaml -- RUN="${env.RUN}" BOUND=volume || exit 1
+      done
+      echo "all volumes finished"
+
+  - id: list_chapters
+    depends: [volumes, wsrc]
+    run: node lib/plan.mjs chapter-list --run "${env.RUN}" --out "runs/${env.RUN}/design/chapter-list.md"
+    output: CHAPTERS
+
+  - id: package
+    depends: [list_chapters]
+    run: |
+      node lib/llm.mjs \
+        --stage package \
+        --run "${env.RUN}" \
+        --prompt prompts/package.md \
+        --context "全书设计=${env.WORKSRC}/story" \
+        --context "已写章节=${env.CHAPTERS}" \
+        --out "runs/${env.RUN}/publish/sales-package.md" \
+        --skip-existing \
+        --max-tokens 8000
+
+  - id: export
+    depends: [package]
+    run: node lib/inkos.mjs export --run "${env.RUN}"
+
+  # 一次性尾步：只按 request 开关触发；短剧改编已按要求从编排中移除
+  - id: translate
+    depends: [export]
+    preconditions:
+      - condition: 'test "$(node lib/plan.mjs get --run ${env.RUN} --field translate)" = "1"' 
+    action: dag.run
+    with:
+      dag: translate
+      params:
+        RUN: ${env.RUN}
+

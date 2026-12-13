@@ -1,0 +1,7 @@
+# 项目内 Dagu 运行目录。路径按「当前工作目录 = orchestrator/」解析，
+# 统一用 scripts/dagu.sh 启动就不会踩坑。
+dags_dir: dags
+data_dir: .dagu/data
+log_dir: .dagu/logs
+auth:
+  mode: none

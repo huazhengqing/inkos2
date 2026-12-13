@@ -1,0 +1,56 @@
+{
+  "id": "fanqie-short",
+  "title": "",
+  "platform": "番茄小说",
+  "channel": "短篇",
+  "genre": "都市情感",
+  "language": "zh",
+  "storyType": "short",
+  "length": "short",
+  "targetChapters": 12,
+  "chapterWordCount": 3000,
+  "skills": {
+    "market": [
+      "inkos-short-market-research"
+    ],
+    "seed": [
+      "inkos-story-ideation",
+      "inkos-short-writing",
+      "inkos-short-market-research"
+    ],
+    "story-core": [
+      "inkos-story-ideation",
+      "inkos-short-writing"
+    ]
+  },
+  "skillRefs": {
+    "market": [
+      "short-market-rubric.md",
+      "short-reader-psychology.md",
+      "cross-market-research.md",
+      "platforms/fanqie.md"
+    ],
+    "seed": [
+      "idea_development.md",
+      "competitive_positioning.md",
+      "outline.md"
+    ],
+    "story-core": [
+      "outline.md",
+      "prose.md"
+    ]
+  },
+  "constraints": {
+    "mustKeep": [
+      "第一屏必须给出具体扰动",
+      "一条主线加至多一条支撑性反转线",
+      "每个场景必须推进冲突、证据、情绪或关系"
+    ],
+    "taboos": [
+      "不写现实政治/民族/宗教/地域歧视",
+      "不写露骨色情/虐待/未成年恋爱",
+      "不靠突然变蠢或无来由的好运反转",
+      "不用摘要蒙太奇代替完整场景"
+    ]
+  }
+}

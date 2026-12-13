@@ -1,0 +1,33 @@
+# 一次性市场调研（不在任何模式链路里）
+#   用户自己跑一次，产出 research/<profile>.md，然后把它写进 request：
+#       "researchFile": "research/fanqie-male-long.md"
+#   之后 long-full / long-serial / short-full 只消费这份结果，不再做调研。
+# 也可完全不用它：任何外部调研报告直接放进 request.research（内联文本）即可。
+type: graph
+params:
+  - name: PROFILE
+    type: string
+    default: profiles/fanqie-male-long.json
+    description: 平台/频道 profile（决定技能、平台包与写法）
+
+steps:
+  - id: id
+    run: node lib/plan.mjs profile-id --profile "${params.PROFILE}"
+    output: PID
+
+  - id: radar
+    depends: [id]
+    run: node lib/inkos.mjs radar --out "research/${env.PID}.radar.json" --skip-existing
+
+  - id: opportunity
+    depends: [radar]
+    run: |
+      node lib/llm.mjs \
+        --stage market \
+        --profile "${params.PROFILE}" \
+        --prompt prompts/market.md \
+        --context "榜单数据=research/${env.PID}.radar.json" \
+        --out "research/${env.PID}.md" \
+        --skip-existing \
+        --max-tokens 8000 \
+        --temperature 0.4

@@ -69,7 +69,7 @@ export type CompressibleContextCompiler = (request: CompressibleContextCompileRe
 
 export interface OutlineSectionSelectionRequest {
   readonly fileName: string;
-  readonly kind: "story-frame" | "volume-map" | "role-card" | "current-state";
+  readonly kind: "story-frame" | "volume-map" | "design" | "role-card" | "current-state";
   readonly chapterNumber: number;
   readonly goal: string;
   readonly outlineNode: string;
@@ -515,10 +515,12 @@ function semanticCandidateLabel(
   if (language === "en") {
     if (kind === "role-card") return "role cards";
     if (kind === "current-state") return "current-state facts";
+    if (kind === "design") return "design sections";
     return "outline sections";
   }
   if (kind === "role-card") return "角色卡";
   if (kind === "current-state") return "当前状态事实";
+  if (kind === "design") return "设计段落";
   return "大纲段落";
 }
 
@@ -666,6 +668,13 @@ async function collectSelectedContext(
       outlineSectionSelector,
     ),
     ];
+    const designEntries = await maybeDesignSectionSources(
+      storyDir,
+      "Load optional world, relationship, foreshadowing and volume design needed by this chapter.",
+      plan,
+      language,
+      outlineSectionSelector,
+    );
     const canonEntries = await Promise.all([
       maybeContextSource(
         storyDir,
@@ -728,6 +737,7 @@ async function collectSelectedContext(
         ...entries.filter((entry): entry is NonNullable<typeof entry> => entry !== null),
         ...currentStateEntries,
         ...outlineEntries,
+        ...designEntries,
         ...canonEntries.filter((entry): entry is NonNullable<typeof entry> => entry !== null),
         ...roleEntries,
         ...referencedHookEntries,
@@ -922,7 +932,7 @@ async function maybeOutlineSectionSources(
   fileName: "outline/story_frame.md" | "outline/volume_map.md",
   reason: string,
   plan: PlanChapterOutput,
-  kind: "story-frame" | "volume-map",
+  kind: "story-frame" | "volume-map" | "design",
   language: "zh" | "en",
   outlineSectionSelector?: OutlineSectionSelector,
 ): Promise<ContextPackage["selectedContext"]> {
@@ -942,12 +952,71 @@ async function maybeOutlineSectionSources(
     });
 }
 
+async function maybeDesignSectionSources(
+  storyDir: string,
+  reason: string,
+  plan: PlanChapterOutput,
+  language: "zh" | "en",
+  outlineSectionSelector?: OutlineSectionSelector,
+): Promise<ContextPackage["selectedContext"]> {
+  if (!outlineSectionSelector) return [];
+  const designDir = join(storyDir, "design");
+  const files = ["world_bible.md", "relationships.md", "foreshadowing.md"];
+  for (const dir of ["world", "volumes"]) {
+    try {
+      for (const file of (await readdir(join(designDir, dir))).filter(name => name.endsWith(".md")).sort()) {
+        files.push(`${dir}/${file}`);
+      }
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    }
+  }
+  const candidates: Array<{source:string;heading:string;excerpt:string}> = [];
+  for (const relative of files) {
+    const content = await readFileOrDefault(join(designDir, relative));
+    if (!content.trim()) continue;
+    const sourcePath = `design/${relative}`;
+    const sections = splitMarkdownSections(content);
+    if (sections.length > 0) {
+      for (const section of sections) {
+        candidates.push({
+          source: `story/${sourcePath}#${slugifyAnchor(section.heading)}`,
+          heading: section.heading,
+          excerpt: section.raw.trim(),
+        });
+      }
+    } else {
+      candidates.push({source: `story/${sourcePath}#document`, heading: sourcePath, excerpt: content.trim()});
+    }
+  }
+  if (candidates.length === 0) return [];
+  const selected = new Set(await outlineSectionSelector({
+    fileName: "design",
+    kind: "design",
+    chapterNumber: plan.intent.chapter,
+    goal: [plan.intent.goal, plan.memo.body].filter(Boolean).join("\n"),
+    outlineNode: "",
+    language,
+    candidates,
+  }));
+  const known = new Set(candidates.map(candidate => candidate.source));
+  for (const source of selected) {
+    if (!known.has(source)) throw new Error(`Design selector returned an unknown source: ${source}`);
+  }
+  return candidates.filter(candidate => selected.has(candidate.source)).map(candidate => ({
+    source: candidate.source,
+    reason,
+    excerpt: candidate.excerpt,
+    protection: "protected" as const,
+  }));
+}
+
 async function selectOutlineSectionEntries(params: {
   readonly fileName: string;
   readonly content: string;
   readonly reason: string;
   readonly plan: PlanChapterOutput;
-  readonly kind: "story-frame" | "volume-map";
+  readonly kind: "story-frame" | "volume-map" | "design";
   readonly language: "zh" | "en";
   readonly outlineSectionSelector?: OutlineSectionSelector;
 }): Promise<ContextPackage["selectedContext"]> {

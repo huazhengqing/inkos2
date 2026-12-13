@@ -1,0 +1,40 @@
+# 批量：一次跑多本书（同一个模式），书与书之间并行，书内严格串行
+# 示例：
+#   dagu start dags/campaign.yaml -- DAG=long-full REQUESTS=requests/a.json,requests/b.json CAMPAIGN=w12
+#   dagu start dags/campaign.yaml -- DAG=long-serial REQUESTS=requests/s1.json,s2.json CAMPAIGN=day1
+type: graph
+params:
+  - name: DAG
+    type: string
+    default: long-full
+    description: 要跑的模式 DAG：long-full | long-serial | short-full
+  - name: REQUESTS
+    type: string
+    required: true
+    description: 逗号分隔的 request 文件路径
+  - name: CAMPAIGN
+    type: string
+    default: ""
+    description: 批次前缀，用来把 run id 隔开；留空用 request.id
+
+steps:
+  - id: plan
+    run: node lib/plan.mjs expand-requests --requests "${params.REQUESTS}" --campaign "${params.CAMPAIGN}"
+    output: BOOKS
+
+  - id: books
+    depends: [plan]
+    foreach:
+      items: ${env.BOOKS}
+      as: b
+      key: ${foreach.b.run}
+      max_concurrent: 2
+      steps:
+        - id: book
+          action: dag.run
+          with:
+            dag: ${params.DAG}
+            params:
+              REQUEST: ${foreach.b.request}
+              RUN: ${foreach.b.run}
+    output: RESULT
